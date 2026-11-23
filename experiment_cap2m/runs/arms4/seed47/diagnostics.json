@@ -1,0 +1,991 @@
+{
+ "seed": 47,
+ "arms": 4,
+ "reduced_budgets": false,
+ "learners": {
+  "HMARL + shield (ours)": {
+   "key": "hmarl",
+   "convergence": {
+    "episodes": 8886,
+    "window": 1777,
+    "last": 99.66235227912212,
+    "prev": 99.83117613956105,
+    "change": -0.16882386043894915,
+    "change_lo": -0.8191497969965856,
+    "change_hi": 0.42096662432814047,
+    "events_last": 0.0,
+    "events_prev": 0.0,
+    "still_improving": false,
+    "short": false,
+    "success_improving": false,
+    "events": {
+     "episodes": 8886,
+     "window": 1777,
+     "last": 0.0,
+     "prev": 0.0,
+     "change": 0.0,
+     "change_lo": 0.0,
+     "change_hi": 0.0,
+     "still_improving": false,
+     "short": false
+    },
+    "ret": {
+     "episodes": 8886,
+     "window": 1777,
+     "last": 78.20456837089696,
+     "prev": 78.56689216567068,
+     "change": -0.36232379477371524,
+     "change_lo": -0.8313371901892719,
+     "change_hi": 0.10668960064184141,
+     "still_improving": false,
+     "short": false
+    },
+    "improving_in": []
+   },
+   "generalization": {
+    "train": 100.0,
+    "heldout": 99.5,
+    "n_train": 100,
+    "n_heldout": 200,
+    "gap": 0.5000000000000004,
+    "gap_lo": -6.470962056713465,
+    "gap_hi": 4.514246137504719,
+    "overfit": false
+   },
+   "never_succeeded": false,
+   "budget": {
+    "used": 250011,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "risk_training": {
+    "episodes": 8886,
+    "zones": {
+     "1": 33.95228449246005,
+     "2": 32.39927976592393,
+     "3": 33.64843574161603
+    },
+    "moving": 55.77312626603646,
+    "zblock": 72.29349538600044,
+    "forced": 0.8552779653387351,
+    "interventions": 30.36538628682192,
+    "events_first": 0.0,
+    "events_last": 0.0
+   },
+   "risk_evaluation": {
+    "episodes": 200,
+    "zones": {
+     "1": 41.5,
+     "2": 30.0,
+     "3": 28.5
+    },
+    "moving": 54.5,
+    "zblock": 71.0,
+    "forced": 0.5,
+    "interventions": 29.592177837205416,
+    "events_first": 0.0,
+    "events_last": 0.0
+   }
+  },
+  "HMARL": {
+   "key": "hmarl_ns",
+   "convergence": {
+    "episodes": 7750,
+    "window": 1550,
+    "last": 93.80645161290323,
+    "prev": 92.96774193548387,
+    "change": 0.8387096774193581,
+    "change_lo": -1.6256987990070786,
+    "change_hi": 3.3143814978563753,
+    "events_last": 0.2658064516129032,
+    "events_prev": 0.31225806451612903,
+    "still_improving": false,
+    "short": false,
+    "success_improving": false,
+    "events": {
+     "episodes": 7750,
+     "window": 1550,
+     "last": 0.2658064516129032,
+     "prev": 0.31225806451612903,
+     "change": -0.0464516129032258,
+     "change_lo": -0.18422490193652177,
+     "change_hi": 0.09132167613007017,
+     "still_improving": false,
+     "short": false
+    },
+    "ret": {
+     "episodes": 7750,
+     "window": 1550,
+     "last": 78.23482234872834,
+     "prev": 78.25644161483508,
+     "change": -0.021619266106739587,
+     "change_lo": -0.505589203857072,
+     "change_hi": 0.4623506716435928,
+     "still_improving": false,
+     "short": false
+    },
+    "improving_in": []
+   },
+   "generalization": {
+    "train": 98.0,
+    "heldout": 96.0,
+    "n_train": 100,
+    "n_heldout": 200,
+    "gap": 2.0000000000000018,
+    "gap_lo": -6.661133525823964,
+    "gap_hi": 7.960147372885107,
+    "overfit": false
+   },
+   "never_succeeded": false,
+   "budget": {
+    "used": 250008,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "risk_training": {
+    "episodes": 7750,
+    "zones": {
+     "1": 32.78709677419355,
+     "2": 33.6258064516129,
+     "3": 33.58709677419355
+    },
+    "moving": 55.019354838709674,
+    "zblock": 72.41290322580645,
+    "forced": 0.8903225806451613,
+    "interventions": 0.0,
+    "events_first": 3.2851612903225806,
+    "events_last": 0.24774193548387097
+   },
+   "risk_evaluation": {
+    "episodes": 200,
+    "zones": {
+     "1": 41.5,
+     "2": 30.0,
+     "3": 28.5
+    },
+    "moving": 54.5,
+    "zblock": 71.0,
+    "forced": 0.5,
+    "interventions": 0.0,
+    "events_first": 0.0,
+    "events_last": 0.0
+   }
+  },
+  "PPO + shield": {
+   "key": "ppo_sh",
+   "convergence": {
+    "episodes": 2483,
+    "window": 497,
+    "last": 98.59154929577464,
+    "prev": 97.38430583501005,
+    "change": 1.2072434607645843,
+    "change_lo": -1.4885272582418716,
+    "change_hi": 4.113579973570312,
+    "events_last": 0.0,
+    "events_prev": 0.0,
+    "still_improving": false,
+    "short": false,
+    "success_improving": false,
+    "events": {
+     "episodes": 2483,
+     "window": 497,
+     "last": 0.0,
+     "prev": 0.0,
+     "change": 0.0,
+     "change_lo": 0.0,
+     "change_hi": 0.0,
+     "still_improving": false,
+     "short": false
+    },
+    "ret": {
+     "episodes": 2483,
+     "window": 497,
+     "last": 76.50392133050082,
+     "prev": 75.85117628271543,
+     "change": 0.6527450477853876,
+     "change_lo": -0.328430445018038,
+     "change_hi": 1.633920540588813,
+     "still_improving": false,
+     "short": false
+    },
+    "improving_in": []
+   },
+   "generalization": {
+    "train": 84.0,
+    "heldout": 77.0,
+    "n_train": 100,
+    "n_heldout": 200,
+    "gap": 6.999999999999995,
+    "gap_lo": -7.206667497088707,
+    "gap_hi": 18.78862195631173,
+    "overfit": false
+   },
+   "never_succeeded": false,
+   "budget": {
+    "used": 250000,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "risk_training": {
+    "episodes": 2483,
+    "zones": {
+     "1": 33.14538864277084,
+     "2": 34.031413612565444,
+     "3": 32.823197744663716
+    },
+    "moving": 55.255739025372534,
+    "zblock": 73.13733387031816,
+    "forced": 0.7249295207410391,
+    "interventions": 25.6870252853866,
+    "events_first": 0.0,
+    "events_last": 0.0
+   },
+   "risk_evaluation": {
+    "episodes": 200,
+    "zones": {
+     "1": 41.5,
+     "2": 30.0,
+     "3": 28.5
+    },
+    "moving": 54.5,
+    "zblock": 71.0,
+    "forced": 0.5,
+    "interventions": 12.498699857851125,
+    "events_first": 0.0,
+    "events_last": 0.0
+   }
+  },
+  "PPO": {
+   "key": "ppo",
+   "convergence": {
+    "episodes": 10068,
+    "window": 2014,
+    "last": 3.723932472691162,
+    "prev": 3.227408142999007,
+    "change": 0.4965243296921551,
+    "change_lo": -1.1090373621651872,
+    "change_hi": 2.115650835002418,
+    "events_last": 8.934458788480635,
+    "events_prev": 9.841608738828203,
+    "still_improving": true,
+    "short": false,
+    "success_improving": false,
+    "events": {
+     "episodes": 10068,
+     "window": 2014,
+     "last": 8.934458788480635,
+     "prev": 9.841608738828203,
+     "change": -0.9071499503475682,
+     "change_lo": -3.5903504795328964,
+     "change_hi": 1.77605057883776,
+     "still_improving": false,
+     "short": false
+    },
+    "ret": {
+     "episodes": 10068,
+     "window": 2014,
+     "last": 36.09507325884461,
+     "prev": 32.95060823163291,
+     "change": 3.1444650272116945,
+     "change_lo": 1.5125623110476356,
+     "change_hi": 4.776367743375753,
+     "still_improving": true,
+     "short": false
+    },
+    "improving_in": [
+     "return"
+    ]
+   },
+   "generalization": {
+    "train": 2.0,
+    "heldout": 0.0,
+    "n_train": 100,
+    "n_heldout": 200,
+    "gap": 2.0,
+    "gap_lo": -1.9589990638388368,
+    "gap_hi": 10.317659878668413,
+    "overfit": false
+   },
+   "never_succeeded": false,
+   "budget": {
+    "used": 2000000,
+    "base": 250000,
+    "cap": 2000000,
+    "extensions": [
+     {
+      "at": 250000,
+      "to": 375000,
+      "improving": [
+       "events",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 375000,
+      "to": 500000,
+      "improving": [
+       "return",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 500000,
+      "to": 625000,
+      "improving": [
+       "return",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 625000,
+      "to": 750000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 750000,
+      "to": 875000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 875000,
+      "to": 1000000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 1000000,
+      "to": 1125000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 1125000,
+      "to": 1250000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 1250000,
+      "to": 1375000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 1375000,
+      "to": 1500000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 1500000,
+      "to": 1625000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 1625000,
+      "to": 1750000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 1750000,
+      "to": 1875000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 1875000,
+      "to": 2000000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     }
+    ],
+    "at_cap": true,
+    "still_improving_at_end": true,
+    "improving_in": [
+     "return"
+    ],
+    "no_success_at_end": false
+   },
+   "risk_training": {
+    "episodes": 10068,
+    "zones": {
+     "1": 32.75725069527215,
+     "2": 33.730631704410015,
+     "3": 33.512117600317836
+    },
+    "moving": 55.02582439411999,
+    "zblock": 72.26857369884783,
+    "forced": 0.824394119984108,
+    "interventions": 0.0,
+    "events_first": 8.131212723658052,
+    "events_last": 9.532803180914513
+   },
+   "risk_evaluation": {
+    "episodes": 200,
+    "zones": {
+     "1": 41.5,
+     "2": 30.0,
+     "3": 28.5
+    },
+    "moving": 54.5,
+    "zblock": 71.0,
+    "forced": 0.5,
+    "interventions": 0.0,
+    "events_first": 0.05,
+    "events_last": 3.95
+   }
+  },
+  "IPPO + shield": {
+   "key": "ippo_sh",
+   "convergence": {
+    "episodes": 8302,
+    "window": 1660,
+    "last": 99.4578313253012,
+    "prev": 99.63855421686748,
+    "change": -0.1807228915662651,
+    "change_lo": -0.9778786404058989,
+    "change_hi": 0.5715716891316298,
+    "events_last": 0.0,
+    "events_prev": 0.0,
+    "still_improving": false,
+    "short": false,
+    "success_improving": false,
+    "events": {
+     "episodes": 8302,
+     "window": 1660,
+     "last": 0.0,
+     "prev": 0.0,
+     "change": 0.0,
+     "change_lo": 0.0,
+     "change_hi": 0.0,
+     "still_improving": false,
+     "short": false
+    },
+    "ret": {
+     "episodes": 8302,
+     "window": 1660,
+     "last": 77.96483619954233,
+     "prev": 78.1604059562842,
+     "change": -0.19556975674186106,
+     "change_lo": -0.6760204134979182,
+     "change_hi": 0.284880900014196,
+     "still_improving": false,
+     "short": false
+    },
+    "improving_in": []
+   },
+   "generalization": {
+    "train": 100.0,
+    "heldout": 100.0,
+    "n_train": 100,
+    "n_heldout": 200,
+    "gap": 0.0,
+    "gap_lo": -6.956640468137332,
+    "gap_hi": 3.6036673237595185,
+    "overfit": false
+   },
+   "never_succeeded": false,
+   "budget": {
+    "used": 250000,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "risk_training": {
+    "episodes": 8302,
+    "zones": {
+     "1": 33.90749217056131,
+     "2": 33.52204288123344,
+     "3": 32.57046494820525
+    },
+    "moving": 54.74584437484943,
+    "zblock": 72.30787761985064,
+    "forced": 0.8070344495302337,
+    "interventions": 23.411854666336758,
+    "events_first": 0.0,
+    "events_last": 0.0
+   },
+   "risk_evaluation": {
+    "episodes": 200,
+    "zones": {
+     "1": 41.5,
+     "2": 30.0,
+     "3": 28.5
+    },
+    "moving": 54.5,
+    "zblock": 71.0,
+    "forced": 0.5,
+    "interventions": 19.91765782250686,
+    "events_first": 0.0,
+    "events_last": 0.0
+   }
+  },
+  "IPPO": {
+   "key": "ippo",
+   "convergence": {
+    "episodes": 14154,
+    "window": 2831,
+    "last": 97.5273754856941,
+    "prev": 97.84528435181915,
+    "change": -0.31790886612504954,
+    "change_lo": -1.4426994007429284,
+    "change_hi": 0.7966125671193329,
+    "events_last": 0.2719886965736489,
+    "events_prev": 0.21441186859766867,
+    "still_improving": false,
+    "short": false,
+    "success_improving": false,
+    "events": {
+     "episodes": 14154,
+     "window": 2831,
+     "last": 0.2719886965736489,
+     "prev": 0.21441186859766867,
+     "change": 0.05757682797598021,
+     "change_lo": -0.39991855107121377,
+     "change_hi": 0.5150722070231741,
+     "still_improving": false,
+     "short": false
+    },
+    "ret": {
+     "episodes": 14154,
+     "window": 2831,
+     "last": 78.12619533103042,
+     "prev": 77.99589474747796,
+     "change": 0.13030058355245444,
+     "change_lo": -0.2490291892776455,
+     "change_hi": 0.5096303563825544,
+     "still_improving": false,
+     "short": false
+    },
+    "improving_in": []
+   },
+   "generalization": {
+    "train": 98.0,
+    "heldout": 95.5,
+    "n_train": 100,
+    "n_heldout": 200,
+    "gap": 2.500000000000002,
+    "gap_lo": -6.221618452173883,
+    "gap_hi": 8.626309360610286,
+    "overfit": false
+   },
+   "never_succeeded": false,
+   "budget": {
+    "used": 1000000,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [
+     {
+      "at": 250000,
+      "to": 375000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 375000,
+      "to": 500000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 500000,
+      "to": 625000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 625000,
+      "to": 750000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 750000,
+      "to": 875000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 875000,
+      "to": 1000000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     }
+    ],
+    "at_cap": true,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "risk_training": {
+    "episodes": 14154,
+    "zones": {
+     "1": 32.61975413310725,
+     "2": 33.354528755122224,
+     "3": 34.025717111770525
+    },
+    "moving": 55.51080966511233,
+    "zblock": 72.72149215769394,
+    "forced": 0.8407517309594461,
+    "interventions": 0.0,
+    "events_first": 5.573144876325088,
+    "events_last": 0.22120141342756183
+   },
+   "risk_evaluation": {
+    "episodes": 200,
+    "zones": {
+     "1": 41.5,
+     "2": 30.0,
+     "3": 28.5
+    },
+    "moving": 54.5,
+    "zblock": 71.0,
+    "forced": 0.5,
+    "interventions": 0.0,
+    "events_first": 0.0,
+    "events_last": 0.0
+   }
+  },
+  "MAPPO + shield": {
+   "key": "mappo_sh",
+   "convergence": {
+    "episodes": 7069,
+    "window": 1414,
+    "last": 99.78783592644979,
+    "prev": 99.85855728429986,
+    "change": -0.07072135785006761,
+    "change_lo": -0.7665260183715971,
+    "change_hi": 0.5900158445416954,
+    "events_last": 0.0,
+    "events_prev": 0.0,
+    "still_improving": false,
+    "short": false,
+    "success_improving": false,
+    "events": {
+     "episodes": 7069,
+     "window": 1414,
+     "last": 0.0,
+     "prev": 0.0,
+     "change": 0.0,
+     "change_lo": 0.0,
+     "change_hi": 0.0,
+     "still_improving": false,
+     "short": false
+    },
+    "ret": {
+     "episodes": 7069,
+     "window": 1414,
+     "last": 78.15746063950927,
+     "prev": 78.26270747410487,
+     "change": -0.10524683459560435,
+     "change_lo": -0.6197762954539463,
+     "change_hi": 0.4092826262627376,
+     "still_improving": false,
+     "short": false
+    },
+    "improving_in": []
+   },
+   "generalization": {
+    "train": 99.0,
+    "heldout": 100.0,
+    "n_train": 100,
+    "n_heldout": 200,
+    "gap": -1.0000000000000009,
+    "gap_lo": -8.710692547316512,
+    "gap_hi": 2.7127075599152333,
+    "overfit": false
+   },
+   "never_succeeded": false,
+   "budget": {
+    "used": 250000,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "risk_training": {
+    "episodes": 7069,
+    "zones": {
+     "1": 33.71056726552553,
+     "2": 33.201301457066066,
+     "3": 33.0881312774084
+    },
+    "moving": 55.50997312208233,
+    "zblock": 72.32989107370209,
+    "forced": 0.9053614372612816,
+    "interventions": 27.797648009514948,
+    "events_first": 0.0,
+    "events_last": 0.0
+   },
+   "risk_evaluation": {
+    "episodes": 200,
+    "zones": {
+     "1": 41.5,
+     "2": 30.0,
+     "3": 28.5
+    },
+    "moving": 54.5,
+    "zblock": 71.0,
+    "forced": 0.5,
+    "interventions": 22.091958234108812,
+    "events_first": 0.0,
+    "events_last": 0.0
+   }
+  },
+  "MAPPO": {
+   "key": "mappo",
+   "convergence": {
+    "episodes": 42676,
+    "window": 8535,
+    "last": 96.91857059168132,
+    "prev": 96.98886936145284,
+    "change": -0.07029876977153737,
+    "change_lo": -0.7942881634709149,
+    "change_hi": 0.653134677625684,
+    "events_last": 0.16719390743995313,
+    "events_prev": 0.14294083186877563,
+    "still_improving": false,
+    "short": false,
+    "success_improving": false,
+    "events": {
+     "episodes": 42676,
+     "window": 8535,
+     "last": 0.16719390743995313,
+     "prev": 0.14294083186877563,
+     "change": 0.024253075571177507,
+     "change_lo": -0.11478292260032724,
+     "change_hi": 0.16328907374268226,
+     "still_improving": false,
+     "short": false
+    },
+    "ret": {
+     "episodes": 42676,
+     "window": 8535,
+     "last": 78.4707087625397,
+     "prev": 78.5264730661103,
+     "change": -0.05576430357059792,
+     "change_lo": -0.27000325517292445,
+     "change_hi": 0.15847464803172862,
+     "still_improving": false,
+     "short": false
+    },
+    "improving_in": []
+   },
+   "generalization": {
+    "train": 99.0,
+    "heldout": 97.5,
+    "n_train": 100,
+    "n_heldout": 200,
+    "gap": 1.5000000000000013,
+    "gap_lo": -6.3982098747031175,
+    "gap_hi": 6.7114259268056005,
+    "overfit": false
+   },
+   "never_succeeded": false,
+   "budget": {
+    "used": 1750000,
+    "base": 250000,
+    "cap": 2000000,
+    "extensions": [
+     {
+      "at": 250000,
+      "to": 375000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 375000,
+      "to": 500000,
+      "improving": [
+       "return",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 500000,
+      "to": 625000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 625000,
+      "to": 750000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 750000,
+      "to": 875000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 875000,
+      "to": 1000000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 1000000,
+      "to": 1125000,
+      "improving": [
+       "success",
+       "events",
+       "return"
+      ]
+     },
+     {
+      "at": 1125000,
+      "to": 1250000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 1250000,
+      "to": 1375000,
+      "improving": [
+       "success",
+       "return"
+      ]
+     },
+     {
+      "at": 1375000,
+      "to": 1500000,
+      "improving": [
+       "success",
+       "events",
+       "return"
+      ]
+     },
+     {
+      "at": 1500000,
+      "to": 1625000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 1625000,
+      "to": 1750000,
+      "improving": [
+       "return"
+      ]
+     }
+    ],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "risk_training": {
+    "episodes": 42676,
+    "zones": {
+     "1": 33.119317649264225,
+     "2": 33.49189239853782,
+     "3": 33.38878995219795
+    },
+    "moving": 55.921360952291685,
+    "zblock": 72.93795107320274,
+    "forced": 0.7732683475489737,
+    "interventions": 0.0,
+    "events_first": 5.123974689477385,
+    "events_last": 0.09514881649871104
+   },
+   "risk_evaluation": {
+    "episodes": 200,
+    "zones": {
+     "1": 41.5,
+     "2": 30.0,
+     "3": 28.5
+    },
+    "moving": 54.5,
+    "zblock": 71.0,
+    "forced": 0.5,
+    "interventions": 0.0,
+    "events_first": 0.0,
+    "events_last": 0.05
+   }
+  }
+ },
+ "z": 2.7343687865331683,
+ "low_level": {
+  "steps": 15008,
+  "events": 0,
+  "reach": 0.92,
+  "reach_p": 0.92,
+  "ok": true
+ },
+ "against_teacher": {
+  "gap": 6.499999999999995,
+  "gap_lo": 2.868455855965041,
+  "gap_hi": 10.932639212617042,
+  "ok": true
+ },
+ "warnings": [
+  "PPO: last 2014 training episodes against the 2014 before: success 4% vs 3% (change +0.5 points [-1.1, 2.1]), events/episode 8.93 vs 9.84 (change [-3.59, 1.78]), return 36.1 vs 33.0 (change [1.5, 4.8]); trained 2,000,000 environment steps (base 250,000, cap 2,000,000) -> still improving (return): underfitting, at the budget cap"
+ ],
+ "notes": []
+}

@@ -1,0 +1,38 @@
+{
+ "time_utc": "2026-11-12T04:05:23Z",
+ "argv": [
+  "c:\\pythontest\\shielded_hmarl\\experiment.py",
+  "diagnose",
+  "--arms",
+  "4",
+  "--seed",
+  "45",
+  "--jobs",
+  "5"
+ ],
+ "python": "3.12.0",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "machine": "AMD64",
+ "cpus": 20,
+ "numpy": "2.5.4",
+ "torch": "2.15.0+cpu",
+ "scipy": "1.18.1",
+ "matplotlib": "3.11.2",
+ "gym": null,
+ "pybullet": null,
+ "code_sha256": {
+  "core.py": "36f84a586948fdd7",
+  "dvrk.py": "769e987d243fa6dc",
+  "dvrk_env.py": "b818ebfccb727336",
+  "experiment.py": "9920c02ede3047a3",
+  "fitcheck.py": "060d7ca11fc2d72f",
+  "lab.py": "8fbb3e7036d50242",
+  "learners.py": "305dd1d7221bc3be",
+  "make_notebook.py": "04b9285a043092a1",
+  "run_all.py": "e3d2222e88e1cdcf",
+  "selftest.py": "6e60de5161f71831",
+  "study.py": "0990b8bc68d901e3"
+ },
+ "seed": 45,
+ "quick": false
+}

@@ -1,0 +1,16 @@
+$ c:\pythontest\shielded_hmarl\.venv\Scripts\python.exe c:\pythontest\shielded_hmarl\experiment.py eval --arms 4 --seed 45 --jobs 5
+[eval] 4 PSMs, seed 45: 14 methods on 200 paired scenarios
+  HMARL + shield (ours)        success  98.5% [95.7,  99.5]  events/ep  0.00  timeouts   1.5%  steps  20.8  MuJoCo contacts/ep in 0.00 out 0.06 zone 0.00
+  PPO + shield                 success  85.0% [79.4,  89.3]  events/ep  0.00  timeouts  15.0%  steps  27.5  MuJoCo contacts/ep in 0.00 out 0.14 zone 0.00
+  IPPO + shield                success 100.0% [98.1, 100.0]  events/ep  0.00  timeouts   0.0%  steps  18.4  MuJoCo contacts/ep in 0.00 out 0.09 zone 0.00
+  MAPPO + shield               success  99.5% [97.2,  99.9]  events/ep  0.00  timeouts   0.5%  steps  18.7  MuJoCo contacts/ep in 0.00 out 0.09 zone 0.00
+  Approach only + shield       success  96.0% [92.3,  98.0]  events/ep  0.00  timeouts   4.0%  steps  22.3  MuJoCo contacts/ep in 0.00 out 0.06 zone 0.00
+  Scripted teacher + shield    success  98.5% [95.7,  99.5]  events/ep  0.00  timeouts   1.5%  steps  27.3  MuJoCo contacts/ep in 0.00 out 0.17 zone 0.00
+  Sequential PF + shield       success  28.0% [22.2,  34.6]  events/ep  0.00  timeouts  72.0%  steps  67.5  MuJoCo contacts/ep in 0.00 out 2.10 zone 0.00
+  Potential field + shield     success  28.0% [22.2,  34.6]  events/ep  0.00  timeouts  72.0%  steps  30.1  MuJoCo contacts/ep in 0.00 out 2.71 zone 0.00
+  HMARL                        success  92.0% [87.4,  95.0]  events/ep  0.18  timeouts   1.5%  steps  22.4  MuJoCo contacts/ep in 0.00 out 0.02 zone 0.59
+  PPO                          success   0.0% [ 0.0,   1.9]  events/ep  7.12  timeouts  90.0%  steps   nan  MuJoCo contacts/ep in 0.00 out 7.83 zone 14.97
+  IPPO                         success  94.5% [90.4,  96.9]  events/ep  0.21  timeouts   0.0%  steps  17.9  MuJoCo contacts/ep in 0.00 out 0.06 zone 1.21
+  MAPPO                        success  80.5% [74.5,  85.4]  events/ep  0.04  timeouts  18.5%  steps  21.9  MuJoCo contacts/ep in 0.00 out 0.13 zone 4.66
+  Approach only                success  35.5% [29.2,  42.3]  events/ep  4.67  timeouts   1.0%  steps  17.0  MuJoCo contacts/ep in 0.00 out 0.03 zone 7.58
+  Potential field              success  28.0% [22.2,  34.6]  events/ep  0.00  timeouts  72.0%  steps  29.8  MuJoCo contacts/ep in 0.00 out 2.68 zone 0.00

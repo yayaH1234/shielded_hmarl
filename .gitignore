@@ -1,0 +1,14 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# local editor settings
+.vscode/
+
+# intermediate checkpoints of the sensitivity run (the final models are in experiment_cap2m/runs)
+experiment_cap2m/partial/
+
+# smoke-test outputs (MODE = 'quick'); their numbers are not results
+quick/

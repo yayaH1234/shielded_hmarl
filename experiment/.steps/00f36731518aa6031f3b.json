@@ -1,0 +1,31 @@
+{
+ "fingerprint": {
+  "cmd": "<python> <lab>/fitcheck.py --root . --seeds 45 46 47 48 49 50 51 52 53 54 --seeds4 45 46 47 48 49",
+  "code": {
+   "fitcheck.py": "060d7ca11fc2d72f70b8fd9b98a3d8f5c2a8a025aace054e25311deb977f81b0"
+  },
+  "inputs": {
+   "runs/arms3/seed45/diagnostics.json": "4eef819bfb9b592c370ef0aab974c8108717c4f805a6fa35d326aa3477ac22d5",
+   "runs/arms3/seed46/diagnostics.json": "314ca17cfb51d68ce77250539289d89d791030ebd47cb19ba81e4eedd2ea80d9",
+   "runs/arms3/seed47/diagnostics.json": "15eb201639d1e5de770d455687006e6cc8def43b5639666ff40f0011bd31220e",
+   "runs/arms3/seed48/diagnostics.json": "11b016aa09844893794cae913cb93a3047d92357e8f5b34e19f4a2a7d5e14cfd",
+   "runs/arms3/seed49/diagnostics.json": "7462e14c5c8296f5b8c28c332b954b4b40107d4849122869a2100b275596d2fe",
+   "runs/arms3/seed50/diagnostics.json": "94cfb4fc36a886f8fc5a351270625f9c39c58dc585f4495357db3a0fe820648c",
+   "runs/arms3/seed51/diagnostics.json": "83a87245a7513ecae112ca9b03a671b7669d0468bfa9ad0c6a35772c42177262",
+   "runs/arms3/seed52/diagnostics.json": "f92ed30993b3bf09396be18bce576390fe0c7eb9dffdfd0c72af1fb5186b9f81",
+   "runs/arms3/seed53/diagnostics.json": "f0e3738a444ccaba3770e396e0b47a66dd92126edb342b376917c1e64cf6a4eb",
+   "runs/arms3/seed54/diagnostics.json": "0dc2b4386cfcba4a7cdb2116ee4efb0e37e24209873b5beafcd117e103ba9338",
+   "runs/arms4/seed45/diagnostics.json": "04a83e87455c71cc677e0e2f3ed113110c9f8f15459ddb8ecada9a7556a94ff8",
+   "runs/arms4/seed46/diagnostics.json": "c8c1c78d9490bcc971669661dfffa0fb5bae1a94b87d8d78795a44d61c29e51b",
+   "runs/arms4/seed47/diagnostics.json": "fc8d4feaa2c6b57dfb1d72eaa479915d63f45714f923277ccf575e85cdb40d1c",
+   "runs/arms4/seed48/diagnostics.json": "84f8d28c383bcfe5b484d0d426eeb0ea4ecd014e7dd0f0192b3d87d6d62e3086",
+   "runs/arms4/seed49/diagnostics.json": "3fc961cc0bb48010acc21d0b50a6bd4bd6eb6e715dd83ba0f194e9099d6fcb4b"
+  }
+ },
+ "outputs": [
+  "results/fit_checks.csv",
+  "results/fit_checks.json"
+ ],
+ "seconds": 0.7,
+ "finished": "2026-11-12 07:45:30"
+}

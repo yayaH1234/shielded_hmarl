@@ -1,0 +1,10 @@
+# The experiment's environment: Python 3.11 or 3.12 (MuJoCo 4 needs 3.11 or later). CPU only.
+# Versions are lower bounds; the provenance records of every step keep the exact versions of each run.
+numpy>=1.24
+scipy>=1.10         # Wilcoxon (statistics)
+matplotlib>=3.7
+torch>=2.0          # the CPU build is enough: the networks are small and run single-threaded
+                    # (pip install torch --index-url https://download.pytorch.org/whl/cpu)
+mujoco>=4.0.1       # the dVRK arms (SurRoL's models in dvrk_models/): link-level contact check and figures
+                    # (MjSpec composition, tested with 4.0.1)
+jupyterlab          # only for the notebook; run_all.py needs none

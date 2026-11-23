@@ -1,0 +1,24 @@
+{
+ "fingerprint": {
+  "cmd": "<python> <lab>/experiment.py diagnose --arms 4 --seed 46",
+  "code": {
+   "core.py": "36f84a586948fdd7d530cd4fe2337665404f13e5506bbe326849dcabd0ca841b",
+   "dvrk.py": "769e987d243fa6dcbdd63432ec75b33d709cfb86725896eede23d9f983019cfc",
+   "dvrk_env.py": "b818ebfccb7273362f9686e65cbb8fa57ed321d4243abd1966379a1982149962",
+   "learners.py": "305dd1d7221bc3be40cafb0ef3894d2aeefd3a613104569a375bc3bf67b010af",
+   "experiment.py": "694a458d7081c80c5875df15da3bd3a8c4d93fab4e5b79d2b2ce1ab768b8c56b",
+   "dvrk_models/psm/psm.urdf": "119d9b0416bb50dfdeb8509e622c5312a590173af0d5c49facc0983433aad020",
+   "dvrk_models/ecm/ecm.urdf": "1cb8c3b9a1368e0ea0aaeb88b76d5f2d14532f86d568f8cdc01b09c03d7804b2"
+  },
+  "inputs": {
+   "runs/arms4/seed46/models.pt": "24c734fa60ad897a93d398a47a95d52da2820528c503afe90b84ec78ebf20567",
+   "runs/arms4/seed46/episodes.json": "bcef4b8af2a99aeee19cfa01625303b8b49908d11c22b7cd2b2aa4cd3f69c986"
+  }
+ },
+ "outputs": [
+  "runs/arms4/seed46/diagnostics.json"
+ ],
+ "seconds": 24.0,
+ "finished": "2026-11-12 04:05:24",
+ "note": "2026-11-12: experiment.py hash updated after a figure-only fix (cmd_figures error bars clamped at 0; no training, evaluation or test code changed)"
+}

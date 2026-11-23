@@ -1,0 +1,446 @@
+[extend] 15 learner(s) extended by the rule under a cap of 2,000,000 steps: 3 PSMs seed 48 ppo, 3 PSMs seed 48 ippo, 3 PSMs seed 49 ippo, 3 PSMs seed 52 ppo, 3 PSMs seed 53 ppo, 4 PSMs seed 45 ppo, 4 PSMs seed 45 ippo, 4 PSMs seed 45 mappo, 4 PSMs seed 46 ippo, 4 PSMs seed 46 mappo, 4 PSMs seed 47 ppo, 4 PSMs seed 47 mappo, 4 PSMs seed 48 ippo, 4 PSMs seed 49 ppo, 4 PSMs seed 49 ippo
+[extend] to train: 15; reused from an earlier run: 0; 15 worker processes
+[extend] 3 PSMs seed 53 ppo    done in  30.5 min: 1,126,000 steps; 1 of 15 (31 min)
+[extend] 3 PSMs seed 52 ppo    done in  30.5 min: 1,126,000 steps; 2 of 15 (31 min)
+[extend] 4 PSMs seed 49 ppo    done in  32.2 min: 1,126,000 steps; 3 of 15 (32 min)
+[extend] 3 PSMs seed 48 ippo   done in  34.1 min: 1,126,000 steps; 4 of 15 (34 min)
+[extend] 3 PSMs seed 49 ippo   done in  34.7 min: 1,126,000 steps; 5 of 15 (35 min)
+[extend] 4 PSMs seed 45 ippo   done in  40.1 min: 1,250,000 steps; 6 of 15 (40 min)
+[extend] 4 PSMs seed 45 mappo  done in  41.6 min: 1,376,000 steps; 7 of 15 (42 min)
+[extend] 4 PSMs seed 46 ippo   done in  44.6 min: 1,500,000 steps; 8 of 15 (45 min)
+[extend] 3 PSMs seed 48 ppo    done in  48.0 min: 2,000,000 steps; 9 of 15 (48 min)
+[extend] 4 PSMs seed 47 ppo    done in  49.4 min: 2,000,000 steps; 10 of 15 (50 min)
+[extend] 4 PSMs seed 46 mappo  done in  49.6 min: 1,750,000 steps; 11 of 15 (50 min)
+[extend] 4 PSMs seed 45 ppo    done in  49.7 min: 2,000,000 steps; 12 of 15 (50 min)
+[extend] 4 PSMs seed 47 mappo  done in  49.8 min: 1,750,000 steps; 13 of 15 (50 min)
+[extend] 4 PSMs seed 49 ippo   done in  54.1 min: 2,000,000 steps; 14 of 15 (54 min)
+[extend] 4 PSMs seed 48 ippo   done in  54.6 min: 2,000,000 steps; 15 of 15 (55 min)
+[extend] 3 PSMs seed 48 ppo   : first 999,914 steps repeated exactly; trained to 2,000,000
+[extend] 3 PSMs seed 48 ippo  : first 999,994 steps repeated exactly; trained to 1,126,000
+[extend] 3 PSMs seed 49 ippo  : first 999,981 steps repeated exactly; trained to 1,126,000
+[extend] 3 PSMs seed 52 ppo   : first 999,999 steps repeated exactly; trained to 1,126,000
+[extend] 3 PSMs seed 53 ppo   : first 999,847 steps repeated exactly; trained to 1,126,000
+[extend] 4 PSMs seed 45 ppo   : first 999,915 steps repeated exactly; trained to 2,000,000
+[extend] 4 PSMs seed 45 ippo  : first 999,997 steps repeated exactly; trained to 1,250,000
+[extend] 4 PSMs seed 45 mappo : first 999,977 steps repeated exactly; trained to 1,376,000
+[extend] 4 PSMs seed 46 ippo  : first 999,964 steps repeated exactly; trained to 1,500,000
+[extend] 4 PSMs seed 46 mappo : first 999,969 steps repeated exactly; trained to 1,750,000
+[extend] 4 PSMs seed 47 ppo   : first 999,881 steps repeated exactly; trained to 2,000,000
+[extend] 4 PSMs seed 47 mappo : first 999,984 steps repeated exactly; trained to 1,750,000
+[extend] 4 PSMs seed 48 ippo  : first 999,994 steps repeated exactly; trained to 2,000,000
+[extend] 4 PSMs seed 49 ppo   : first 999,991 steps repeated exactly; trained to 1,126,000
+[extend] 4 PSMs seed 49 ippo  : first 999,961 steps repeated exactly; trained to 2,000,000
+[extend] repeat check: 15 of 15 extended learners repeated their first 1,000,000 steps exactly
+[extend] 3 PSMs seed 48 ppo    held-out safe success 1.0% -> 14.0%
+[extend] 3 PSMs seed 48 ippo   held-out safe success 98.0% -> 95.0%
+[extend] 3 PSMs seed 49 ippo   held-out safe success 99.0% -> 96.5%
+[extend] 3 PSMs seed 52 ppo    held-out safe success 0.5% -> 0.0%
+[extend] 3 PSMs seed 53 ppo    held-out safe success 1.0% -> 1.5%
+[extend] 4 PSMs seed 45 ppo    held-out safe success 0.0% -> 0.0%
+[extend] 4 PSMs seed 45 ippo   held-out safe success 94.5% -> 93.0%
+[extend] 4 PSMs seed 45 mappo  held-out safe success 80.5% -> 97.0%
+[extend] 4 PSMs seed 46 ippo   held-out safe success 49.0% -> 98.0%
+[extend] 4 PSMs seed 46 mappo  held-out safe success 35.5% -> 98.5%
+[extend] 4 PSMs seed 47 ppo    held-out safe success 0.0% -> 0.0%
+[extend] 4 PSMs seed 47 mappo  held-out safe success 70.0% -> 97.5%
+[extend] 4 PSMs seed 48 ippo   held-out safe success 83.0% -> 97.0%
+[extend] 4 PSMs seed 49 ppo    held-out safe success 0.0% -> 0.0%
+[extend] 4 PSMs seed 49 ippo   held-out safe success 67.0% -> 97.5%
+[diagnose] 3 PSMs, seed 48
+PASS  low level: reaches 99% of held-out solo goals, analytic controller 99%
+PASS  HMARL + shield (ours): last 1928 training episodes against the 1928 before: success 100% vs 100% (change +0.0 points [-0.4, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.4 vs 60.5 (change [-0.4, 0.3]); trained 250,012 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 9638 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/30/34%), a moving zone in 59% (56%), a zone across a straight path in 72% (72%); the shield changed 26.6% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.5 points [-6.5, 4.5])
+PASS  HMARL: last 1731 training episodes against the 1731 before: success 93% vs 96% (change -3.3 points [-5.5, -1.2]), events/episode 0.25 vs 0.15 (change [0.01, 0.20]), return 60.2 vs 60.2 (change [-0.3, 0.5]); trained 250,006 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 8656 training episodes with 1/2/3 zones in 32/33/35% of them (evaluation 36/30/34%), a moving zone in 58% (56%), a zone across a straight path in 74% (72%); safety events per training episode 1.39 in the first tenth, 0.25 in the last
+PASS  HMARL: success 94% on 100 of its training scenarios, 97% on 200 held-out ones (gap -3.0 points [-13.2, 3.6])
+PASS  PPO + shield: last 831 training episodes against the 831 before: success 100% vs 100% (change +0.1 points [-1.0, 1.3]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 59.4 vs 59.3 (change [-0.5, 0.7]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 4153 training episodes with 1/2/3 zones in 35/33/32% of them (evaluation 36/30/34%), a moving zone in 58% (56%), a zone across a straight path in 72% (72%); the shield changed 27.3% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 100% on 100 of its training scenarios, 98% on 200 held-out ones (gap +1.5 points [-5.6, 6.1])
+WARN  PPO: last 2165 training episodes against the 2165 before: success 30% vs 18% (change +12.1 points [8.6, 15.6]), events/episode 7.43 vs 6.74 (change [-1.55, 2.94]), return 39.3 vs 33.1 (change [4.7, 7.7]); trained 2,000,000 environment steps (base 250,000, cap 2,000,000) -> still improving (success, return): underfitting, at the budget cap
+PASS  PPO trained on scenes as risky as the evaluation: 10824 training episodes with 1/2/3 zones in 33/33/33% of them (evaluation 36/30/34%), a moving zone in 57% (56%), a zone across a straight path in 73% (72%); safety events per training episode 8.00 in the first tenth, 6.14 in the last
+PASS  PPO: success 18% on 100 of its training scenarios, 14% on 200 held-out ones (gap +4.0 points [-7.4, 17.7])
+PASS  IPPO + shield: last 1813 training episodes against the 1813 before: success 100% vs 100% (change +0.0 points [-0.5, 0.5]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.1 vs 60.1 (change [-0.3, 0.5]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 9066 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/30/34%), a moving zone in 58% (56%), a zone across a straight path in 73% (72%); the shield changed 24.7% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  IPPO: last 4973 training episodes against the 4973 before: success 98% vs 98% (change -0.1 points [-0.8, 0.7]), events/episode 0.06 vs 0.09 (change [-0.12, 0.07]), return 60.2 vs 60.1 (change [-0.1, 0.4]); trained 1,126,000 environment steps (base 250,000, cap 2,000,000)
+PASS  IPPO trained on scenes as risky as the evaluation: 24867 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 36/30/34%), a moving zone in 58% (56%), a zone across a straight path in 73% (72%); safety events per training episode 4.26 in the first tenth, 0.06 in the last
+PASS  IPPO: success 99% on 100 of its training scenarios, 95% on 200 held-out ones (gap +4.0 points [-4.2, 10.1])
+PASS  MAPPO + shield: last 1526 training episodes against the 1526 before: success 100% vs 100% (change +0.0 points [-0.5, 0.5]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 59.9 vs 60.0 (change [-0.6, 0.3]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 7632 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/30/34%), a moving zone in 58% (56%), a zone across a straight path in 73% (72%); the shield changed 29.0% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  MAPPO: last 1487 training episodes against the 1487 before: success 92% vs 90% (change +1.4 points [-1.5, 4.3]), events/episode 0.76 vs 0.87 (change [-0.77, 0.56]), return 58.6 vs 58.4 (change [-0.4, 0.8]); trained 750,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 7436 training episodes with 1/2/3 zones in 34/33/34% of them (evaluation 36/30/34%), a moving zone in 58% (56%), a zone across a straight path in 73% (72%); safety events per training episode 4.99 in the first tenth, 0.79 in the last
+PASS  MAPPO: success 92% on 100 of its training scenarios, 88% on 200 held-out ones (gap +4.5 points [-7.3, 13.6])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: -0.5 points [-2.8, 1.4]
+[diagnose] 1 warning(s); details in runs/arms3/seed48/diagnostics.json
+[diagnose] 3 PSMs, seed 49
+PASS  low level: reaches 99% of held-out solo goals, analytic controller 99%
+PASS  HMARL + shield (ours): last 1922 training episodes against the 1922 before: success 100% vs 100% (change +0.0 points [-0.4, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.5 vs 60.3 (change [-0.3, 0.5]); trained 250,009 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 9608 training episodes with 1/2/3 zones in 32/34/34% of them (evaluation 32/40/28%), a moving zone in 58% (58%), a zone across a straight path in 73% (75%); the shield changed 24.5% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  HMARL: last 1726 training episodes against the 1726 before: success 93% vs 96% (change -2.5 points [-4.7, -0.4]), events/episode 0.24 vs 0.16 (change [-0.01, 0.18]), return 60.2 vs 60.3 (change [-0.5, 0.3]); trained 250,026 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 8631 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 32/40/28%), a moving zone in 57% (58%), a zone across a straight path in 73% (75%); safety events per training episode 1.48 in the first tenth, 0.23 in the last
+PASS  HMARL: success 86% on 100 of its training scenarios, 84% on 200 held-out ones (gap +2.5 points [-10.9, 13.4])
+PASS  PPO + shield: last 863 training episodes against the 863 before: success 100% vs 99% (change +0.1 points [-1.1, 1.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 59.3 vs 59.4 (change [-0.7, 0.5]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 4316 training episodes with 1/2/3 zones in 33/32/35% of them (evaluation 32/40/28%), a moving zone in 56% (58%), a zone across a straight path in 73% (75%); the shield changed 26.0% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 100% on 100 of its training scenarios, 98% on 200 held-out ones (gap +2.0 points [-5.1, 6.9])
+PASS  PPO: last 502 training episodes against the 502 before: success 2% vs 2% (change +0.6 points [-2.1, 3.4]), events/episode 8.21 vs 6.73 (change [-4.23, 7.19]), return 19.1 vs 17.2 (change [-1.0, 4.9]); trained 500,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO trained on scenes as risky as the evaluation: 2508 training episodes with 1/2/3 zones in 31/34/34% of them (evaluation 32/40/28%), a moving zone in 59% (58%), a zone across a straight path in 73% (75%); safety events per training episode 16.72 in the first tenth, 9.03 in the last
+PASS  PPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap +0.0 points [-3.6, 7.0])
+PASS  IPPO + shield: last 1890 training episodes against the 1890 before: success 100% vs 100% (change +0.1 points [-0.4, 0.6]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.3 vs 60.2 (change [-0.2, 0.5]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 9451 training episodes with 1/2/3 zones in 33/34/34% of them (evaluation 32/40/28%), a moving zone in 59% (58%), a zone across a straight path in 73% (75%); the shield changed 26.0% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  IPPO: last 5758 training episodes against the 5758 before: success 98% vs 99% (change -1.0 points [-1.6, -0.3]), events/episode 0.11 vs 0.04 (change [-0.03, 0.18]), return 60.1 vs 60.2 (change [-0.3, 0.2]); trained 1,126,000 environment steps (base 250,000, cap 2,000,000)
+PASS  IPPO trained on scenes as risky as the evaluation: 28788 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 32/40/28%), a moving zone in 58% (58%), a zone across a straight path in 73% (75%); safety events per training episode 4.00 in the first tenth, 0.14 in the last
+PASS  IPPO: success 99% on 100 of its training scenarios, 96% on 200 held-out ones (gap +2.5 points [-5.5, 8.1])
+PASS  MAPPO + shield: last 1517 training episodes against the 1517 before: success 100% vs 100% (change +0.1 points [-0.4, 0.6]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.1 vs 60.2 (change [-0.5, 0.4]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 7587 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 32/40/28%), a moving zone in 59% (58%), a zone across a straight path in 73% (75%); the shield changed 30.4% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  MAPPO: last 252 training episodes against the 252 before: success 3% vs 3% (change +0.0 points [-5.0, 5.0]), events/episode 4.12 vs 3.94 (change [-2.73, 3.09]), return 19.0 vs 16.5 (change [-1.2, 6.3]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 1258 training episodes with 1/2/3 zones in 32/32/36% of them (evaluation 32/40/28%), a moving zone in 57% (58%), a zone across a straight path in 73% (75%); safety events per training episode 18.54 in the first tenth, 2.41 in the last
+PASS  MAPPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap -0.5 points [-4.5, 6.5])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: +0.0 points [-1.9, 1.9]
+[diagnose] 0 warning(s); details in runs/arms3/seed49/diagnostics.json
+[diagnose] 3 PSMs, seed 52
+PASS  low level: reaches 99% of held-out solo goals, analytic controller 99%
+PASS  HMARL + shield (ours): last 2882 training episodes against the 2882 before: success 99% vs 99% (change -0.1 points [-0.7, 0.6]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.4 vs 60.2 (change [-0.2, 0.4]); trained 375,013 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 14411 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 36/36/27%), a moving zone in 58% (51%), a zone across a straight path in 74% (77%); the shield changed 24.7% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 99% on 100 of its training scenarios, 100% on 200 held-out ones (gap -0.5 points [-8.2, 3.6])
+PASS  HMARL: last 1641 training episodes against the 1641 before: success 94% vs 96% (change -1.9 points [-4.0, 0.2]), events/episode 0.27 vs 0.15 (change [-0.03, 0.29]), return 59.9 vs 60.0 (change [-0.5, 0.4]); trained 250,027 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 8207 training episodes with 1/2/3 zones in 35/33/32% of them (evaluation 36/36/27%), a moving zone in 57% (51%), a zone across a straight path in 73% (77%); safety events per training episode 1.49 in the first tenth, 0.30 in the last
+PASS  HMARL: success 100% on 100 of its training scenarios, 97% on 200 held-out ones (gap +3.0 points [-4.2, 8.3])
+PASS  PPO + shield: last 913 training episodes against the 913 before: success 100% vs 100% (change -0.1 points [-1.1, 0.8]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 59.6 vs 59.6 (change [-0.6, 0.5]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 4564 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 36/36/27%), a moving zone in 58% (51%), a zone across a straight path in 74% (77%); the shield changed 26.8% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 99% on 100 of its training scenarios, 99% on 200 held-out ones (gap +0.0 points [-7.8, 4.4])
+PASS  PPO: last 1141 training episodes against the 1141 before: success 6% vs 6% (change +0.1 points [-2.6, 2.8]), events/episode 7.76 vs 8.42 (change [-4.01, 2.70]), return 23.7 vs 25.3 (change [-3.6, 0.4]); trained 1,126,000 environment steps (base 250,000, cap 2,000,000)
+PASS  PPO trained on scenes as risky as the evaluation: 5703 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 36/36/27%), a moving zone in 59% (51%), a zone across a straight path in 74% (77%); safety events per training episode 9.69 in the first tenth, 6.96 in the last
+PASS  PPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap +0.0 points [-3.6, 7.0])
+PASS  IPPO + shield: last 1867 training episodes against the 1867 before: success 100% vs 100% (change +0.0 points [-0.4, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.2 vs 60.2 (change [-0.4, 0.4]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 9335 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/36/27%), a moving zone in 57% (51%), a zone across a straight path in 73% (77%); the shield changed 24.4% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  IPPO: last 2882 training episodes against the 2882 before: success 98% vs 98% (change +0.2 points [-0.8, 1.3]), events/episode 0.06 vs 0.13 (change [-0.24, 0.09]), return 60.1 vs 59.9 (change [-0.1, 0.5]); trained 750,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO trained on scenes as risky as the evaluation: 14408 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 36/36/27%), a moving zone in 58% (51%), a zone across a straight path in 72% (77%); safety events per training episode 4.06 in the first tenth, 0.07 in the last
+PASS  IPPO: success 100% on 100 of its training scenarios, 98% on 200 held-out ones (gap +2.0 points [-5.1, 6.9])
+PASS  MAPPO + shield: last 1563 training episodes against the 1563 before: success 100% vs 100% (change +0.1 points [-0.4, 0.6]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.2 vs 60.0 (change [-0.3, 0.6]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 7817 training episodes with 1/2/3 zones in 32/34/34% of them (evaluation 36/36/27%), a moving zone in 59% (51%), a zone across a straight path in 74% (77%); the shield changed 28.5% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  MAPPO: last 3687 training episodes against the 3687 before: success 98% vs 99% (change -0.8 points [-1.7, -0.0]), events/episode 0.07 vs 0.09 (change [-0.16, 0.12]), return 60.2 vs 60.2 (change [-0.3, 0.2]); trained 876,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 18434 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/36/27%), a moving zone in 58% (51%), a zone across a straight path in 73% (77%); safety events per training episode 4.12 in the first tenth, 0.08 in the last
+PASS  MAPPO: success 95% on 100 of its training scenarios, 98% on 200 held-out ones (gap -2.5 points [-12.3, 3.7])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: +0.5 points [-1.6, 3.0]
+[diagnose] 0 warning(s); details in runs/arms3/seed52/diagnostics.json
+[diagnose] 3 PSMs, seed 53
+PASS  low level: reaches 98% of held-out solo goals, analytic controller 99%
+PASS  HMARL + shield (ours): last 1896 training episodes against the 1896 before: success 100% vs 100% (change +0.0 points [-0.4, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.3 vs 60.4 (change [-0.5, 0.3]); trained 250,017 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 9480 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 34/33/34%), a moving zone in 58% (60%), a zone across a straight path in 74% (73%); the shield changed 25.4% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  HMARL: last 1732 training episodes against the 1732 before: success 93% vs 95% (change -2.0 points [-4.2, 0.3]), events/episode 0.26 vs 0.19 (change [-0.04, 0.19]), return 60.2 vs 60.2 (change [-0.4, 0.4]); trained 250,012 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 8660 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 34/33/34%), a moving zone in 59% (60%), a zone across a straight path in 73% (73%); safety events per training episode 1.27 in the first tenth, 0.25 in the last
+PASS  HMARL: success 93% on 100 of its training scenarios, 96% on 200 held-out ones (gap -2.5 points [-13.2, 4.8])
+PASS  PPO + shield: last 1926 training episodes against the 1926 before: success 100% vs 100% (change -0.1 points [-0.6, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 59.9 vs 59.7 (change [-0.2, 0.6]); trained 376,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 9628 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 34/33/34%), a moving zone in 58% (60%), a zone across a straight path in 73% (73%); the shield changed 26.6% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 100% on 100 of its training scenarios, 99% on 200 held-out ones (gap +1.0 points [-6.0, 5.4])
+PASS  PPO: last 1153 training episodes against the 1153 before: success 12% vs 12% (change +0.6 points [-3.1, 4.4]), events/episode 8.24 vs 8.75 (change [-3.84, 2.83]), return 30.2 vs 29.2 (change [-1.0, 3.0]); trained 1,126,000 environment steps (base 250,000, cap 2,000,000)
+PASS  PPO trained on scenes as risky as the evaluation: 5763 training episodes with 1/2/3 zones in 32/34/34% of them (evaluation 34/33/34%), a moving zone in 58% (60%), a zone across a straight path in 74% (73%); safety events per training episode 6.02 in the first tenth, 9.04 in the last
+PASS  PPO: success 1% on 100 of its training scenarios, 2% on 200 held-out ones (gap -0.5 points [-5.2, 7.3])
+PASS  IPPO + shield: last 4572 training episodes against the 4572 before: success 99% vs 100% (change -0.7 points [-1.2, -0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.1 vs 60.4 (change [-0.5, 0.0]); trained 500,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 22859 training episodes with 1/2/3 zones in 33/33/33% of them (evaluation 34/33/34%), a moving zone in 58% (60%), a zone across a straight path in 73% (73%); the shield changed 23.2% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.5 points [-6.5, 4.5])
+PASS  IPPO: last 2591 training episodes against the 2591 before: success 99% vs 99% (change +0.1 points [-0.8, 1.0]), events/episode 0.06 vs 0.11 (change [-0.18, 0.08]), return 59.9 vs 59.9 (change [-0.3, 0.3]); trained 750,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO trained on scenes as risky as the evaluation: 12957 training episodes with 1/2/3 zones in 33/33/33% of them (evaluation 34/33/34%), a moving zone in 58% (60%), a zone across a straight path in 72% (73%); safety events per training episode 3.76 in the first tenth, 0.05 in the last
+PASS  IPPO: success 99% on 100 of its training scenarios, 99% on 200 held-out ones (gap +0.0 points [-7.8, 4.4])
+PASS  MAPPO + shield: last 1551 training episodes against the 1551 before: success 100% vs 100% (change +0.0 points [-0.5, 0.5]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 60.1 vs 59.9 (change [-0.2, 0.6]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 7754 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 34/33/34%), a moving zone in 58% (60%), a zone across a straight path in 72% (73%); the shield changed 28.1% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 99% on 100 of its training scenarios, 100% on 200 held-out ones (gap -1.0 points [-8.7, 2.7])
+PASS  MAPPO: last 3466 training episodes against the 3466 before: success 97% vs 97% (change +0.1 points [-1.0, 1.2]), events/episode 0.09 vs 0.08 (change [-0.05, 0.05]), return 60.1 vs 60.2 (change [-0.4, 0.2]); trained 876,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 17328 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 34/33/34%), a moving zone in 58% (60%), a zone across a straight path in 73% (73%); safety events per training episode 4.62 in the first tenth, 0.09 in the last
+PASS  MAPPO: success 98% on 100 of its training scenarios, 96% on 200 held-out ones (gap +2.0 points [-6.7, 8.0])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: +0.0 points [-1.9, 1.9]
+[diagnose] 0 warning(s); details in runs/arms3/seed53/diagnostics.json
+[diagnose] 4 PSMs, seed 45
+PASS  low level: reaches 92% of held-out solo goals, analytic controller 92%
+PASS  HMARL + shield (ours): last 1663 training episodes against the 1663 before: success 99% vs 99% (change +0.3 points [-0.8, 1.5]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.1 vs 78.1 (change [-0.5, 0.5]); trained 250,008 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 8317 training episodes with 1/2/3 zones in 33/34/34% of them (evaluation 36/38/26%), a moving zone in 56% (56%), a zone across a straight path in 73% (72%); the shield changed 31.4% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 98% on 100 of its training scenarios, 98% on 200 held-out ones (gap -0.5 points [-8.9, 4.4])
+PASS  HMARL: last 1532 training episodes against the 1532 before: success 92% vs 90% (change +1.7 points [-1.1, 4.5]), events/episode 0.30 vs 0.35 (change [-0.20, 0.10]), return 78.1 vs 77.9 (change [-0.3, 0.7]); trained 250,019 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 7659 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/38/26%), a moving zone in 55% (56%), a zone across a straight path in 72% (72%); safety events per training episode 2.21 in the first tenth, 0.28 in the last
+PASS  HMARL: success 94% on 100 of its training scenarios, 92% on 200 held-out ones (gap +2.0 points [-8.7, 9.9])
+PASS  PPO + shield: last 519 training episodes against the 519 before: success 99% vs 99% (change +0.6 points [-1.6, 2.9]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 76.8 vs 76.3 (change [-0.4, 1.3]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 2596 training episodes with 1/2/3 zones in 34/34/32% of them (evaluation 36/38/26%), a moving zone in 54% (56%), a zone across a straight path in 73% (72%); the shield changed 25.9% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 83% on 100 of its training scenarios, 85% on 200 held-out ones (gap -2.0 points [-15.7, 9.3])
+WARN  PPO: last 2014 training episodes against the 2014 before: success 4% vs 2% (change +1.4 points [-0.1, 2.9]), events/episode 9.97 vs 7.72 (change [-0.35, 4.86]), return 36.9 vs 34.8 (change [0.5, 3.6]); trained 2,000,000 environment steps (base 250,000, cap 2,000,000) -> still improving (return): underfitting, at the budget cap
+PASS  PPO trained on scenes as risky as the evaluation: 10070 training episodes with 1/2/3 zones in 33/33/33% of them (evaluation 36/38/26%), a moving zone in 55% (56%), a zone across a straight path in 72% (72%); safety events per training episode 10.55 in the first tenth, 10.50 in the last
+PASS  PPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap +0.0 points [-3.6, 7.0])
+PASS  IPPO + shield: last 1631 training episodes against the 1631 before: success 100% vs 100% (change +0.0 points [-0.6, 0.6]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.3 vs 78.2 (change [-0.4, 0.6]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 8155 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 36/38/26%), a moving zone in 55% (56%), a zone across a straight path in 73% (72%); the shield changed 24.1% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  IPPO: last 5617 training episodes against the 5617 before: success 98% vs 98% (change -0.4 points [-1.2, 0.3]), events/episode 0.09 vs 0.06 (change [-0.01, 0.07]), return 78.4 vs 78.4 (change [-0.3, 0.2]); trained 1,250,000 environment steps (base 250,000, cap 2,000,000)
+PASS  IPPO trained on scenes as risky as the evaluation: 28085 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/38/26%), a moving zone in 55% (56%), a zone across a straight path in 73% (72%); safety events per training episode 5.92 in the first tenth, 0.09 in the last
+PASS  IPPO: success 98% on 100 of its training scenarios, 93% on 200 held-out ones (gap +5.0 points [-4.0, 11.8])
+PASS  MAPPO + shield: last 1384 training episodes against the 1384 before: success 100% vs 100% (change +0.0 points [-0.7, 0.7]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.1 vs 77.9 (change [-0.3, 0.7]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 6918 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/38/26%), a moving zone in 55% (56%), a zone across a straight path in 71% (72%); the shield changed 26.9% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.5 points [-6.5, 4.5])
+PASS  MAPPO: last 5011 training episodes against the 5011 before: success 98% vs 98% (change +0.4 points [-0.4, 1.1]), events/episode 0.07 vs 0.06 (change [-0.05, 0.06]), return 78.4 vs 78.4 (change [-0.3, 0.3]); trained 1,376,000 environment steps (base 250,000, cap 2,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 25053 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 36/38/26%), a moving zone in 55% (56%), a zone across a straight path in 72% (72%); safety events per training episode 6.58 in the first tenth, 0.08 in the last
+PASS  MAPPO: success 100% on 100 of its training scenarios, 97% on 200 held-out ones (gap +3.0 points [-4.2, 8.3])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: +0.0 points [-2.1, 2.1]
+[diagnose] 1 warning(s); details in runs/arms4/seed45/diagnostics.json
+[diagnose] 4 PSMs, seed 46
+PASS  low level: reaches 92% of held-out solo goals, analytic controller 92%
+PASS  HMARL + shield (ours): last 1881 training episodes against the 1881 before: success 100% vs 100% (change +0.0 points [-0.4, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.5 vs 78.4 (change [-0.4, 0.5]); trained 250,012 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 9407 training episodes with 1/2/3 zones in 33/33/33% of them (evaluation 29/30/42%), a moving zone in 56% (55%), a zone across a straight path in 71% (80%); the shield changed 25.7% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  HMARL: last 1554 training episodes against the 1554 before: success 95% vs 93% (change +1.4 points [-1.0, 3.7]), events/episode 0.24 vs 0.33 (change [-0.24, 0.05]), return 78.5 vs 78.4 (change [-0.4, 0.6]); trained 250,021 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 7772 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 29/30/42%), a moving zone in 56% (55%), a zone across a straight path in 73% (80%); safety events per training episode 2.66 in the first tenth, 0.23 in the last
+PASS  HMARL: success 95% on 100 of its training scenarios, 96% on 200 held-out ones (gap -1.5 points [-11.4, 5.0])
+PASS  PPO + shield: last 1407 training episodes against the 1407 before: success 100% vs 100% (change +0.1 points [-0.5, 0.8]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 77.7 vs 77.6 (change [-0.4, 0.6]); trained 376,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 7037 training episodes with 1/2/3 zones in 34/33/32% of them (evaluation 29/30/42%), a moving zone in 55% (55%), a zone across a straight path in 72% (80%); the shield changed 25.3% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 100% on 100 of its training scenarios, 98% on 200 held-out ones (gap +2.0 points [-5.1, 6.9])
+PASS  PPO: last 876 training episodes against the 876 before: success 0% vs 0% (change -0.3 points [-1.5, 0.7]), events/episode 7.53 vs 5.76 (change [-1.39, 4.92]), return 22.9 vs 22.7 (change [-2.0, 2.3]); trained 876,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO trained on scenes as risky as the evaluation: 4382 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 29/30/42%), a moving zone in 55% (55%), a zone across a straight path in 73% (80%); safety events per training episode 13.18 in the first tenth, 5.27 in the last
+PASS  PPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap +0.0 points [-3.6, 7.0])
+PASS  IPPO + shield: last 1663 training episodes against the 1663 before: success 100% vs 100% (change -0.2 points [-0.8, 0.3]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.3 vs 78.5 (change [-0.6, 0.3]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 8316 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 29/30/42%), a moving zone in 54% (55%), a zone across a straight path in 73% (80%); the shield changed 23.6% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  IPPO: last 4925 training episodes against the 4925 before: success 98% vs 98% (change -0.1 points [-0.9, 0.6]), events/episode 0.11 vs 0.11 (change [-0.12, 0.13]), return 78.3 vs 78.1 (change [-0.1, 0.5]); trained 1,500,000 environment steps (base 250,000, cap 2,000,000)
+PASS  IPPO trained on scenes as risky as the evaluation: 24626 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 29/30/42%), a moving zone in 55% (55%), a zone across a straight path in 72% (80%); safety events per training episode 6.25 in the first tenth, 0.15 in the last
+PASS  IPPO: success 97% on 100 of its training scenarios, 98% on 200 held-out ones (gap -1.0 points [-9.9, 4.4])
+PASS  MAPPO + shield: last 1423 training episodes against the 1423 before: success 100% vs 100% (change +0.1 points [-0.4, 0.8]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.1 vs 78.1 (change [-0.5, 0.5]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 7116 training episodes with 1/2/3 zones in 34/32/34% of them (evaluation 29/30/42%), a moving zone in 55% (55%), a zone across a straight path in 72% (80%); the shield changed 28.1% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.5 points [-6.5, 4.5])
+PASS  MAPPO: last 7847 training episodes against the 7847 before: success 98% vs 98% (change +0.1 points [-0.5, 0.7]), events/episode 0.08 vs 0.06 (change [-0.04, 0.08]), return 78.5 vs 78.5 (change [-0.2, 0.2]); trained 1,750,000 environment steps (base 250,000, cap 2,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 39235 training episodes with 1/2/3 zones in 33/33/33% of them (evaluation 29/30/42%), a moving zone in 55% (55%), a zone across a straight path in 72% (80%); safety events per training episode 6.25 in the first tenth, 0.10 in the last
+PASS  MAPPO: success 99% on 100 of its training scenarios, 98% on 200 held-out ones (gap +0.5 points [-7.3, 5.2])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: +1.5 points [-0.6, 4.3]
+[diagnose] 0 warning(s); details in runs/arms4/seed46/diagnostics.json
+[diagnose] 4 PSMs, seed 47
+PASS  low level: reaches 92% of held-out solo goals, analytic controller 92%
+PASS  HMARL + shield (ours): last 1777 training episodes against the 1777 before: success 100% vs 100% (change -0.2 points [-0.8, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.2 vs 78.6 (change [-0.8, 0.1]); trained 250,011 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 8886 training episodes with 1/2/3 zones in 34/32/34% of them (evaluation 42/30/28%), a moving zone in 56% (54%), a zone across a straight path in 72% (71%); the shield changed 30.4% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.5 points [-6.5, 4.5])
+PASS  HMARL: last 1550 training episodes against the 1550 before: success 94% vs 93% (change +0.8 points [-1.6, 3.3]), events/episode 0.27 vs 0.31 (change [-0.18, 0.09]), return 78.2 vs 78.3 (change [-0.5, 0.5]); trained 250,008 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 7750 training episodes with 1/2/3 zones in 33/34/34% of them (evaluation 42/30/28%), a moving zone in 55% (54%), a zone across a straight path in 72% (71%); safety events per training episode 3.29 in the first tenth, 0.25 in the last
+PASS  HMARL: success 98% on 100 of its training scenarios, 96% on 200 held-out ones (gap +2.0 points [-6.7, 8.0])
+PASS  PPO + shield: last 497 training episodes against the 497 before: success 99% vs 97% (change +1.2 points [-1.5, 4.1]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 76.5 vs 75.9 (change [-0.3, 1.6]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 2483 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 42/30/28%), a moving zone in 55% (54%), a zone across a straight path in 73% (71%); the shield changed 25.7% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 84% on 100 of its training scenarios, 77% on 200 held-out ones (gap +7.0 points [-7.2, 18.8])
+WARN  PPO: last 2014 training episodes against the 2014 before: success 4% vs 3% (change +0.5 points [-1.1, 2.1]), events/episode 8.93 vs 9.84 (change [-3.59, 1.78]), return 36.1 vs 33.0 (change [1.5, 4.8]); trained 2,000,000 environment steps (base 250,000, cap 2,000,000) -> still improving (return): underfitting, at the budget cap
+PASS  PPO trained on scenes as risky as the evaluation: 10068 training episodes with 1/2/3 zones in 33/34/34% of them (evaluation 42/30/28%), a moving zone in 55% (54%), a zone across a straight path in 72% (71%); safety events per training episode 8.13 in the first tenth, 9.53 in the last
+PASS  PPO: success 2% on 100 of its training scenarios, 0% on 200 held-out ones (gap +2.0 points [-2.0, 10.3])
+PASS  IPPO + shield: last 1660 training episodes against the 1660 before: success 99% vs 100% (change -0.2 points [-1.0, 0.6]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.0 vs 78.2 (change [-0.7, 0.3]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 8302 training episodes with 1/2/3 zones in 34/34/33% of them (evaluation 42/30/28%), a moving zone in 55% (54%), a zone across a straight path in 72% (71%); the shield changed 23.4% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  IPPO: last 2831 training episodes against the 2831 before: success 98% vs 98% (change -0.3 points [-1.4, 0.8]), events/episode 0.27 vs 0.21 (change [-0.40, 0.52]), return 78.1 vs 78.0 (change [-0.2, 0.5]); trained 1,000,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO trained on scenes as risky as the evaluation: 14154 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 42/30/28%), a moving zone in 56% (54%), a zone across a straight path in 73% (71%); safety events per training episode 5.57 in the first tenth, 0.22 in the last
+PASS  IPPO: success 98% on 100 of its training scenarios, 96% on 200 held-out ones (gap +2.5 points [-6.2, 8.6])
+PASS  MAPPO + shield: last 1414 training episodes against the 1414 before: success 100% vs 100% (change -0.1 points [-0.8, 0.6]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.2 vs 78.3 (change [-0.6, 0.4]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 7069 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 42/30/28%), a moving zone in 56% (54%), a zone across a straight path in 72% (71%); the shield changed 27.8% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 99% on 100 of its training scenarios, 100% on 200 held-out ones (gap -1.0 points [-8.7, 2.7])
+PASS  MAPPO: last 8535 training episodes against the 8535 before: success 97% vs 97% (change -0.1 points [-0.8, 0.7]), events/episode 0.17 vs 0.14 (change [-0.11, 0.16]), return 78.5 vs 78.5 (change [-0.3, 0.2]); trained 1,750,000 environment steps (base 250,000, cap 2,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 42676 training episodes with 1/2/3 zones in 33/33/33% of them (evaluation 42/30/28%), a moving zone in 56% (54%), a zone across a straight path in 73% (71%); safety events per training episode 5.12 in the first tenth, 0.10 in the last
+PASS  MAPPO: success 99% on 100 of its training scenarios, 98% on 200 held-out ones (gap +1.5 points [-6.4, 6.7])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: +6.5 points [2.9, 10.9]
+[diagnose] 1 warning(s); details in runs/arms4/seed47/diagnostics.json
+[diagnose] 4 PSMs, seed 48
+PASS  low level: reaches 91% of held-out solo goals, analytic controller 92%
+PASS  HMARL + shield (ours): last 1850 training episodes against the 1850 before: success 100% vs 100% (change +0.0 points [-0.5, 0.5]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.5 vs 78.5 (change [-0.4, 0.5]); trained 250,018 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 9252 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/30/34%), a moving zone in 56% (54%), a zone across a straight path in 72% (71%); the shield changed 28.6% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  HMARL: last 1601 training episodes against the 1601 before: success 95% vs 94% (change +0.5 points [-1.7, 2.8]), events/episode 0.22 vs 0.28 (change [-0.19, 0.07]), return 78.3 vs 78.2 (change [-0.4, 0.6]); trained 250,019 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 8007 training episodes with 1/2/3 zones in 32/33/35% of them (evaluation 36/30/34%), a moving zone in 56% (54%), a zone across a straight path in 72% (71%); safety events per training episode 2.53 in the first tenth, 0.25 in the last
+PASS  HMARL: success 95% on 100 of its training scenarios, 96% on 200 held-out ones (gap -0.5 points [-10.5, 6.3])
+PASS  PPO + shield: last 515 training episodes against the 515 before: success 98% vs 99% (change -0.4 points [-2.9, 2.1]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 76.7 vs 76.2 (change [-0.4, 1.4]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 2576 training episodes with 1/2/3 zones in 35/32/33% of them (evaluation 36/30/34%), a moving zone in 55% (54%), a zone across a straight path in 73% (71%); the shield changed 24.3% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 83% on 100 of its training scenarios, 85% on 200 held-out ones (gap -2.0 points [-15.7, 9.3])
+PASS  PPO: last 1001 training episodes against the 1001 before: success 0% vs 1% (change -0.6 points [-1.9, 0.6]), events/episode 6.51 vs 7.51 (change [-4.04, 2.04]), return 24.4 vs 26.2 (change [-3.9, 0.3]); trained 1,000,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO trained on scenes as risky as the evaluation: 5003 training episodes with 1/2/3 zones in 35/33/32% of them (evaluation 36/30/34%), a moving zone in 55% (54%), a zone across a straight path in 74% (71%); safety events per training episode 7.88 in the first tenth, 7.37 in the last
+PASS  PPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap +0.0 points [-3.6, 7.0])
+PASS  IPPO + shield: last 1557 training episodes against the 1557 before: success 100% vs 100% (change -0.1 points [-0.6, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.3 vs 78.3 (change [-0.4, 0.5]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 7787 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/30/34%), a moving zone in 56% (54%), a zone across a straight path in 72% (71%); the shield changed 25.0% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+WARN  IPPO: last 10434 training episodes against the 10434 before: success 97% vs 97% (change +0.7 points [0.1, 1.4]), events/episode 0.15 vs 0.16 (change [-0.10, 0.08]), return 78.5 vs 78.5 (change [-0.2, 0.2]); trained 2,000,000 environment steps (base 250,000, cap 2,000,000) -> still improving (success): underfitting, at the budget cap
+PASS  IPPO trained on scenes as risky as the evaluation: 52172 training episodes with 1/2/3 zones in 33/33/33% of them (evaluation 36/30/34%), a moving zone in 55% (54%), a zone across a straight path in 73% (71%); safety events per training episode 5.76 in the first tenth, 0.12 in the last
+PASS  IPPO: success 99% on 100 of its training scenarios, 97% on 200 held-out ones (gap +2.0 points [-6.0, 7.4])
+PASS  MAPPO + shield: last 1385 training episodes against the 1385 before: success 100% vs 100% (change -0.1 points [-0.9, 0.5]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.0 vs 78.2 (change [-0.7, 0.4]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 6927 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 36/30/34%), a moving zone in 55% (54%), a zone across a straight path in 73% (71%); the shield changed 27.0% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  MAPPO: last 510 training episodes against the 510 before: success 12% vs 9% (change +3.5 points [-1.8, 8.9]), events/episode 4.75 vs 5.69 (change [-3.77, 1.88]), return 39.2 vs 38.4 (change [-2.5, 4.2]); trained 500,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 2548 training episodes with 1/2/3 zones in 34/32/34% of them (evaluation 36/30/34%), a moving zone in 56% (54%), a zone across a straight path in 73% (71%); safety events per training episode 19.35 in the first tenth, 5.06 in the last
+PASS  MAPPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap -0.5 points [-4.5, 6.5])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: +1.5 points [-0.6, 4.3]
+[diagnose] 1 warning(s); details in runs/arms4/seed48/diagnostics.json
+[diagnose] 4 PSMs, seed 49
+PASS  low level: reaches 92% of held-out solo goals, analytic controller 92%
+PASS  HMARL + shield (ours): last 1809 training episodes against the 1809 before: success 100% vs 100% (change +0.0 points [-0.5, 0.5]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.6 vs 78.7 (change [-0.6, 0.3]); trained 250,005 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL + shield (ours) trained on scenes as risky as the evaluation: 9046 training episodes with 1/2/3 zones in 32/34/34% of them (evaluation 32/40/28%), a moving zone in 55% (53%), a zone across a straight path in 73% (70%); the shield changed 29.5% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  HMARL + shield (ours): success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.5 points [-6.5, 4.5])
+PASS  HMARL: last 1682 training episodes against the 1682 before: success 94% vs 94% (change +0.3 points [-2.0, 2.6]), events/episode 0.25 vs 0.23 (change [-0.11, 0.14]), return 78.5 vs 78.4 (change [-0.4, 0.6]); trained 250,012 environment steps (base 250,000, cap 1,000,000)
+PASS  HMARL trained on scenes as risky as the evaluation: 8410 training episodes with 1/2/3 zones in 34/33/33% of them (evaluation 32/40/28%), a moving zone in 55% (53%), a zone across a straight path in 72% (70%); safety events per training episode 2.27 in the first tenth, 0.26 in the last
+PASS  HMARL: success 97% on 100 of its training scenarios, 98% on 200 held-out ones (gap -0.5 points [-9.5, 5.1])
+PASS  PPO + shield: last 510 training episodes against the 510 before: success 99% vs 98% (change +1.6 points [-0.8, 4.3]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 76.7 vs 76.1 (change [-0.4, 1.6]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  PPO + shield trained on scenes as risky as the evaluation: 2550 training episodes with 1/2/3 zones in 33/32/35% of them (evaluation 32/40/28%), a moving zone in 55% (53%), a zone across a straight path in 72% (70%); the shield changed 26.4% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  PPO + shield: success 92% on 100 of its training scenarios, 86% on 200 held-out ones (gap +5.5 points [-6.4, 14.8])
+PASS  PPO: last 1127 training episodes against the 1127 before: success 1% vs 0% (change +0.4 points [-0.5, 1.4]), events/episode 7.73 vs 6.19 (change [-1.48, 4.56]), return 24.1 vs 23.2 (change [-1.0, 2.9]); trained 1,126,000 environment steps (base 250,000, cap 2,000,000)
+PASS  PPO trained on scenes as risky as the evaluation: 5633 training episodes with 1/2/3 zones in 32/34/34% of them (evaluation 32/40/28%), a moving zone in 56% (53%), a zone across a straight path in 74% (70%); safety events per training episode 11.21 in the first tenth, 8.06 in the last
+PASS  PPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap +0.0 points [-3.6, 7.0])
+PASS  IPPO + shield: last 1670 training episodes against the 1670 before: success 100% vs 100% (change +0.0 points [-0.4, 0.4]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.4 vs 78.2 (change [-0.3, 0.7]); trained 250,000 environment steps (base 250,000, cap 1,000,000)
+PASS  IPPO + shield trained on scenes as risky as the evaluation: 8352 training episodes with 1/2/3 zones in 33/34/34% of them (evaluation 32/40/28%), a moving zone in 55% (53%), a zone across a straight path in 72% (70%); the shield changed 25.2% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  IPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+WARN  IPPO: last 8654 training episodes against the 8654 before: success 98% vs 97% (change +0.7 points [0.0, 1.4]), events/episode 0.17 vs 0.16 (change [-0.11, 0.13]), return 78.4 vs 78.0 (change [0.2, 0.6]); trained 2,000,000 environment steps (base 250,000, cap 2,000,000) -> still improving (success, return): underfitting, at the budget cap
+PASS  IPPO trained on scenes as risky as the evaluation: 43268 training episodes with 1/2/3 zones in 33/33/34% of them (evaluation 32/40/28%), a moving zone in 56% (53%), a zone across a straight path in 72% (70%); safety events per training episode 4.82 in the first tenth, 0.14 in the last
+PASS  IPPO: success 98% on 100 of its training scenarios, 98% on 200 held-out ones (gap +0.5 points [-8.0, 5.9])
+PASS  MAPPO + shield: last 2742 training episodes against the 2742 before: success 100% vs 100% (change -0.0 points [-0.3, 0.2]), events/episode 0.00 vs 0.00 (change [0.00, 0.00]), return 78.5 vs 78.4 (change [-0.3, 0.5]); trained 376,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO + shield trained on scenes as risky as the evaluation: 13711 training episodes with 1/2/3 zones in 33/34/33% of them (evaluation 32/40/28%), a moving zone in 55% (53%), a zone across a straight path in 73% (70%); the shield changed 24.9% of its moving arm-steps; safety events per training episode 0.00 in the first tenth, 0.00 in the last
+PASS  MAPPO + shield: success 100% on 100 of its training scenarios, 100% on 200 held-out ones (gap +0.0 points [-7.0, 3.6])
+PASS  MAPPO: last 376 training episodes against the 376 before: success 1% vs 0% (change +0.5 points [-1.5, 2.9]), events/episode 4.66 vs 4.24 (change [-2.29, 3.14]), return 16.3 vs 18.8 (change [-5.6, 0.6]); trained 376,000 environment steps (base 250,000, cap 1,000,000)
+PASS  MAPPO trained on scenes as risky as the evaluation: 1880 training episodes with 1/2/3 zones in 33/32/35% of them (evaluation 32/40/28%), a moving zone in 57% (53%), a zone across a straight path in 72% (70%); safety events per training episode 13.68 in the first tenth, 4.61 in the last
+PASS  MAPPO: success 0% on 100 of its training scenarios, 0% on 200 held-out ones (gap +0.0 points [-3.6, 7.0])
+PASS  shielded hierarchy against the scripted teacher on the held-out scenarios: +0.0 points [-2.1, 2.1]
+[diagnose] 1 warning(s); details in runs/arms4/seed49/diagnostics.json
+[fit] 3 PSMs, 10 seed(s)
+PASS  low level: reaches 98-99% of held-out solo goals over 10 seed(s) (analytic controller 99%)
+PASS  HMARL + shield (ours), overfitting: success 99.9% on 1000 of its training scenarios, 99.9% on 2000 held-out ones; pooled gap +0.0 points, bootstrap 95% [-0.4, 0.2]
+PASS  HMARL + shield (ours), underfitting: training success over the last fifth of its runs 99.9%, the fifth before 99.9% (pooled change +0.0 points, bootstrap 95% [-0.1, 0.1]); stopped improving in 10 of 10 runs
+PASS  HMARL, overfitting: success 94.5% on 1000 of its training scenarios, 93.2% on 2000 held-out ones; pooled gap +1.2 points, bootstrap 95% [-1.1, 3.5]
+PASS  HMARL, underfitting: training success over the last fifth of its runs 93.6%, the fifth before 95.8% (pooled change -2.1 points, bootstrap 95% [-3.0, -1.3]); stopped improving in 10 of 10 runs
+PASS  PPO + shield, overfitting: success 99.8% on 1000 of its training scenarios, 99.2% on 2000 held-out ones; pooled gap +0.6 points, bootstrap 95% [0.0, 1.3]
+PASS  PPO + shield, underfitting: training success over the last fifth of its runs 99.8%, the fifth before 99.8% (pooled change +0.0 points, bootstrap 95% [-0.1, 0.2]); stopped improving in 10 of 10 runs
+PASS  PPO, overfitting: success 1.9% on 1000 of its training scenarios, 1.6% on 2000 held-out ones; pooled gap +0.3 points, bootstrap 95% [-0.5, 1.9]
+PASS  PPO, underfitting: training success over the last fifth of its runs 11.3%, the fifth before 7.9% (pooled change +3.4 points, bootstrap 95% [-0.1, 7.4]); stopped improving in 9 of 10 runs
+NOTE  PPO: 1 of 10 runs reached the cap (2,000,000) still improving (return in 1, success in 1); reported as underfitted at the cap
+PASS  IPPO + shield, overfitting: success 99.9% on 1000 of its training scenarios, 99.8% on 2000 held-out ones; pooled gap +0.1 points, bootstrap 95% [-0.4, 0.6]
+PASS  IPPO + shield, underfitting: training success over the last fifth of its runs 99.6%, the fifth before 99.9% (pooled change -0.3 points, bootstrap 95% [-0.6, -0.0]); stopped improving in 10 of 10 runs
+PASS  IPPO, overfitting: success 88.2% on 1000 of its training scenarios, 86.5% on 2000 held-out ones; pooled gap +1.6 points, bootstrap 95% [0.3, 3.3]
+PASS  IPPO, underfitting: training success over the last fifth of its runs 96.6%, the fifth before 96.6% (pooled change +0.0 points, bootstrap 95% [-0.5, 0.7]); stopped improving in 10 of 10 runs
+PASS  MAPPO + shield, overfitting: success 99.9% on 1000 of its training scenarios, 100.0% on 2000 held-out ones; pooled gap -0.1 points, bootstrap 95% [-0.5, 0.0]
+PASS  MAPPO + shield, underfitting: training success over the last fifth of its runs 100.0%, the fifth before 99.9% (pooled change +0.0 points, bootstrap 95% [-0.1, 0.1]); stopped improving in 10 of 10 runs
+PASS  MAPPO, overfitting: success 67.1% on 1000 of its training scenarios, 65.8% on 2000 held-out ones; pooled gap +1.3 points, bootstrap 95% [-0.7, 3.6]
+PASS  MAPPO, underfitting: training success over the last fifth of its runs 92.5%, the fifth before 92.3% (pooled change +0.2 points, bootstrap 95% [-0.3, 0.9]); stopped improving in 10 of 10 runs
+[fit] 4 PSMs, 5 seed(s)
+PASS  low level: reaches 91-92% of held-out solo goals over 5 seed(s) (analytic controller 92%)
+PASS  HMARL + shield (ours), overfitting: success 99.6% on 500 of its training scenarios, 99.5% on 1000 held-out ones; pooled gap +0.1 points, bootstrap 95% [-0.8, 0.8]
+PASS  HMARL + shield (ours), underfitting: training success over the last fifth of its runs 99.7%, the fifth before 99.6% (pooled change +0.0 points, bootstrap 95% [-0.2, 0.3]); stopped improving in 5 of 5 runs
+PASS  HMARL, overfitting: success 95.8% on 500 of its training scenarios, 95.5% on 1000 held-out ones; pooled gap +0.3 points, bootstrap 95% [-2.2, 2.8]
+PASS  HMARL, underfitting: training success over the last fifth of its runs 93.8%, the fifth before 92.9% (pooled change +0.9 points, bootstrap 95% [0.0, 1.9]); stopped improving in 5 of 5 runs
+PASS  PPO + shield, overfitting: success 88.4% on 500 of its training scenarios, 86.3% on 1000 held-out ones; pooled gap +2.1 points, bootstrap 95% [-2.8, 6.8]
+PASS  PPO + shield, underfitting: training success over the last fifth of its runs 99.3%, the fifth before 98.8% (pooled change +0.5 points, bootstrap 95% [-0.2, 1.4]); stopped improving in 5 of 5 runs
+PASS  PPO, overfitting: success 0.4% on 500 of its training scenarios, 0.0% on 1000 held-out ones; pooled gap +0.4 points, bootstrap 95% [0.0, 1.6]
+PASS  PPO, underfitting: training success over the last fifth of its runs 2.3%, the fifth before 1.8% (pooled change +0.5 points, bootstrap 95% [-0.4, 1.2]); stopped improving in 3 of 5 runs
+NOTE  PPO: 2 of 5 runs reached the cap (2,000,000) still improving (return in 2, success in 1); reported as underfitted at the cap
+PASS  IPPO + shield, overfitting: success 100.0% on 500 of its training scenarios, 100.0% on 1000 held-out ones; pooled gap +0.0 points, bootstrap 95% [0.0, 0.0]
+PASS  IPPO + shield, underfitting: training success over the last fifth of its runs 99.8%, the fifth before 99.9% (pooled change -0.1 points, bootstrap 95% [-0.2, 0.0]); stopped improving in 5 of 5 runs
+PASS  IPPO, overfitting: success 98.0% on 500 of its training scenarios, 96.2% on 1000 held-out ones; pooled gap +1.8 points, bootstrap 95% [-0.6, 4.3]
+PASS  IPPO, underfitting: training success over the last fifth of its runs 97.6%, the fifth before 97.3% (pooled change +0.3 points, bootstrap 95% [-0.4, 0.7]); stopped improving in 3 of 5 runs
+NOTE  IPPO: 2 of 5 runs reached the cap (2,000,000) still improving (return in 1, success in 2); reported as underfitted at the cap
+PASS  MAPPO + shield, overfitting: success 99.8% on 500 of its training scenarios, 99.8% on 1000 held-out ones; pooled gap +0.0 points, bootstrap 95% [-0.8, 0.6]
+PASS  MAPPO + shield, underfitting: training success over the last fifth of its runs 99.9%, the fifth before 99.9% (pooled change -0.0 points, bootstrap 95% [-0.2, 0.1]); stopped improving in 5 of 5 runs
+PASS  MAPPO, overfitting: success 59.6% on 500 of its training scenarios, 58.7% on 1000 held-out ones; pooled gap +0.9 points, bootstrap 95% [-0.4, 2.4]
+PASS  MAPPO, underfitting: training success over the last fifth of its runs 94.2%, the fifth before 94.0% (pooled change +0.2 points, bootstrap 95% [-0.2, 0.9]); stopped improving in 5 of 5 runs
+[fit] 0 warning(s), 3 note(s) over the pooled checks; details in .\results\fit_checks.json
+[pool] 3 PSMs, 10 seeds, 2000 paired held-out episodes per method
+  HMARL + shield (ours)        safe success  99.9% [99.6, 100.0] (seeds 99.9 +- 0.2)  events/ep  0.00  steps  20.5  MuJoCo contacts: 0.5% of episodes
+  PPO + shield                 safe success  99.2% [98.6,  99.5] (seeds 99.2 +- 0.6)  events/ep  0.00  steps  20.7  MuJoCo contacts: 0.7% of episodes
+  IPPO + shield                safe success  99.8% [99.5,  99.9] (seeds 99.8 +- 0.5)  events/ep  0.00  steps  18.6  MuJoCo contacts: 0.5% of episodes
+  MAPPO + shield               safe success 100.0% [99.8, 100.0] (seeds 100.0 +- 0.0)  events/ep  0.00  steps  18.4  MuJoCo contacts: 0.6% of episodes
+  Approach only + shield       safe success  98.6% [98.0,  99.0] (seeds 98.6 +- 1.0)  events/ep  0.00  steps  23.3  MuJoCo contacts: 0.5% of episodes
+  Scripted teacher + shield    safe success  99.5% [99.0,  99.7] (seeds 99.5 +- 0.9)  events/ep  0.00  steps  25.7  MuJoCo contacts: 0.6% of episodes
+  Sequential PF + shield       safe success  25.6% [23.7,  27.5] (seeds 25.6 +- 2.8)  events/ep  0.00  steps  57.6  MuJoCo contacts: 2.2% of episodes
+  Potential field + shield     safe success  25.6% [23.7,  27.6] (seeds 25.6 +- 2.8)  events/ep  0.00  steps  29.9  MuJoCo contacts: 2.3% of episodes
+  HMARL                        safe success  93.2% [92.1,  94.3] (seeds 93.2 +- 4.2)  events/ep  0.20  steps  20.7  MuJoCo contacts: 14.5% of episodes
+  PPO                          safe success   1.6% [ 1.1,   2.2] (seeds 1.6 +- 4.4)  events/ep  3.38  steps  62.6  MuJoCo contacts: 16.7% of episodes
+  IPPO                         safe success  86.5% [85.0,  88.0] (seeds 86.5 +- 30.7)  events/ep  0.20  steps  18.3  MuJoCo contacts: 3.8% of episodes
+  MAPPO                        safe success  65.8% [63.7,  67.9] (seeds 65.8 +- 45.6)  events/ep  0.29  steps  19.7  MuJoCo contacts: 8.7% of episodes
+  Approach only                safe success  34.1% [32.1,  36.3] (seeds 34.1 +- 2.2)  events/ep  5.01  steps  16.2  MuJoCo contacts: 74.8% of episodes
+  Potential field              safe success  25.5% [23.6,  27.5] (seeds 25.5 +- 2.9)  events/ep  0.03  steps  29.7  MuJoCo contacts: 2.3% of episodes
+[pool] primary family P (Holm over 9):
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - PPO + shield = +25.88 points [24.80, 27.10], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - IPPO + shield = +8.79 points [7.70, 9.89], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - MAPPO + shield = +11.77 points [11.17, 12.41], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, without shield: HMARL - PPO = +91.70 points [88.30, 94.60], p 0.0001, Holm 0.0009 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - IPPO = +6.70 points [-6.00, 27.50], p 0.6671, Holm 1.0000 -> no difference shown
+  safe success on held-out scenarios, without shield: HMARL - MAPPO = +27.40 points [2.85, 53.85], p 0.0199, Holm 0.0796 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - PPO = -3.18 events [-4.76, -1.82], p 0.0001, Holm 0.0009 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - IPPO = -0.01 events [-0.30, 0.19], p 0.9247, Holm 1.0000 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - MAPPO = -0.10 events [-0.36, 0.06], p 0.3234, Holm 0.9702 -> no difference shown
+[pool] secondary family S (Holm over 16):
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - PPO + shield = +0.75 points [0.30, 1.35], p 0.0005, Holm 0.0035 -> HMARL + shield (ours) better; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - IPPO + shield = +0.10 points [-0.25, 0.55], p 0.6834, Holm 1.0000 -> no difference shown; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - MAPPO + shield = -0.10 points [-0.35, 0.00], p 0.2543, Holm 0.7629 -> no difference shown; non-inferior (margin 2 points)
+  learning speed: area under the learning curve, base budget, without shield: HMARL - PPO = +85.31 points [85.00, 85.69], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - IPPO = +83.04 points [81.93, 83.98], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - MAPPO = +84.14 points [83.46, 84.78], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - PPO = -21.09 events [-23.20, -18.83], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - IPPO = -7.79 events [-10.65, -5.36], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - MAPPO = -9.70 events [-12.30, -7.24], p 0.0001, Holm 0.0016 -> HMARL better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Approach only + shield = +1.30 points [0.55, 2.15], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Approach only + shield = -2.84 steps [-3.56, -2.23], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Scripted teacher + shield = +0.45 points [-0.05, 1.15], p 0.1023, Holm 0.4092 -> no difference shown
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Scripted teacher + shield = -5.21 steps [-5.65, -4.80], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - PPO + shield = -2.90 points [-4.50, -1.19], p 0.0006, Holm 0.0036 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - IPPO + shield = -0.30 points [-1.83, 1.30], p 0.7220, Holm 1.0000 -> no difference shown
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - MAPPO + shield = -1.56 points [-3.03, 0.07], p 0.0588, Holm 0.2940 -> no difference shown
+[pool] learning:
+  HMARL + shield (ours)    training events      0 (0.00 per 1000 steps)  AUC 92.8  reached 80% in 10 seeds (median 19,497 steps)  final 99.9%  at cap 0
+  HMARL                    training events  30939 (12.37 per 1000 steps)  AUC 85.3  reached 80% in 10 seeds (median 29,392 steps)  final 93.7%  at cap 0
+  PPO + shield             training events      0 (0.00 per 1000 steps)  AUC 66.9  reached 80% in 10 seeds (median 101,010 steps)  final 100.0%  at cap 0
+  PPO                      training events 292398 (33.46 per 1000 steps)  AUC 0.0  reached 80% in 0 seeds (median - steps)  final 7.9%  at cap 2
+  IPPO + shield            training events      0 (0.00 per 1000 steps)  AUC 84.0  reached 80% in 10 seeds (median 46,154 steps)  final 99.9%  at cap 0
+  IPPO                     training events 143611 (20.17 per 1000 steps)  AUC 2.3  reached 80% in 9 seeds (median 429,895 steps)  final 88.8%  at cap 0
+  MAPPO + shield           training events      0 (0.00 per 1000 steps)  AUC 81.0  reached 80% in 10 seeds (median 54,378 steps)  final 100.0%  at cap 0
+  MAPPO                    training events 141925 (22.07 per 1000 steps)  AUC 1.2  reached 80% in 7 seeds (median 522,826 steps)  final 68.4%  at cap 1
+[figures] figures/arms3_learning, _training_events, _results, _effects (.png, .pdf); 9 tests drawn
+[pool] 4 PSMs, 5 seeds, 1000 paired held-out episodes per method
+  HMARL + shield (ours)        safe success  99.5% [98.8,  99.8] (seeds 99.5 +- 0.6)  events/ep  0.00  steps  20.8  MuJoCo contacts: 1.5% of episodes
+  PPO + shield                 safe success  86.3% [84.0,  88.3] (seeds 86.3 +- 7.5)  events/ep  0.00  steps  29.1  MuJoCo contacts: 2.8% of episodes
+  IPPO + shield                safe success 100.0% [99.6, 100.0] (seeds 100.0 +- 0.0)  events/ep  0.00  steps  18.2  MuJoCo contacts: 2.0% of episodes
+  MAPPO + shield               safe success  99.8% [99.3,  99.9] (seeds 99.8 +- 0.3)  events/ep  0.00  steps  18.4  MuJoCo contacts: 1.9% of episodes
+  Approach only + shield       safe success  98.3% [97.3,  98.9] (seeds 98.3 +- 1.4)  events/ep  0.00  steps  22.5  MuJoCo contacts: 1.6% of episodes
+  Scripted teacher + shield    safe success  97.6% [96.5,  98.4] (seeds 97.6 +- 2.6)  events/ep  0.00  steps  27.9  MuJoCo contacts: 1.7% of episodes
+  Sequential PF + shield       safe success  24.3% [21.7,  27.1] (seeds 24.3 +- 3.6)  events/ep  0.00  steps  66.7  MuJoCo contacts: 7.8% of episodes
+  Potential field + shield     safe success  24.2% [21.6,  27.0] (seeds 24.2 +- 3.5)  events/ep  0.00  steps  28.4  MuJoCo contacts: 7.5% of episodes
+  HMARL                        safe success  95.5% [94.0,  96.6] (seeds 95.5 +- 2.1)  events/ep  0.16  steps  22.7  MuJoCo contacts: 8.8% of episodes
+  PPO                          safe success   0.0% [ 0.0,   0.4] (seeds 0.0 +- 0.0)  events/ep  6.00  steps   nan  MuJoCo contacts: 41.8% of episodes
+  IPPO                         safe success  96.2% [94.8,  97.2] (seeds 96.2 +- 2.0)  events/ep  0.32  steps  18.5  MuJoCo contacts: 5.3% of episodes
+  MAPPO                        safe success  58.7% [55.6,  61.7] (seeds 58.7 +- 53.4)  events/ep  0.35  steps  19.0  MuJoCo contacts: 12.2% of episodes
+  Approach only                safe success  36.4% [33.5,  39.4] (seeds 36.4 +- 2.5)  events/ep  4.64  steps  16.7  MuJoCo contacts: 72.6% of episodes
+  Potential field              safe success  24.2% [21.6,  27.0] (seeds 24.2 +- 3.5)  events/ep  0.00  steps  28.3  MuJoCo contacts: 7.9% of episodes
+[pool] primary family P (Holm over 9):
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - PPO + shield = +41.89 points [41.12, 42.79], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - IPPO + shield = +12.09 points [11.14, 12.95], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - MAPPO + shield = +14.47 points [13.49, 15.41], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, without shield: HMARL - PPO = +95.50 points [93.20, 97.30], p 0.0001, Holm 0.0009 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - IPPO = -0.70 points [-2.50, 1.10], p 0.4456, Holm 1.0000 -> no difference shown
+  safe success on held-out scenarios, without shield: HMARL - MAPPO = +36.80 points [-3.40, 77.10], p 0.1588, Holm 0.6352 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - PPO = -5.84 events [-8.91, -3.12], p 0.0001, Holm 0.0009 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - IPPO = -0.16 events [-0.81, 0.12], p 0.6164, Holm 1.0000 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - MAPPO = -0.19 events [-0.93, 0.13], p 0.7808, Holm 1.0000 -> no difference shown
+[pool] secondary family S (Holm over 16):
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - PPO + shield = +13.20 points [7.10, 19.20], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - IPPO + shield = -0.50 points [-1.30, 0.00], p 0.0547, Holm 0.1784 -> no difference shown; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - MAPPO + shield = -0.30 points [-1.10, 0.30], p 0.3739, Holm 0.7478 -> no difference shown; non-inferior (margin 2 points)
+  learning speed: area under the learning curve, base budget, without shield: HMARL - PPO = +80.60 points [79.70, 81.49], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - IPPO = +80.57 points [79.67, 81.46], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - MAPPO = +80.53 points [79.63, 81.43], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - PPO = -17.41 events [-20.20, -14.76], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - IPPO = -0.81 events [-2.63, 0.92], p 0.4030, Holm 0.7478 -> no difference shown
+  safety events per 1000 training steps, without shield: HMARL - MAPPO = -4.36 events [-7.69, -0.80], p 0.0154, Holm 0.0952 -> no difference shown
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Approach only + shield = +1.20 points [0.30, 2.40], p 0.0028, Holm 0.0224 -> HMARL + shield (ours) better
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Approach only + shield = -1.83 steps [-2.59, -1.06], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Scripted teacher + shield = +1.90 points [0.20, 4.50], p 0.0136, Holm 0.0952 -> no difference shown
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Scripted teacher + shield = -7.08 steps [-8.19, -6.22], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - PPO + shield = +4.46 points [0.55, 9.01], p 0.0174, Holm 0.0952 -> no difference shown
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - IPPO + shield = +4.17 points [1.53, 7.02], p 0.0001, Holm 0.0016 -> IPPO + shield better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - MAPPO + shield = +2.59 points [0.07, 5.13], p 0.0446, Holm 0.1784 -> no difference shown
+[pool] learning:
+  HMARL + shield (ours)    training events      0 (0.00 per 1000 steps)  AUC 92.3  reached 80% in 5 seeds (median 19,696 steps)  final 99.6%  at cap 0
+  HMARL                    training events  25735 (20.59 per 1000 steps)  AUC 80.6  reached 80% in 5 seeds (median 47,854 steps)  final 94.4%  at cap 0
+  PPO + shield             training events      0 (0.00 per 1000 steps)  AUC 50.4  reached 80% in 5 seeds (median 155,232 steps)  final 98.8%  at cap 0
+  PPO                      training events 272782 (38.00 per 1000 steps)  AUC 0.0  reached 80% in 0 seeds (median - steps)  final 2.0%  at cap 3
+  IPPO + shield            training events      0 (0.00 per 1000 steps)  AUC 80.2  reached 80% in 5 seeds (median 59,502 steps)  final 100.0%  at cap 0
+  IPPO                     training events 165689 (21.40 per 1000 steps)  AUC 0.0  reached 80% in 5 seeds (median 782,741 steps)  final 98.0%  at cap 3
+  MAPPO + shield           training events      0 (0.00 per 1000 steps)  AUC 77.8  reached 80% in 5 seeds (median 68,074 steps)  final 99.8%  at cap 0
+  MAPPO                    training events 134532 (24.94 per 1000 steps)  AUC 0.1  reached 80% in 3 seeds (median 906,628 steps)  final 62.4%  at cap 0
+[figures] figures/arms4_learning, _training_events, _results, _effects (.png, .pdf); 9 tests drawn
+[extend] finished in 59 min; results in c:\pythontest\shielded_hmarl\experiment_cap2m
+exit 0

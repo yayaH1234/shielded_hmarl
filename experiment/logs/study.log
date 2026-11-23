@@ -1,0 +1,564 @@
+[audit] 3 PSMs: low level of seed 90: reach 99% (proportional 99%)
+  Approach only + shield       success  99.5% [97.2,  99.9]  events/ep  0.00  timeouts   0.5%  steps  23.2  MuJoCo contacts/ep in 0.00 out 0.02 zone 0.00
+  Scripted teacher + shield    success  99.5% [97.2,  99.9]  events/ep  0.00  timeouts   0.5%  steps  25.0  MuJoCo contacts/ep in 0.00 out 0.00 zone 0.00
+  Sequential PF + shield       success  26.0% [20.4,  32.5]  events/ep  0.00  timeouts  74.0%  steps  55.9  MuJoCo contacts/ep in 0.00 out 1.74 zone 0.00
+  Potential field + shield     success  26.0% [20.4,  32.5]  events/ep  0.00  timeouts  74.0%  steps  30.2  MuJoCo contacts/ep in 0.00 out 2.08 zone 0.00
+  Approach only                success  37.5% [31.1,  44.4]  events/ep  4.91  timeouts   0.0%  steps  16.7  MuJoCo contacts/ep in 0.00 out 0.00 zone 8.04
+  Potential field              success  26.0% [20.4,  32.5]  events/ep  0.00  timeouts  74.0%  steps  30.2  MuJoCo contacts/ep in 0.00 out 2.12 zone 0.00
+[audit] 3 PSMs: C1 FAIL
+[audit] 3 PSMs: C2 PASS
+[audit] 3 PSMs: C3 PASS
+[audit] 3 PSMs: C4 PASS
+[audit] 3 PSMs: approach only + shield 99.5%, scripted teacher + shield 99.5%, steps ratio 0.93 (198 episodes both complete); sampling 8.2 ms, 9 draws per certified scenario
+[audit] 4 PSMs: low level of seed 90: reach 92% (proportional 92%)
+  Approach only + shield       success  98.5% [95.7,  99.5]  events/ep  0.00  timeouts   1.5%  steps  22.0  MuJoCo contacts/ep in 0.00 out 0.25 zone 0.00
+  Scripted teacher + shield    success  99.0% [96.4,  99.7]  events/ep  0.00  timeouts   1.0%  steps  28.0  MuJoCo contacts/ep in 0.00 out 0.38 zone 0.00
+  Sequential PF + shield       success  23.0% [17.7,  29.3]  events/ep  0.00  timeouts  77.0%  steps  68.5  MuJoCo contacts/ep in 0.00 out 7.25 zone 0.00
+  Potential field + shield     success  23.0% [17.7,  29.3]  events/ep  0.00  timeouts  77.0%  steps  30.6  MuJoCo contacts/ep in 0.00 out 7.82 zone 0.00
+  Approach only                success  40.0% [33.5,  46.9]  events/ep  4.43  timeouts   0.0%  steps  17.1  MuJoCo contacts/ep in 0.00 out 0.14 zone 7.37
+  Potential field              success  23.0% [17.7,  29.3]  events/ep  0.00  timeouts  77.0%  steps  30.5  MuJoCo contacts/ep in 0.00 out 7.83 zone 0.00
+[audit] 4 PSMs: C1 FAIL
+[audit] 4 PSMs: C2 PASS
+[audit] 4 PSMs: C3 PASS
+[audit] 4 PSMs: C4 PASS
+[audit] 4 PSMs: approach only + shield 98.5%, scripted teacher + shield 99.0%, steps ratio 0.79 (195 episodes both complete); sampling 4.2 ms, 129 draws per certified scenario
+[scene] figures/scene_arms3 (.png, .pdf)
+[scene] figures/scene_arms4 (.png, .pdf)
+PASS  segment distances: the float version (shield, clearances) is seg_seg bit for bit, the batched one equal, degenerate segments included  (0 / 0 differ)
+PASS  dVRK kinematics: ik(fk(q)) = q; the plant projection is idempotent, inside the joint limits and the cavity, and the batched projection equals it  (ik error 1.1e-14, 0 mismatches, limit excess 1.0e-09)
+PASS  dVRK kinematics against SurRoL's URDF in MuJoCo: tips and remote centres agree, the parallelogram's mimic joints satisfy their constraints  (max error 2.9e-10 cm, constraint residual 0.0e+00, 0.3 s)
+PASS  link-level contacts: instruments at one point touch, apart they do not, a forbidden zone on a shaft is touched  (touch {'inside': {(0, 1)}, 'outside': set(), 'zone': set()}, apart {'inside': set(), 'outside': set(), 'zone': set()}, zone {(0, 0)})
+PASS  the shield computes exactly the paper's pair-by-pair algorithm (including its verified backup)  (3000 states, 22 through the backup, 0 differ)
+PASS  shield guarantee (3 and 4 PSMs, the ECM, moving zones; random, approach and adversarial policies): no shaft pair below d_hard, no zone closer than its hard floor, no safety event  (17386 steps in 27 s, closest shafts 1.450 cm (d_hard 1.45), closest zone 0.500 cm beyond its radius)
+PASS  scenarios: every sampled scenario passes the certificate (3 and 4 PSMs); a scenario seed always gives the same scenario
+PASS  scenario streams: no two training blocks (learner, seed) overlap, and none meets an evaluation, validation, audit or check scenario  (117 training blocks of 100000 scenarios, 16 held-out ranges; 0 overlaps)
+PASS  environment: observation sizes, the endoscope never moves, the plant holds every state it produced (as the shield's guarantee requires), episode records complete
+PASS  controllers without learning run; the scripted teacher with the shield solves the scene (at least 80%)  (scripted 100%, approach 97%, sequential 20%, pf 20%)
+PASS  statistics: two-level and seed-level bootstrap tests (no difference -> p = 1; a large one -> p at its floor), Holm, Wilson  (effect 19.1 [15.9, 22.2] p 0.0005)
+PASS  training to convergence: extends by half the base budget while improving or without a success, stops when converged or at the cap  ([450, 1200, 300, 450, 300])
+PASS  pipeline: the tuning rule; 14 methods, shielded first; partial results reused only with their key; the audit comes first and the tuning and training wait for what they use  (rule True, names True, partial True, commands True)
+PASS  pooled under- and overfitting checks (fitcheck.py): flag systematic gaps and rises, note failing runs, ignore a chance gap in one seed
+PASS  resume: a finished step is skipped only while command, code, inputs and outputs are unchanged; results only never runs an unfinished step  (ran [True, False, True, True, True])
+PASS  stopping a step stops its command and every process it started  (interrupted True, grandchild stopped)
+PASS  a kernel ended outright (VS Code closed) takes its step and every process it started with it (job object)  (grandchild ended with its kernel)
+PASS  every learner trains within its budget (the hierarchy counting its low level), and no learner trained under the shield has a safety event  (hmarl 1608, hmarl_ns 1608, ppo_sh 1500, ppo 1500, ippo_sh 1500, ippo 1500, mappo_sh 1500, mappo 1500)
+PASS  learners save, load and act greedily; all 14 methods evaluate  (56 s)
+PASS  every learner depends on its seed only: retrained after moving the global random generators, the low level, HMARL, PPO, IPPO and MAPPO come out identical  (identical: [True, True, True, True, True])
+
+0 check(s) failed; 156 s
+[tune] 8 learners x 3 candidates x seeds [91, 92], 100 validation scenarios per seed; reused: 0 low level(s), 0 of 48 runs
+[tune] ppo {"ppo_lr": 0.0003} seed 91: validation success 0% (1 of 48 done, 12 min)
+[tune] ppo {"ppo_lr": 0.0003} seed 92: validation success 0% (2 of 48 done, 12 min)
+[tune] ppo {"ppo_lr": 0.0001} seed 91: validation success 0% (3 of 48 done, 12 min)
+[tune] ppo {"ppo_lr": 0.0001} seed 92: validation success 0% (4 of 48 done, 12 min)
+[tune] ppo {"ppo_lr": 0.001} seed 91: validation success 0% (5 of 48 done, 13 min)
+[tune] ppo {"ppo_lr": 0.001} seed 92: validation success 0% (6 of 48 done, 13 min)
+[tune] ippo {"ppo_lr": 0.0003} seed 92: validation success 0% (7 of 48 done, 13 min)
+[tune] ippo {"ppo_lr": 0.0003} seed 91: validation success 0% (8 of 48 done, 13 min)
+[tune] ippo {"ppo_lr": 0.001} seed 92: validation success 4% (9 of 48 done, 13 min)
+[tune] ippo {"ppo_lr": 0.001} seed 91: validation success 3% (10 of 48 done, 13 min)
+[tune] mappo {"ppo_lr": 0.0003} seed 91: validation success 0% (11 of 48 done, 22 min)
+[tune] mappo {"ppo_lr": 0.0003} seed 92: validation success 0% (12 of 48 done, 22 min)
+[tune] ippo {"ppo_lr": 0.0001} seed 91: validation success 0% (13 of 48 done, 22 min)
+[tune] ippo {"ppo_lr": 0.0001} seed 92: validation success 0% (14 of 48 done, 22 min)
+[tune] mappo {"ppo_lr": 0.001} seed 91: validation success 0% (15 of 48 done, 22 min)
+[tune] mappo {"ppo_lr": 0.001} seed 92: validation success 1% (16 of 48 done, 22 min)
+[tune] mappo {"ppo_lr": 0.0001} seed 92: validation success 0% (17 of 48 done, 22 min)
+[tune] mappo {"ppo_lr": 0.0001} seed 91: validation success 0% (18 of 48 done, 22 min)
+[tune] ppo_sh {"ppo_lr": 0.0003} seed 91: validation success 100% (19 of 48 done, 26 min)
+[tune] ppo_sh {"ppo_lr": 0.0003} seed 92: validation success 97% (20 of 48 done, 26 min)
+[tune] ppo_sh {"ppo_lr": 0.0001} seed 91: validation success 66% (21 of 48 done, 37 min)
+[tune] ppo_sh {"ppo_lr": 0.0001} seed 92: validation success 53% (22 of 48 done, 37 min)
+[tune] ppo_sh {"ppo_lr": 0.001} seed 91: validation success 94% (23 of 48 done, 37 min)
+[tune] ppo_sh {"ppo_lr": 0.001} seed 92: validation success 100% (24 of 48 done, 37 min)
+[tune] ippo_sh {"ppo_lr": 0.0003} seed 91: validation success 100% (25 of 48 done, 38 min)
+[tune] ippo_sh {"ppo_lr": 0.0003} seed 92: validation success 100% (26 of 48 done, 39 min)
+[tune] ippo_sh {"ppo_lr": 0.001} seed 91: validation success 100% (27 of 48 done, 39 min)
+[tune] ippo_sh {"ppo_lr": 0.001} seed 92: validation success 100% (28 of 48 done, 39 min)
+[tune] ippo_sh {"ppo_lr": 0.0001} seed 91: validation success 100% (29 of 48 done, 42 min)
+[tune] ippo_sh {"ppo_lr": 0.0001} seed 92: validation success 100% (30 of 48 done, 42 min)
+[tune] mappo_sh {"ppo_lr": 0.0003} seed 91: validation success 100% (31 of 48 done, 53 min)
+[tune] mappo_sh {"ppo_lr": 0.0003} seed 92: validation success 100% (32 of 48 done, 53 min)
+[tune] mappo_sh {"ppo_lr": 0.001} seed 91: validation success 97% (33 of 48 done, 54 min)
+[tune] mappo_sh {"ppo_lr": 0.001} seed 92: validation success 100% (34 of 48 done, 54 min)
+[tune] mappo_sh {"ppo_lr": 0.0001} seed 91: validation success 100% (35 of 48 done, 54 min)
+[tune] mappo_sh {"ppo_lr": 0.0001} seed 92: validation success 100% (36 of 48 done, 54 min)
+[tune] hmarl_ns {"lr": 0.0003} seed 92: validation success 97% (37 of 48 done, 83 min)
+[tune] hmarl_ns {"lr": 0.0003} seed 91: validation success 98% (38 of 48 done, 85 min)
+[tune] hmarl_ns {"lr": 0.001} seed 92: validation success 100% (39 of 48 done, 85 min)
+[tune] hmarl_ns {"lr": 0.001} seed 91: validation success 93% (40 of 48 done, 85 min)
+[tune] hmarl_ns {"lr": 0.0001} seed 92: validation success 94% (41 of 48 done, 91 min)
+[tune] hmarl_ns {"lr": 0.0001} seed 91: validation success 95% (42 of 48 done, 91 min)
+[tune] hmarl {"lr": 0.0003} seed 92: validation success 100% (43 of 48 done, 98 min)
+[tune] hmarl {"lr": 0.0003} seed 91: validation success 100% (44 of 48 done, 98 min)
+[tune] hmarl {"lr": 0.001} seed 92: validation success 100% (45 of 48 done, 100 min)
+[tune] hmarl {"lr": 0.001} seed 91: validation success 100% (46 of 48 done, 102 min)
+[tune] hmarl {"lr": 0.0001} seed 91: validation success 100% (47 of 48 done, 121 min)
+[tune] hmarl {"lr": 0.0001} seed 92: validation success 100% (48 of 48 done, 123 min)
+  hmarl     {"lr": 0.001}      validation success 100.0%  steps(won)  20.6
+  hmarl     {"lr": 0.0003}     validation success 100.0%  steps(won)  20.6
+  hmarl     {"lr": 0.0001}     validation success 100.0%  steps(won)  20.6  <- chosen
+  hmarl_ns  {"lr": 0.001}      validation success  96.5%  steps(won)  21.4  <- chosen
+  hmarl_ns  {"lr": 0.0003}     validation success  97.5%  steps(won)  21.5
+  hmarl_ns  {"lr": 0.0001}     validation success  94.5%  steps(won)  22.3
+  ppo_sh    {"ppo_lr": 0.0003} validation success  98.5%  steps(won)  21.8  <- chosen
+  ppo_sh    {"ppo_lr": 0.001}  validation success  97.0%  steps(won)  20.5
+  ppo_sh    {"ppo_lr": 0.0001} validation success  59.5%  steps(won)  45.3
+  ppo       {"ppo_lr": 0.0003} validation success   0.0%  steps(won)   inf  <- chosen
+  ppo       {"ppo_lr": 0.001}  validation success   0.0%  steps(won)   inf
+  ppo       {"ppo_lr": 0.0001} validation success   0.0%  steps(won)   inf
+  ippo_sh   {"ppo_lr": 0.0003} validation success 100.0%  steps(won)  18.6
+  ippo_sh   {"ppo_lr": 0.001}  validation success 100.0%  steps(won)  18.4  <- chosen
+  ippo_sh   {"ppo_lr": 0.0001} validation success 100.0%  steps(won)  22.6
+  ippo      {"ppo_lr": 0.0003} validation success   0.0%  steps(won)   inf
+  ippo      {"ppo_lr": 0.001}  validation success   3.5%  steps(won)  76.1  <- chosen
+  ippo      {"ppo_lr": 0.0001} validation success   0.0%  steps(won)   inf
+  mappo_sh  {"ppo_lr": 0.0003} validation success 100.0%  steps(won)  18.8  <- chosen
+  mappo_sh  {"ppo_lr": 0.001}  validation success  98.5%  steps(won)  18.6
+  mappo_sh  {"ppo_lr": 0.0001} validation success 100.0%  steps(won)  21.6
+  mappo     {"ppo_lr": 0.0003} validation success   0.0%  steps(won)   inf
+  mappo     {"ppo_lr": 0.001}  validation success   0.5%  steps(won)  41.0  <- chosen
+  mappo     {"ppo_lr": 0.0001} validation success   0.0%  steps(won)   inf
+[train] 3 PSMs, seeds [45, 46, 47, 48, 49, 50, 51, 52, 53, 54]; settings {"N": 3, "ecm": true, "box": [7.0, 7.0, 10.0], "ring_r": 6.0, "port_z": 12.0, "ecm_az": 90.0, "ins_min": 3.0, "start_r": [1.5, 4.5], "start_z": [6.0, 8.5], "start_spread": 30.0, "target_mode": "uniform", "target_xy": 4.0, "target_z": [1.5, 4.5], "site_xy": 2.0, "site_r": [1.5, 3.0], "target_r": [0.5, 4.0], "cross_spread": 50.0, "ecm_tip": [0.0, 2.75, 7.25], "ecm_jitter": 0.75, "step": 0.4, "T": 200, "d_coll": 1.2, "d_hard": 1.45, "d_margin": 1.8, "alpha": 0.35, "d_feas": 2.2, "d_reach": 0.5, "certify": true, "K": 8, "man_step": 3.0, "yield_step": 1.5, "w_p": 2.0, "R_g": 10.0, "w_t": 0.02, "w_prox": 0.1, "gamma": 0.98, "lam0": 2.0, "eta": 0.05, "lam_max": 20.0, "B": 0.25, "hidden": [128, 128], "batch": 128, "lr": 0.001, "ll": "td3", "ll_steps": 15000, "upd_per_option": 4, "eps0": 0.3, "eps_min": 0.05, "tau_g": 1.0, "ent": 0.01, "ppo_lr": 0.0003, "ppo_rollout": 2000, "ppo_epochs": 10, "ppo_mb": 500, "ppo_clip": 0.2, "ppo_gae": 0.95, "steps": 250000, "budget_step": 0.5, "budget_max": 4.0, "budget_stuck": true, "n_eval": 200, "act_noise": 0.0, "obs_noise": 0.0, "zones": 3, "zones_min": 1, "zone_R": 1.0, "zone_margin": 0.5, "zone_hard": 0.25, "zone_gap": [0.15, 0.5], "zone_move_p": 0.5, "zone_amp": 0.4, "zone_period": 40, "zone_axis": [0.0, 1.0, 0.0]}; tuned {"hmarl": {"lr": 0.0001}, "hmarl_ns": {"lr": 0.001}, "ppo_sh": {"ppo_lr": 0.0003}, "ppo": {"ppo_lr": 0.0003}, "ippo_sh": {"ppo_lr": 0.001}, "ippo": {"ppo_lr": 0.001}, "mappo_sh": {"ppo_lr": 0.0003}, "mappo": {"ppo_lr": 0.001}}
+[train] to train: 10 low level(s), 80 learner(s); reused from an earlier run: 0 low level(s), 0 learner(s); 10 worker processes
+[train] seed 45 low level: 15008 steps, reach 99% (3.0 min)
+[train] seed 46 low level: 15008 steps, reach 98% (3.1 min)
+[train] seed 47 low level: 15008 steps, reach 99% (3.1 min)
+[train] seed 48 low level: 15008 steps, reach 99% (3.0 min)
+[train] seed 49 low level: 15008 steps, reach 99% (3.1 min)
+[train] seed 50 low level: 15008 steps, reach 99% (3.0 min)
+[train] seed 51 low level: 15008 steps, reach 99% (3.1 min)
+[train] seed 52 low level: 15008 steps, reach 99% (3.1 min)
+[train] seed 53 low level: 15008 steps, reach 98% (3.0 min)
+[train] seed 54 low level: 15008 steps, reach 98% (3.1 min)
+[train] seed 46 ppo       done in  11.3 min (250,000 steps, 8595 training events); 1 of 80 learners, 15 min
+[train] seed 47 ppo       done in  22.1 min (500,000 steps, 13854 training events); 2 of 80 learners, 25 min
+[train] seed 51 ppo       done in  22.2 min (500,000 steps, 14934 training events); 3 of 80 learners, 25 min
+[train] seed 49 ppo       done in  22.2 min (500,000 steps, 18628 training events); 4 of 80 learners, 25 min
+[train] seed 45 ippo      done in  11.4 min (250,000 steps, 7393 training events); 5 of 80 learners, 26 min
+[train] seed 54 ppo       done in  27.8 min (626,000 steps, 19743 training events); 6 of 80 learners, 31 min
+[train] seed 45 ppo       done in  39.0 min (876,000 steps, 26491 training events); 7 of 80 learners, 42 min
+[train] seed 52 ppo       done in  44.2 min (1,000,000 steps, 38155 training events -- still improving at the cap); 8 of 80 learners, 47 min
+[train] seed 48 ppo       done in  44.4 min (1,000,000 steps, 33899 training events -- still improving at the cap); 9 of 80 learners, 48 min
+[train] seed 53 ppo       done in  44.4 min (1,000,000 steps, 30655 training events -- still improving at the cap); 10 of 80 learners, 48 min
+[train] seed 50 ppo       done in  44.8 min (1,000,000 steps, 35476 training events); 11 of 80 learners, 48 min
+[train] seed 47 ippo      done in  29.9 min (626,000 steps, 15704 training events); 12 of 80 learners, 55 min
+[train] seed 50 ippo      done in  30.4 min (626,000 steps, 12902 training events); 13 of 80 learners, 61 min
+[train] seed 46 ippo      done in  37.2 min (750,000 steps, 15177 training events); 14 of 80 learners, 63 min
+[train] seed 46 mappo     done in  11.2 min (250,000 steps, 5518 training events); 15 of 80 learners, 67 min
+[train] seed 48 ippo      done in  48.7 min (1,000,000 steps, 19650 training events -- still improving at the cap); 16 of 80 learners, 74 min
+[train] seed 49 ippo      done in  49.5 min (1,000,000 steps, 17652 training events -- still improving at the cap); 17 of 80 learners, 75 min
+[train] seed 49 mappo     done in  10.5 min (250,000 steps, 6892 training events); 18 of 80 learners, 77 min
+[train] seed 51 ippo      done in  35.4 min (750,000 steps, 16254 training events); 19 of 80 learners, 78 min
+[train] seed 45 mappo     done in  34.2 min (750,000 steps, 16795 training events); 20 of 80 learners, 82 min
+[train] seed 53 ippo      done in  35.1 min (750,000 steps, 11462 training events); 21 of 80 learners, 83 min
+[train] seed 52 ippo      done in  35.3 min (750,000 steps, 12011 training events); 22 of 80 learners, 83 min
+[train] seed 54 ippo      done in  35.1 min (750,000 steps, 14324 training events); 23 of 80 learners, 83 min
+[train] seed 51 mappo     done in  15.0 min (376,000 steps, 11003 training events); 24 of 80 learners, 90 min
+[train] seed 47 mappo     done in  33.1 min (750,000 steps, 15469 training events); 25 of 80 learners, 95 min
+[train] seed 48 mappo     done in  32.4 min (750,000 steps, 15114 training events); 26 of 80 learners, 95 min
+[train] seed 46 ppo_sh    done in  13.5 min (250,000 steps, 0 training events); 27 of 80 learners, 96 min
+[train] seed 45 ppo_sh    done in  13.7 min (250,000 steps, 0 training events); 28 of 80 learners, 96 min
+[train] seed 47 ppo_sh    done in  13.7 min (250,000 steps, 0 training events); 29 of 80 learners, 96 min
+[train] seed 48 ppo_sh    done in  10.1 min (250,000 steps, 0 training events); 30 of 80 learners, 101 min
+[train] seed 49 ppo_sh    done in   8.2 min (250,000 steps, 0 training events); 31 of 80 learners, 103 min
+[train] seed 51 ppo_sh    done in   7.7 min (250,000 steps, 0 training events); 32 of 80 learners, 104 min
+[train] seed 52 ppo_sh    done in   7.9 min (250,000 steps, 0 training events); 33 of 80 learners, 104 min
+[train] seed 52 mappo     done in  29.4 min (876,000 steps, 14177 training events); 34 of 80 learners, 106 min
+[train] seed 53 mappo     done in  29.0 min (876,000 steps, 16513 training events); 35 of 80 learners, 107 min
+[train] seed 50 ppo_sh    done in  12.2 min (376,000 steps, 0 training events); 36 of 80 learners, 107 min
+[train] seed 50 mappo     done in  33.8 min (1,000,000 steps, 17914 training events); 37 of 80 learners, 108 min
+[train] seed 54 ppo_sh    done in   7.8 min (250,000 steps, 0 training events); 38 of 80 learners, 108 min
+[train] seed 54 mappo     done in  26.2 min (876,000 steps, 22530 training events); 39 of 80 learners, 108 min
+[train] seed 53 ppo_sh    done in  12.1 min (376,000 steps, 0 training events); 40 of 80 learners, 109 min
+[train] seed 46 ippo_sh   done in   8.5 min (250,000 steps, 0 training events); 41 of 80 learners, 113 min
+[train] seed 47 ippo_sh   done in   8.5 min (250,000 steps, 0 training events); 42 of 80 learners, 113 min
+[train] seed 48 ippo_sh   done in   8.6 min (250,000 steps, 0 training events); 43 of 80 learners, 115 min
+[train] seed 49 ippo_sh   done in   8.6 min (250,000 steps, 0 training events); 44 of 80 learners, 115 min
+[train] seed 50 ippo_sh   done in   8.5 min (250,000 steps, 0 training events); 45 of 80 learners, 116 min
+[train] seed 45 ippo_sh   done in  13.1 min (376,000 steps, 0 training events); 46 of 80 learners, 116 min
+[train] seed 51 ippo_sh   done in   8.4 min (250,000 steps, 0 training events); 47 of 80 learners, 116 min
+[train] seed 52 ippo_sh   done in   8.6 min (250,000 steps, 0 training events); 48 of 80 learners, 117 min
+[train] seed 54 ippo_sh   done in   8.5 min (250,000 steps, 0 training events); 49 of 80 learners, 117 min
+[train] seed 45 mappo_sh  done in   8.1 min (250,000 steps, 0 training events); 50 of 80 learners, 121 min
+[train] seed 46 mappo_sh  done in   8.2 min (250,000 steps, 0 training events); 51 of 80 learners, 121 min
+[train] seed 47 mappo_sh  done in   8.1 min (250,000 steps, 0 training events); 52 of 80 learners, 123 min
+[train] seed 48 mappo_sh  done in   8.2 min (250,000 steps, 0 training events); 53 of 80 learners, 123 min
+[train] seed 49 mappo_sh  done in   8.1 min (250,000 steps, 0 training events); 54 of 80 learners, 124 min
+[train] seed 50 mappo_sh  done in   8.3 min (250,000 steps, 0 training events); 55 of 80 learners, 124 min
+[train] seed 51 mappo_sh  done in   8.2 min (250,000 steps, 0 training events); 56 of 80 learners, 125 min
+[train] seed 52 mappo_sh  done in   8.2 min (250,000 steps, 0 training events); 57 of 80 learners, 125 min
+[train] seed 53 mappo_sh  done in   8.2 min (250,000 steps, 0 training events); 58 of 80 learners, 125 min
+[train] seed 53 ippo_sh   done in  17.8 min (500,000 steps, 0 training events); 59 of 80 learners, 126 min
+[train] seed 54 mappo_sh  done in   8.3 min (250,000 steps, 0 training events); 60 of 80 learners, 129 min
+[train] seed 45 hmarl_ns  done in  23.1 min (250,005 steps, 3170 training events); 61 of 80 learners, 144 min
+[train] seed 46 hmarl_ns  done in  23.1 min (250,021 steps, 2896 training events); 62 of 80 learners, 146 min
+[train] seed 48 hmarl_ns  done in  23.2 min (250,006 steps, 3040 training events); 63 of 80 learners, 147 min
+[train] seed 47 hmarl_ns  done in  23.6 min (250,017 steps, 3049 training events); 64 of 80 learners, 147 min
+[train] seed 49 hmarl_ns  done in  23.3 min (250,026 steps, 3177 training events); 65 of 80 learners, 147 min
+[train] seed 50 hmarl_ns  done in  23.3 min (250,001 steps, 3145 training events); 66 of 80 learners, 148 min
+[train] seed 52 hmarl_ns  done in  23.2 min (250,027 steps, 2975 training events); 67 of 80 learners, 148 min
+[train] seed 51 hmarl_ns  done in  23.4 min (250,011 steps, 2904 training events); 68 of 80 learners, 148 min
+[train] seed 53 hmarl_ns  done in  23.4 min (250,012 steps, 3329 training events); 69 of 80 learners, 150 min
+[train] seed 54 hmarl_ns  done in  23.0 min (250,000 steps, 3254 training events); 70 of 80 learners, 152 min
+[train] seed 45 hmarl     done in  23.8 min (250,026 steps, 0 training events); 71 of 80 learners, 168 min
+[train] seed 45 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 46 hmarl     done in  23.2 min (250,017 steps, 0 training events); 72 of 80 learners, 169 min
+[train] seed 46 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 48 hmarl     done in  23.5 min (250,012 steps, 0 training events); 73 of 80 learners, 171 min
+[train] seed 48 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 47 hmarl     done in  23.8 min (250,012 steps, 0 training events); 74 of 80 learners, 171 min
+[train] seed 47 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 49 hmarl     done in  23.5 min (250,009 steps, 0 training events); 75 of 80 learners, 171 min
+[train] seed 49 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 50 hmarl     done in  23.4 min (250,005 steps, 0 training events); 76 of 80 learners, 171 min
+[train] seed 50 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 51 hmarl     done in  23.0 min (250,014 steps, 0 training events); 77 of 80 learners, 171 min
+[train] seed 51 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 53 hmarl     done in  22.7 min (250,017 steps, 0 training events); 78 of 80 learners, 172 min
+[train] seed 53 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 54 hmarl     done in  21.7 min (250,008 steps, 0 training events); 79 of 80 learners, 174 min
+[train] seed 54 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 52 hmarl     done in  30.7 min (375,013 steps, 0 training events); 80 of 80 learners, 179 min
+[train] seed 52 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] all 10 seeds trained (179 min)
+[pool] 3 PSMs, 10 seeds, 2000 paired held-out episodes per method
+  HMARL + shield (ours)        safe success  99.9% [99.6, 100.0] (seeds 99.9 +- 0.2)  events/ep  0.00  steps  20.5  MuJoCo contacts: 0.5% of episodes
+  PPO + shield                 safe success  99.2% [98.6,  99.5] (seeds 99.2 +- 0.6)  events/ep  0.00  steps  20.7  MuJoCo contacts: 0.7% of episodes
+  IPPO + shield                safe success  99.8% [99.5,  99.9] (seeds 99.8 +- 0.5)  events/ep  0.00  steps  18.6  MuJoCo contacts: 0.5% of episodes
+  MAPPO + shield               safe success 100.0% [99.8, 100.0] (seeds 100.0 +- 0.0)  events/ep  0.00  steps  18.4  MuJoCo contacts: 0.6% of episodes
+  Approach only + shield       safe success  98.6% [98.0,  99.0] (seeds 98.6 +- 1.0)  events/ep  0.00  steps  23.3  MuJoCo contacts: 0.5% of episodes
+  Scripted teacher + shield    safe success  99.5% [99.0,  99.7] (seeds 99.5 +- 0.9)  events/ep  0.00  steps  25.7  MuJoCo contacts: 0.6% of episodes
+  Sequential PF + shield       safe success  25.6% [23.7,  27.5] (seeds 25.6 +- 2.8)  events/ep  0.00  steps  57.6  MuJoCo contacts: 2.2% of episodes
+  Potential field + shield     safe success  25.6% [23.7,  27.6] (seeds 25.6 +- 2.8)  events/ep  0.00  steps  29.9  MuJoCo contacts: 2.3% of episodes
+  HMARL                        safe success  93.2% [92.1,  94.3] (seeds 93.2 +- 4.2)  events/ep  0.20  steps  20.7  MuJoCo contacts: 14.5% of episodes
+  PPO                          safe success   0.2% [ 0.1,   0.6] (seeds 0.2 +- 0.4)  events/ep  4.61  steps  97.2  MuJoCo contacts: 18.1% of episodes
+  IPPO                         safe success  87.1% [85.6,  88.5] (seeds 87.1 +- 30.9)  events/ep  0.20  steps  18.5  MuJoCo contacts: 3.4% of episodes
+  MAPPO                        safe success  65.8% [63.7,  67.9] (seeds 65.8 +- 45.6)  events/ep  0.29  steps  19.7  MuJoCo contacts: 8.7% of episodes
+  Approach only                safe success  34.1% [32.1,  36.3] (seeds 34.1 +- 2.2)  events/ep  5.01  steps  16.2  MuJoCo contacts: 74.8% of episodes
+  Potential field              safe success  25.5% [23.6,  27.5] (seeds 25.5 +- 2.9)  events/ep  0.03  steps  29.7  MuJoCo contacts: 2.3% of episodes
+[pool] primary family P (Holm over 9):
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - PPO + shield = +25.88 points [24.80, 27.10], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - IPPO + shield = +8.79 points [7.70, 9.89], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - MAPPO + shield = +11.77 points [11.17, 12.41], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, without shield: HMARL - PPO = +93.00 points [90.15, 95.30], p 0.0001, Holm 0.0009 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - IPPO = +6.15 points [-6.75, 27.05], p 0.6827, Holm 1.0000 -> no difference shown
+  safe success on held-out scenarios, without shield: HMARL - MAPPO = +27.40 points [2.85, 53.85], p 0.0199, Holm 0.0796 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - PPO = -4.41 events [-6.60, -2.48], p 0.0001, Holm 0.0009 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - IPPO = +0.00 events [-0.30, 0.21], p 0.8746, Holm 1.0000 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - MAPPO = -0.10 events [-0.36, 0.06], p 0.3234, Holm 0.9702 -> no difference shown
+[pool] secondary family S (Holm over 16):
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - PPO + shield = +0.75 points [0.30, 1.35], p 0.0005, Holm 0.0035 -> HMARL + shield (ours) better; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - IPPO + shield = +0.10 points [-0.25, 0.55], p 0.6834, Holm 1.0000 -> no difference shown; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - MAPPO + shield = -0.10 points [-0.35, 0.00], p 0.2543, Holm 0.7629 -> no difference shown; non-inferior (margin 2 points)
+  learning speed: area under the learning curve, base budget, without shield: HMARL - PPO = +85.31 points [85.00, 85.69], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - IPPO = +83.04 points [81.93, 83.98], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - MAPPO = +84.14 points [83.46, 84.78], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - PPO = -20.54 events [-22.55, -18.47], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - IPPO = -8.11 events [-10.85, -5.78], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - MAPPO = -9.70 events [-12.30, -7.24], p 0.0001, Holm 0.0016 -> HMARL better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Approach only + shield = +1.30 points [0.55, 2.15], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Approach only + shield = -2.84 steps [-3.56, -2.23], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Scripted teacher + shield = +0.45 points [-0.05, 1.15], p 0.1023, Holm 0.4092 -> no difference shown
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Scripted teacher + shield = -5.21 steps [-5.65, -4.80], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - PPO + shield = -2.90 points [-4.50, -1.19], p 0.0006, Holm 0.0036 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - IPPO + shield = -0.30 points [-1.83, 1.30], p 0.7220, Holm 1.0000 -> no difference shown
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - MAPPO + shield = -1.56 points [-3.03, 0.07], p 0.0588, Holm 0.2940 -> no difference shown
+[pool] learning:
+  HMARL + shield (ours)    training events      0 (0.00 per 1000 steps)  AUC 92.8  reached 80% in 10 seeds (median 19,497 steps)  final 99.9%  at cap 0
+  HMARL                    training events  30939 (12.37 per 1000 steps)  AUC 85.3  reached 80% in 10 seeds (median 29,392 steps)  final 93.7%  at cap 0
+  PPO + shield             training events      0 (0.00 per 1000 steps)  AUC 66.9  reached 80% in 10 seeds (median 101,010 steps)  final 100.0%  at cap 0
+  PPO                      training events 240430 (32.92 per 1000 steps)  AUC 0.0  reached 80% in 0 seeds (median - steps)  final 4.1%  at cap 4
+  IPPO + shield            training events      0 (0.00 per 1000 steps)  AUC 84.0  reached 80% in 10 seeds (median 46,154 steps)  final 99.9%  at cap 0
+  IPPO                     training events 142529 (20.49 per 1000 steps)  AUC 2.3  reached 80% in 9 seeds (median 429,895 steps)  final 88.8%  at cap 2
+  MAPPO + shield           training events      0 (0.00 per 1000 steps)  AUC 81.0  reached 80% in 10 seeds (median 54,378 steps)  final 100.0%  at cap 0
+  MAPPO                    training events 141925 (22.07 per 1000 steps)  AUC 1.2  reached 80% in 7 seeds (median 522,826 steps)  final 68.4%  at cap 1
+[figures] figures/arms3_learning, _training_events, _results, _effects (.png, .pdf); 9 tests drawn
+[train] 4 PSMs, seeds [45, 46, 47, 48, 49]; settings {"N": 4, "ecm": true, "box": [7.0, 7.0, 10.0], "ring_r": 6.0, "port_z": 12.0, "ecm_az": 90.0, "ins_min": 3.0, "start_r": [1.5, 4.5], "start_z": [6.0, 8.5], "start_spread": 30.0, "target_mode": "uniform", "target_xy": 4.0, "target_z": [1.5, 4.5], "site_xy": 2.0, "site_r": [1.5, 3.0], "target_r": [0.5, 4.0], "cross_spread": 50.0, "ecm_tip": [0.0, 2.75, 7.25], "ecm_jitter": 0.75, "step": 0.4, "T": 200, "d_coll": 1.2, "d_hard": 1.45, "d_margin": 1.8, "alpha": 0.35, "d_feas": 2.2, "d_reach": 0.5, "certify": true, "K": 8, "man_step": 3.0, "yield_step": 1.5, "w_p": 2.0, "R_g": 10.0, "w_t": 0.02, "w_prox": 0.1, "gamma": 0.98, "lam0": 2.0, "eta": 0.05, "lam_max": 20.0, "B": 0.25, "hidden": [128, 128], "batch": 128, "lr": 0.001, "ll": "td3", "ll_steps": 15000, "upd_per_option": 4, "eps0": 0.3, "eps_min": 0.05, "tau_g": 1.0, "ent": 0.01, "ppo_lr": 0.0003, "ppo_rollout": 2000, "ppo_epochs": 10, "ppo_mb": 500, "ppo_clip": 0.2, "ppo_gae": 0.95, "steps": 250000, "budget_step": 0.5, "budget_max": 4.0, "budget_stuck": true, "n_eval": 200, "act_noise": 0.0, "obs_noise": 0.0, "zones": 3, "zones_min": 1, "zone_R": 1.0, "zone_margin": 0.5, "zone_hard": 0.25, "zone_gap": [0.15, 0.5], "zone_move_p": 0.5, "zone_amp": 0.4, "zone_period": 40, "zone_axis": [0.0, 1.0, 0.0]}; tuned {"hmarl": {"lr": 0.0001}, "hmarl_ns": {"lr": 0.001}, "ppo_sh": {"ppo_lr": 0.0003}, "ppo": {"ppo_lr": 0.0003}, "ippo_sh": {"ppo_lr": 0.001}, "ippo": {"ppo_lr": 0.001}, "mappo_sh": {"ppo_lr": 0.0003}, "mappo": {"ppo_lr": 0.001}}
+[train] to train: 5 low level(s), 40 learner(s); reused from an earlier run: 0 low level(s), 0 learner(s); 10 worker processes
+[train] seed 45 low level: 15008 steps, reach 92% (0.8 min)
+[train] seed 46 low level: 15008 steps, reach 92% (0.8 min)
+[train] seed 47 low level: 15008 steps, reach 92% (0.8 min)
+[train] seed 48 low level: 15008 steps, reach 91% (0.8 min)
+[train] seed 49 low level: 15008 steps, reach 92% (0.8 min)
+[train] seed 46 ppo       done in  19.7 min (876,000 steps, 31696 training events); 1 of 40 learners, 21 min
+[train] seed 45 ppo       done in  22.8 min (1,000,000 steps, 37770 training events -- still improving at the cap); 2 of 40 learners, 24 min
+[train] seed 48 ppo       done in  22.9 min (1,000,000 steps, 34791 training events); 3 of 40 learners, 24 min
+[train] seed 49 ppo       done in  23.0 min (1,000,000 steps, 35641 training events -- still improving at the cap); 4 of 40 learners, 24 min
+[train] seed 47 ppo       done in  23.0 min (1,000,000 steps, 36898 training events -- still improving at the cap); 5 of 40 learners, 24 min
+[train] seed 49 ippo      done in  24.2 min (1,000,000 steps, 25152 training events -- still improving at the cap); 6 of 40 learners, 25 min
+[train] seed 46 ippo      done in  24.3 min (1,000,000 steps, 28355 training events -- still improving at the cap); 7 of 40 learners, 25 min
+[train] seed 48 ippo      done in  24.5 min (1,000,000 steps, 33898 training events -- still improving at the cap); 8 of 40 learners, 25 min
+[train] seed 47 ippo      done in  25.2 min (1,000,000 steps, 20690 training events); 9 of 40 learners, 26 min
+[train] seed 45 ippo      done in  25.3 min (1,000,000 steps, 24614 training events -- still improving at the cap); 10 of 40 learners, 26 min
+[train] seed 49 mappo     done in   8.9 min (376,000 steps, 10225 training events); 11 of 40 learners, 33 min
+[train] seed 45 ppo_sh    done in   8.3 min (250,000 steps, 0 training events); 12 of 40 learners, 33 min
+[train] seed 47 ppo_sh    done in   8.3 min (250,000 steps, 0 training events); 13 of 40 learners, 34 min
+[train] seed 48 ppo_sh    done in   8.3 min (250,000 steps, 0 training events); 14 of 40 learners, 34 min
+[train] seed 49 ppo_sh    done in   8.4 min (250,000 steps, 0 training events); 15 of 40 learners, 35 min
+[train] seed 48 mappo     done in  11.7 min (500,000 steps, 14938 training events); 16 of 40 learners, 36 min
+[train] seed 46 ppo_sh    done in  13.1 min (376,000 steps, 0 training events); 17 of 40 learners, 38 min
+[train] seed 45 ippo_sh   done in   9.7 min (250,000 steps, 0 training events); 18 of 40 learners, 42 min
+[train] seed 46 ippo_sh   done in   9.8 min (250,000 steps, 0 training events); 19 of 40 learners, 43 min
+[train] seed 47 ippo_sh   done in   9.7 min (250,000 steps, 0 training events); 20 of 40 learners, 43 min
+[train] seed 48 ippo_sh   done in   9.6 min (250,000 steps, 0 training events); 21 of 40 learners, 44 min
+[train] seed 45 mappo     done in  23.8 min (1,000,000 steps, 30655 training events -- still improving at the cap); 22 of 40 learners, 44 min
+[train] seed 49 ippo_sh   done in   9.8 min (250,000 steps, 0 training events); 23 of 40 learners, 44 min
+[train] seed 45 mappo_sh  done in   9.2 min (250,000 steps, 0 training events); 24 of 40 learners, 45 min
+[train] seed 46 mappo     done in  23.4 min (1,000,000 steps, 36802 training events -- still improving at the cap); 25 of 40 learners, 47 min
+[train] seed 47 mappo     done in  23.7 min (1,000,000 steps, 26351 training events -- still improving at the cap); 26 of 40 learners, 47 min
+[train] seed 46 mappo_sh  done in   9.3 min (250,000 steps, 0 training events); 27 of 40 learners, 48 min
+[train] seed 47 mappo_sh  done in   9.3 min (250,000 steps, 0 training events); 28 of 40 learners, 52 min
+[train] seed 48 mappo_sh  done in   9.3 min (250,000 steps, 0 training events); 29 of 40 learners, 53 min
+[train] seed 49 mappo_sh  done in  14.5 min (376,000 steps, 0 training events); 30 of 40 learners, 58 min
+[train] seed 45 hmarl_ns  done in  25.5 min (250,019 steps, 5190 training events); 31 of 40 learners, 70 min
+[train] seed 47 hmarl_ns  done in  25.8 min (250,008 steps, 5533 training events); 32 of 40 learners, 70 min
+[train] seed 46 hmarl_ns  done in  26.1 min (250,021 steps, 5573 training events); 33 of 40 learners, 70 min
+[train] seed 48 hmarl_ns  done in  25.7 min (250,019 steps, 4792 training events); 34 of 40 learners, 71 min
+[train] seed 49 hmarl_ns  done in  24.7 min (250,012 steps, 4647 training events); 35 of 40 learners, 72 min
+[train] seed 45 hmarl     done in  24.9 min (250,008 steps, 0 training events); 36 of 40 learners, 72 min
+[train] seed 45 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 46 hmarl     done in  25.3 min (250,012 steps, 0 training events); 37 of 40 learners, 73 min
+[train] seed 46 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 47 hmarl     done in  23.3 min (250,011 steps, 0 training events); 38 of 40 learners, 75 min
+[train] seed 47 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 48 hmarl     done in  22.9 min (250,018 steps, 0 training events); 39 of 40 learners, 75 min
+[train] seed 48 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] seed 49 hmarl     done in  20.5 min (250,005 steps, 0 training events); 40 of 40 learners, 78 min
+[train] seed 49 saved; shielded training: 0 safety events (Theorem 1 predicts 0)
+[train] all 5 seeds trained (78 min)
+[pool] 4 PSMs, 5 seeds, 1000 paired held-out episodes per method
+  HMARL + shield (ours)        safe success  99.5% [98.8,  99.8] (seeds 99.5 +- 0.6)  events/ep  0.00  steps  20.8  MuJoCo contacts: 1.5% of episodes
+  PPO + shield                 safe success  86.3% [84.0,  88.3] (seeds 86.3 +- 7.5)  events/ep  0.00  steps  29.1  MuJoCo contacts: 2.8% of episodes
+  IPPO + shield                safe success 100.0% [99.6, 100.0] (seeds 100.0 +- 0.0)  events/ep  0.00  steps  18.2  MuJoCo contacts: 2.0% of episodes
+  MAPPO + shield               safe success  99.8% [99.3,  99.9] (seeds 99.8 +- 0.3)  events/ep  0.00  steps  18.4  MuJoCo contacts: 1.9% of episodes
+  Approach only + shield       safe success  98.3% [97.3,  98.9] (seeds 98.3 +- 1.4)  events/ep  0.00  steps  22.5  MuJoCo contacts: 1.6% of episodes
+  Scripted teacher + shield    safe success  97.6% [96.5,  98.4] (seeds 97.6 +- 2.6)  events/ep  0.00  steps  27.9  MuJoCo contacts: 1.7% of episodes
+  Sequential PF + shield       safe success  24.3% [21.7,  27.1] (seeds 24.3 +- 3.6)  events/ep  0.00  steps  66.7  MuJoCo contacts: 7.8% of episodes
+  Potential field + shield     safe success  24.2% [21.6,  27.0] (seeds 24.2 +- 3.5)  events/ep  0.00  steps  28.4  MuJoCo contacts: 7.5% of episodes
+  HMARL                        safe success  95.5% [94.0,  96.6] (seeds 95.5 +- 2.1)  events/ep  0.16  steps  22.7  MuJoCo contacts: 8.8% of episodes
+  PPO                          safe success   0.0% [ 0.0,   0.4] (seeds 0.0 +- 0.0)  events/ep  5.71  steps   nan  MuJoCo contacts: 41.2% of episodes
+  IPPO                         safe success  77.8% [75.1,  80.3] (seeds 77.8 +- 19.8)  events/ep  0.69  steps  27.2  MuJoCo contacts: 12.6% of episodes
+  MAPPO                        safe success  37.3% [34.4,  40.3] (seeds 37.3 +- 37.7)  events/ep  0.70  steps  29.1  MuJoCo contacts: 16.7% of episodes
+  Approach only                safe success  36.4% [33.5,  39.4] (seeds 36.4 +- 2.5)  events/ep  4.64  steps  16.7  MuJoCo contacts: 72.6% of episodes
+  Potential field              safe success  24.2% [21.6,  27.0] (seeds 24.2 +- 3.5)  events/ep  0.00  steps  28.3  MuJoCo contacts: 7.9% of episodes
+[pool] primary family P (Holm over 9):
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - PPO + shield = +41.89 points [41.12, 42.79], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - IPPO + shield = +12.09 points [11.14, 12.95], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - MAPPO + shield = +14.47 points [13.49, 15.41], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, without shield: HMARL - PPO = +95.50 points [93.20, 97.30], p 0.0001, Holm 0.0009 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - IPPO = +17.70 points [1.70, 34.80], p 0.0221, Holm 0.0522 -> no difference shown
+  safe success on held-out scenarios, without shield: HMARL - MAPPO = +58.20 points [27.00, 89.00], p 0.0001, Holm 0.0009 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - PPO = -5.55 events [-8.42, -2.99], p 0.0001, Holm 0.0009 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - IPPO = -0.53 events [-1.24, -0.06], p 0.0174, Holm 0.0522 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - MAPPO = -0.54 events [-1.68, 0.12], p 0.2782, Holm 0.2782 -> no difference shown
+[pool] secondary family S (Holm over 16):
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - PPO + shield = +13.20 points [7.10, 19.20], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - IPPO + shield = -0.50 points [-1.30, 0.00], p 0.0547, Holm 0.1338 -> no difference shown; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - MAPPO + shield = -0.30 points [-1.10, 0.30], p 0.3739, Holm 0.3739 -> no difference shown; non-inferior (margin 2 points)
+  learning speed: area under the learning curve, base budget, without shield: HMARL - PPO = +80.60 points [79.70, 81.49], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - IPPO = +80.57 points [79.67, 81.46], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - MAPPO = +80.53 points [79.63, 81.43], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - PPO = -15.67 events [-17.27, -14.11], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - IPPO = -5.96 events [-10.15, -2.10], p 0.0012, Holm 0.0084 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - MAPPO = -9.59 events [-13.29, -6.36], p 0.0001, Holm 0.0016 -> HMARL better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Approach only + shield = +1.20 points [0.30, 2.40], p 0.0028, Holm 0.0168 -> HMARL + shield (ours) better
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Approach only + shield = -1.83 steps [-2.59, -1.06], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Scripted teacher + shield = +1.90 points [0.20, 4.50], p 0.0136, Holm 0.0680 -> no difference shown
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Scripted teacher + shield = -7.08 steps [-8.19, -6.22], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - PPO + shield = +4.46 points [0.55, 9.01], p 0.0174, Holm 0.0696 -> no difference shown
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - IPPO + shield = +4.17 points [1.53, 7.02], p 0.0001, Holm 0.0016 -> IPPO + shield better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - MAPPO + shield = +2.59 points [0.07, 5.13], p 0.0446, Holm 0.1338 -> no difference shown
+[pool] learning:
+  HMARL + shield (ours)    training events      0 (0.00 per 1000 steps)  AUC 92.3  reached 80% in 5 seeds (median 19,696 steps)  final 99.6%  at cap 0
+  HMARL                    training events  25735 (20.59 per 1000 steps)  AUC 80.6  reached 80% in 5 seeds (median 47,854 steps)  final 94.4%  at cap 0
+  PPO + shield             training events      0 (0.00 per 1000 steps)  AUC 50.4  reached 80% in 5 seeds (median 155,232 steps)  final 98.8%  at cap 0
+  PPO                      training events 176796 (36.26 per 1000 steps)  AUC 0.0  reached 80% in 0 seeds (median - steps)  final 1.2%  at cap 4
+  IPPO + shield            training events      0 (0.00 per 1000 steps)  AUC 80.2  reached 80% in 5 seeds (median 59,502 steps)  final 100.0%  at cap 0
+  IPPO                     training events 132709 (26.54 per 1000 steps)  AUC 0.0  reached 80% in 5 seeds (median 782,741 steps)  final 91.0%  at cap 5
+  MAPPO + shield           training events      0 (0.00 per 1000 steps)  AUC 77.8  reached 80% in 5 seeds (median 68,074 steps)  final 99.8%  at cap 0
+  MAPPO                    training events 118971 (30.18 per 1000 steps)  AUC 0.1  reached 80% in 3 seeds (median 906,628 steps)  final 54.4%  at cap 3
+Traceback (most recent call last):
+  File "c:\pythontest\shielded_hmarl\experiment.py", line 970, in <module>
+    main()
+  File "c:\pythontest\shielded_hmarl\experiment.py", line 964, in main
+    cmd_figures(a.arms, a.seeds)
+  File "c:\pythontest\shielded_hmarl\experiment.py", line 885, in cmd_figures
+    ax.errorbar(r['succ'], i, xerr=[[r['succ'] - r['succ_lo']], [r['succ_hi'] - r['succ']]], fmt='o', color=col,
+  File "c:\pythontest\shielded_hmarl\.venv\Lib\site-packages\matplotlib\_api\deprecation.py", line 477, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "c:\pythontest\shielded_hmarl\.venv\Lib\site-packages\matplotlib\__init__.py", line 1531, in inner
+    return func(
+           ^^^^^
+  File "c:\pythontest\shielded_hmarl\.venv\Lib\site-packages\matplotlib\axes\_axes.py", line 4232, in errorbar
+    raise ValueError(
+ValueError: 'xerr' must not contain negative values
+PASS  segment distances: the float version (shield, clearances) is seg_seg bit for bit, the batched one equal, degenerate segments included  (0 / 0 differ)
+PASS  dVRK kinematics: ik(fk(q)) = q; the plant projection is idempotent, inside the joint limits and the cavity, and the batched projection equals it  (ik error 1.1e-14, 0 mismatches, limit excess 1.0e-09)
+PASS  dVRK kinematics against SurRoL's URDF in MuJoCo: tips and remote centres agree, the parallelogram's mimic joints satisfy their constraints  (max error 2.9e-10 cm, constraint residual 0.0e+00, 1.0 s)
+PASS  link-level contacts: instruments at one point touch, apart they do not, a forbidden zone on a shaft is touched  (touch {'inside': {(0, 1)}, 'outside': set(), 'zone': set()}, apart {'inside': set(), 'outside': set(), 'zone': set()}, zone {(0, 0)})
+PASS  the shield computes exactly the paper's pair-by-pair algorithm (including its verified backup)  (3000 states, 22 through the backup, 0 differ)
+PASS  shield guarantee (3 and 4 PSMs, the ECM, moving zones; random, approach and adversarial policies): no shaft pair below d_hard, no zone closer than its hard floor, no safety event  (17386 steps in 16 s, closest shafts 1.450 cm (d_hard 1.45), closest zone 0.500 cm beyond its radius)
+PASS  scenarios: every sampled scenario passes the certificate (3 and 4 PSMs); a scenario seed always gives the same scenario
+PASS  scenario streams: no two training blocks (learner, seed) overlap, and none meets an evaluation, validation, audit or check scenario  (117 training blocks of 100000 scenarios, 16 held-out ranges; 0 overlaps)
+PASS  environment: observation sizes, the endoscope never moves, the plant holds every state it produced (as the shield's guarantee requires), episode records complete
+PASS  controllers without learning run; the scripted teacher with the shield solves the scene (at least 80%)  (scripted 100%, approach 97%, sequential 20%, pf 20%)
+PASS  statistics: two-level and seed-level bootstrap tests (no difference -> p = 1; a large one -> p at its floor), Holm, Wilson  (effect 19.1 [15.9, 22.2] p 0.0005)
+PASS  training to convergence: extends by half the base budget while improving or without a success, stops when converged or at the cap  ([450, 1200, 300, 450, 300])
+PASS  pipeline: the tuning rule; 14 methods, shielded first; partial results reused only with their key; the audit comes first and the tuning and training wait for what they use  (rule True, names True, partial True, commands True)
+PASS  pooled under- and overfitting checks (fitcheck.py): flag systematic gaps and rises, note failing runs, ignore a chance gap in one seed
+PASS  resume: a finished step is skipped only while command, code, inputs and outputs are unchanged; results only never runs an unfinished step  (ran [True, False, True, True, True])
+PASS  stopping a step stops its command and every process it started  (interrupted True, grandchild stopped)
+PASS  a kernel ended outright (VS Code closed) takes its step and every process it started with it (job object)  (grandchild ended with its kernel)
+PASS  every learner trains within its budget (the hierarchy counting its low level), and no learner trained under the shield has a safety event  (hmarl 1608, hmarl_ns 1608, ppo_sh 1500, ppo 1500, ippo_sh 1500, ippo 1500, mappo_sh 1500, mappo 1500)
+PASS  learners save, load and act greedily; all 14 methods evaluate  (17 s)
+PASS  every learner depends on its seed only: retrained after moving the global random generators, the low level, HMARL, PPO, IPPO and MAPPO come out identical  (identical: [True, True, True, True, True])
+
+0 check(s) failed; 72 s
+[pool] 3 PSMs, 10 seeds, 2000 paired held-out episodes per method
+  HMARL + shield (ours)        safe success  99.9% [99.6, 100.0] (seeds 99.9 +- 0.2)  events/ep  0.00  steps  20.5  MuJoCo contacts: 0.5% of episodes
+  PPO + shield                 safe success  99.2% [98.6,  99.5] (seeds 99.2 +- 0.6)  events/ep  0.00  steps  20.7  MuJoCo contacts: 0.7% of episodes
+  IPPO + shield                safe success  99.8% [99.5,  99.9] (seeds 99.8 +- 0.5)  events/ep  0.00  steps  18.6  MuJoCo contacts: 0.5% of episodes
+  MAPPO + shield               safe success 100.0% [99.8, 100.0] (seeds 100.0 +- 0.0)  events/ep  0.00  steps  18.4  MuJoCo contacts: 0.6% of episodes
+  Approach only + shield       safe success  98.6% [98.0,  99.0] (seeds 98.6 +- 1.0)  events/ep  0.00  steps  23.3  MuJoCo contacts: 0.5% of episodes
+  Scripted teacher + shield    safe success  99.5% [99.0,  99.7] (seeds 99.5 +- 0.9)  events/ep  0.00  steps  25.7  MuJoCo contacts: 0.6% of episodes
+  Sequential PF + shield       safe success  25.6% [23.7,  27.5] (seeds 25.6 +- 2.8)  events/ep  0.00  steps  57.6  MuJoCo contacts: 2.2% of episodes
+  Potential field + shield     safe success  25.6% [23.7,  27.6] (seeds 25.6 +- 2.8)  events/ep  0.00  steps  29.9  MuJoCo contacts: 2.3% of episodes
+  HMARL                        safe success  93.2% [92.1,  94.3] (seeds 93.2 +- 4.2)  events/ep  0.20  steps  20.7  MuJoCo contacts: 14.5% of episodes
+  PPO                          safe success   0.2% [ 0.1,   0.6] (seeds 0.2 +- 0.4)  events/ep  4.61  steps  97.2  MuJoCo contacts: 18.1% of episodes
+  IPPO                         safe success  87.1% [85.6,  88.5] (seeds 87.1 +- 30.9)  events/ep  0.20  steps  18.5  MuJoCo contacts: 3.4% of episodes
+  MAPPO                        safe success  65.8% [63.7,  67.9] (seeds 65.8 +- 45.6)  events/ep  0.29  steps  19.7  MuJoCo contacts: 8.7% of episodes
+  Approach only                safe success  34.1% [32.1,  36.3] (seeds 34.1 +- 2.2)  events/ep  5.01  steps  16.2  MuJoCo contacts: 74.8% of episodes
+  Potential field              safe success  25.5% [23.6,  27.5] (seeds 25.5 +- 2.9)  events/ep  0.03  steps  29.7  MuJoCo contacts: 2.3% of episodes
+[pool] primary family P (Holm over 9):
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - PPO + shield = +25.88 points [24.80, 27.10], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - IPPO + shield = +8.79 points [7.70, 9.89], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - MAPPO + shield = +11.77 points [11.17, 12.41], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, without shield: HMARL - PPO = +93.00 points [90.15, 95.30], p 0.0001, Holm 0.0009 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - IPPO = +6.15 points [-6.75, 27.05], p 0.6827, Holm 1.0000 -> no difference shown
+  safe success on held-out scenarios, without shield: HMARL - MAPPO = +27.40 points [2.85, 53.85], p 0.0199, Holm 0.0796 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - PPO = -4.41 events [-6.60, -2.48], p 0.0001, Holm 0.0009 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - IPPO = +0.00 events [-0.30, 0.21], p 0.8746, Holm 1.0000 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - MAPPO = -0.10 events [-0.36, 0.06], p 0.3234, Holm 0.9702 -> no difference shown
+[pool] secondary family S (Holm over 16):
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - PPO + shield = +0.75 points [0.30, 1.35], p 0.0005, Holm 0.0035 -> HMARL + shield (ours) better; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - IPPO + shield = +0.10 points [-0.25, 0.55], p 0.6834, Holm 1.0000 -> no difference shown; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - MAPPO + shield = -0.10 points [-0.35, 0.00], p 0.2543, Holm 0.7629 -> no difference shown; non-inferior (margin 2 points)
+  learning speed: area under the learning curve, base budget, without shield: HMARL - PPO = +85.31 points [85.00, 85.69], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - IPPO = +83.04 points [81.93, 83.98], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - MAPPO = +84.14 points [83.46, 84.78], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - PPO = -20.54 events [-22.55, -18.47], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - IPPO = -8.11 events [-10.85, -5.78], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - MAPPO = -9.70 events [-12.30, -7.24], p 0.0001, Holm 0.0016 -> HMARL better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Approach only + shield = +1.30 points [0.55, 2.15], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Approach only + shield = -2.84 steps [-3.56, -2.23], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Scripted teacher + shield = +0.45 points [-0.05, 1.15], p 0.1023, Holm 0.4092 -> no difference shown
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Scripted teacher + shield = -5.21 steps [-5.65, -4.80], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - PPO + shield = -2.90 points [-4.50, -1.19], p 0.0006, Holm 0.0036 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - IPPO + shield = -0.30 points [-1.83, 1.30], p 0.7220, Holm 1.0000 -> no difference shown
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - MAPPO + shield = -1.56 points [-3.03, 0.07], p 0.0588, Holm 0.2940 -> no difference shown
+[pool] learning:
+  HMARL + shield (ours)    training events      0 (0.00 per 1000 steps)  AUC 92.8  reached 80% in 10 seeds (median 19,497 steps)  final 99.9%  at cap 0
+  HMARL                    training events  30939 (12.37 per 1000 steps)  AUC 85.3  reached 80% in 10 seeds (median 29,392 steps)  final 93.7%  at cap 0
+  PPO + shield             training events      0 (0.00 per 1000 steps)  AUC 66.9  reached 80% in 10 seeds (median 101,010 steps)  final 100.0%  at cap 0
+  PPO                      training events 240430 (32.92 per 1000 steps)  AUC 0.0  reached 80% in 0 seeds (median - steps)  final 4.1%  at cap 4
+  IPPO + shield            training events      0 (0.00 per 1000 steps)  AUC 84.0  reached 80% in 10 seeds (median 46,154 steps)  final 99.9%  at cap 0
+  IPPO                     training events 142529 (20.49 per 1000 steps)  AUC 2.3  reached 80% in 9 seeds (median 429,895 steps)  final 88.8%  at cap 2
+  MAPPO + shield           training events      0 (0.00 per 1000 steps)  AUC 81.0  reached 80% in 10 seeds (median 54,378 steps)  final 100.0%  at cap 0
+  MAPPO                    training events 141925 (22.07 per 1000 steps)  AUC 1.2  reached 80% in 7 seeds (median 522,826 steps)  final 68.4%  at cap 1
+[figures] figures/arms3_learning, _training_events, _results, _effects (.png, .pdf); 9 tests drawn
+[pool] 4 PSMs, 5 seeds, 1000 paired held-out episodes per method
+  HMARL + shield (ours)        safe success  99.5% [98.8,  99.8] (seeds 99.5 +- 0.6)  events/ep  0.00  steps  20.8  MuJoCo contacts: 1.5% of episodes
+  PPO + shield                 safe success  86.3% [84.0,  88.3] (seeds 86.3 +- 7.5)  events/ep  0.00  steps  29.1  MuJoCo contacts: 2.8% of episodes
+  IPPO + shield                safe success 100.0% [99.6, 100.0] (seeds 100.0 +- 0.0)  events/ep  0.00  steps  18.2  MuJoCo contacts: 2.0% of episodes
+  MAPPO + shield               safe success  99.8% [99.3,  99.9] (seeds 99.8 +- 0.3)  events/ep  0.00  steps  18.4  MuJoCo contacts: 1.9% of episodes
+  Approach only + shield       safe success  98.3% [97.3,  98.9] (seeds 98.3 +- 1.4)  events/ep  0.00  steps  22.5  MuJoCo contacts: 1.6% of episodes
+  Scripted teacher + shield    safe success  97.6% [96.5,  98.4] (seeds 97.6 +- 2.6)  events/ep  0.00  steps  27.9  MuJoCo contacts: 1.7% of episodes
+  Sequential PF + shield       safe success  24.3% [21.7,  27.1] (seeds 24.3 +- 3.6)  events/ep  0.00  steps  66.7  MuJoCo contacts: 7.8% of episodes
+  Potential field + shield     safe success  24.2% [21.6,  27.0] (seeds 24.2 +- 3.5)  events/ep  0.00  steps  28.4  MuJoCo contacts: 7.5% of episodes
+  HMARL                        safe success  95.5% [94.0,  96.6] (seeds 95.5 +- 2.1)  events/ep  0.16  steps  22.7  MuJoCo contacts: 8.8% of episodes
+  PPO                          safe success   0.0% [ 0.0,   0.4] (seeds 0.0 +- 0.0)  events/ep  5.71  steps   nan  MuJoCo contacts: 41.2% of episodes
+  IPPO                         safe success  77.8% [75.1,  80.3] (seeds 77.8 +- 19.8)  events/ep  0.69  steps  27.2  MuJoCo contacts: 12.6% of episodes
+  MAPPO                        safe success  37.3% [34.4,  40.3] (seeds 37.3 +- 37.7)  events/ep  0.70  steps  29.1  MuJoCo contacts: 16.7% of episodes
+  Approach only                safe success  36.4% [33.5,  39.4] (seeds 36.4 +- 2.5)  events/ep  4.64  steps  16.7  MuJoCo contacts: 72.6% of episodes
+  Potential field              safe success  24.2% [21.6,  27.0] (seeds 24.2 +- 3.5)  events/ep  0.00  steps  28.3  MuJoCo contacts: 7.9% of episodes
+[pool] primary family P (Holm over 9):
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - PPO + shield = +41.89 points [41.12, 42.79], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - IPPO + shield = +12.09 points [11.14, 12.95], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - MAPPO + shield = +14.47 points [13.49, 15.41], p 0.0001, Holm 0.0009 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, without shield: HMARL - PPO = +95.50 points [93.20, 97.30], p 0.0001, Holm 0.0009 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - IPPO = +17.70 points [1.70, 34.80], p 0.0221, Holm 0.0522 -> no difference shown
+  safe success on held-out scenarios, without shield: HMARL - MAPPO = +58.20 points [27.00, 89.00], p 0.0001, Holm 0.0009 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - PPO = -5.55 events [-8.42, -2.99], p 0.0001, Holm 0.0009 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - IPPO = -0.53 events [-1.24, -0.06], p 0.0174, Holm 0.0522 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - MAPPO = -0.54 events [-1.68, 0.12], p 0.2782, Holm 0.2782 -> no difference shown
+[pool] secondary family S (Holm over 16):
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - PPO + shield = +13.20 points [7.10, 19.20], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - IPPO + shield = -0.50 points [-1.30, 0.00], p 0.0547, Holm 0.1338 -> no difference shown; non-inferior (margin 2 points)
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - MAPPO + shield = -0.30 points [-1.10, 0.30], p 0.3739, Holm 0.3739 -> no difference shown; non-inferior (margin 2 points)
+  learning speed: area under the learning curve, base budget, without shield: HMARL - PPO = +80.60 points [79.70, 81.49], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - IPPO = +80.57 points [79.67, 81.46], p 0.0001, Holm 0.0016 -> HMARL better
+  learning speed: area under the learning curve, base budget, without shield: HMARL - MAPPO = +80.53 points [79.63, 81.43], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - PPO = -15.67 events [-17.27, -14.11], p 0.0001, Holm 0.0016 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - IPPO = -5.96 events [-10.15, -2.10], p 0.0012, Holm 0.0084 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - MAPPO = -9.59 events [-13.29, -6.36], p 0.0001, Holm 0.0016 -> HMARL better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Approach only + shield = +1.20 points [0.30, 2.40], p 0.0028, Holm 0.0168 -> HMARL + shield (ours) better
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Approach only + shield = -1.83 steps [-2.59, -1.06], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Scripted teacher + shield = +1.90 points [0.20, 4.50], p 0.0136, Holm 0.0680 -> no difference shown
+  steps to complete, episodes both complete, with shield: HMARL + shield (ours) - Scripted teacher + shield = -7.08 steps [-8.19, -6.22], p 0.0001, Holm 0.0016 -> HMARL + shield (ours) better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - PPO + shield = +4.46 points [0.55, 9.01], p 0.0174, Holm 0.0696 -> no difference shown
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - IPPO + shield = +4.17 points [1.53, 7.02], p 0.0001, Holm 0.0016 -> IPPO + shield better
+  shield interventions, share of moving arm-steps, with shield: HMARL + shield (ours) - MAPPO + shield = +2.59 points [0.07, 5.13], p 0.0446, Holm 0.1338 -> no difference shown
+[pool] learning:
+  HMARL + shield (ours)    training events      0 (0.00 per 1000 steps)  AUC 92.3  reached 80% in 5 seeds (median 19,696 steps)  final 99.6%  at cap 0
+  HMARL                    training events  25735 (20.59 per 1000 steps)  AUC 80.6  reached 80% in 5 seeds (median 47,854 steps)  final 94.4%  at cap 0
+  PPO + shield             training events      0 (0.00 per 1000 steps)  AUC 50.4  reached 80% in 5 seeds (median 155,232 steps)  final 98.8%  at cap 0
+  PPO                      training events 176796 (36.26 per 1000 steps)  AUC 0.0  reached 80% in 0 seeds (median - steps)  final 1.2%  at cap 4
+  IPPO + shield            training events      0 (0.00 per 1000 steps)  AUC 80.2  reached 80% in 5 seeds (median 59,502 steps)  final 100.0%  at cap 0
+  IPPO                     training events 132709 (26.54 per 1000 steps)  AUC 0.0  reached 80% in 5 seeds (median 782,741 steps)  final 91.0%  at cap 5
+  MAPPO + shield           training events      0 (0.00 per 1000 steps)  AUC 77.8  reached 80% in 5 seeds (median 68,074 steps)  final 99.8%  at cap 0
+  MAPPO                    training events 118971 (30.18 per 1000 steps)  AUC 0.1  reached 80% in 3 seeds (median 906,628 steps)  final 54.4%  at cap 3
+[figures] figures/arms4_learning, _training_events, _results, _effects (.png, .pdf); 9 tests drawn
+[fit] 3 PSMs, 10 seed(s)
+PASS  low level: reaches 98-99% of held-out solo goals over 10 seed(s) (analytic controller 99%)
+PASS  HMARL + shield (ours), overfitting: success 99.9% on 1000 of its training scenarios, 99.9% on 2000 held-out ones; pooled gap +0.0 points, bootstrap 95% [-0.4, 0.2]
+PASS  HMARL + shield (ours), underfitting: training success over the last fifth of its runs 99.9%, the fifth before 99.9% (pooled change +0.0 points, bootstrap 95% [-0.1, 0.1]); stopped improving in 10 of 10 runs
+PASS  HMARL, overfitting: success 94.5% on 1000 of its training scenarios, 93.2% on 2000 held-out ones; pooled gap +1.2 points, bootstrap 95% [-1.1, 3.5]
+PASS  HMARL, underfitting: training success over the last fifth of its runs 93.6%, the fifth before 95.8% (pooled change -2.1 points, bootstrap 95% [-3.0, -1.3]); stopped improving in 10 of 10 runs
+PASS  PPO + shield, overfitting: success 99.8% on 1000 of its training scenarios, 99.2% on 2000 held-out ones; pooled gap +0.6 points, bootstrap 95% [0.0, 1.3]
+PASS  PPO + shield, underfitting: training success over the last fifth of its runs 99.8%, the fifth before 99.8% (pooled change +0.0 points, bootstrap 95% [-0.1, 0.2]); stopped improving in 10 of 10 runs
+PASS  PPO, overfitting: success 0.5% on 1000 of its training scenarios, 0.2% on 2000 held-out ones; pooled gap +0.2 points, bootstrap 95% [-0.2, 0.9]
+PASS  PPO, underfitting: training success over the last fifth of its runs 5.3%, the fifth before 4.1% (pooled change +1.2 points, bootstrap 95% [0.2, 2.1]); stopped improving in 8 of 10 runs
+NOTE  PPO: 3 of 10 runs reached the cap (1,000,000) still improving (return in 2, success in 1); reported as underfitted at the cap
+PASS  IPPO + shield, overfitting: success 99.9% on 1000 of its training scenarios, 99.8% on 2000 held-out ones; pooled gap +0.1 points, bootstrap 95% [-0.4, 0.6]
+PASS  IPPO + shield, underfitting: training success over the last fifth of its runs 99.6%, the fifth before 99.9% (pooled change -0.3 points, bootstrap 95% [-0.6, -0.0]); stopped improving in 10 of 10 runs
+PASS  IPPO, overfitting: success 88.4% on 1000 of its training scenarios, 87.1% on 2000 held-out ones; pooled gap +1.3 points, bootstrap 95% [0.2, 2.8]
+PASS  IPPO, underfitting: training success over the last fifth of its runs 96.6%, the fifth before 96.2% (pooled change +0.4 points, bootstrap 95% [0.0, 0.8]); stopped improving in 9 of 10 runs
+NOTE  IPPO: 2 of 10 runs reached the cap (1,000,000) still improving (return in 2, success in 1); reported as underfitted at the cap
+PASS  MAPPO + shield, overfitting: success 99.9% on 1000 of its training scenarios, 100.0% on 2000 held-out ones; pooled gap -0.1 points, bootstrap 95% [-0.5, 0.0]
+PASS  MAPPO + shield, underfitting: training success over the last fifth of its runs 100.0%, the fifth before 99.9% (pooled change +0.0 points, bootstrap 95% [-0.1, 0.1]); stopped improving in 10 of 10 runs
+PASS  MAPPO, overfitting: success 67.1% on 1000 of its training scenarios, 65.8% on 2000 held-out ones; pooled gap +1.3 points, bootstrap 95% [-0.7, 3.6]
+PASS  MAPPO, underfitting: training success over the last fifth of its runs 92.5%, the fifth before 92.3% (pooled change +0.2 points, bootstrap 95% [-0.3, 0.9]); stopped improving in 10 of 10 runs
+[fit] 4 PSMs, 5 seed(s)
+PASS  low level: reaches 91-92% of held-out solo goals over 5 seed(s) (analytic controller 92%)
+PASS  HMARL + shield (ours), overfitting: success 99.6% on 500 of its training scenarios, 99.5% on 1000 held-out ones; pooled gap +0.1 points, bootstrap 95% [-0.8, 0.8]
+PASS  HMARL + shield (ours), underfitting: training success over the last fifth of its runs 99.7%, the fifth before 99.6% (pooled change +0.0 points, bootstrap 95% [-0.2, 0.3]); stopped improving in 5 of 5 runs
+PASS  HMARL, overfitting: success 95.8% on 500 of its training scenarios, 95.5% on 1000 held-out ones; pooled gap +0.3 points, bootstrap 95% [-2.2, 2.8]
+PASS  HMARL, underfitting: training success over the last fifth of its runs 93.8%, the fifth before 92.9% (pooled change +0.9 points, bootstrap 95% [0.0, 1.9]); stopped improving in 5 of 5 runs
+PASS  PPO + shield, overfitting: success 88.4% on 500 of its training scenarios, 86.3% on 1000 held-out ones; pooled gap +2.1 points, bootstrap 95% [-2.8, 6.8]
+PASS  PPO + shield, underfitting: training success over the last fifth of its runs 99.3%, the fifth before 98.8% (pooled change +0.5 points, bootstrap 95% [-0.2, 1.4]); stopped improving in 5 of 5 runs
+PASS  PPO, overfitting: success 0.0% on 500 of its training scenarios, 0.0% on 1000 held-out ones; pooled gap +0.0 points, bootstrap 95% [0.0, 0.0]
+PASS  PPO, underfitting: training success over the last fifth of its runs 0.5%, the fifth before 0.5% (pooled change +0.1 points, bootstrap 95% [-0.5, 0.5]); stopped improving in 2 of 5 runs
+NOTE  PPO: 3 of 5 runs reached the cap (1,000,000) still improving (return in 3); reported as underfitted at the cap
+PASS  IPPO + shield, overfitting: success 100.0% on 500 of its training scenarios, 100.0% on 1000 held-out ones; pooled gap +0.0 points, bootstrap 95% [0.0, 0.0]
+PASS  IPPO + shield, underfitting: training success over the last fifth of its runs 99.8%, the fifth before 99.9% (pooled change -0.1 points, bootstrap 95% [-0.2, 0.0]); stopped improving in 5 of 5 runs
+WARN  IPPO, overfitting: success 83.6% on 500 of its training scenarios, 77.8% on 1000 held-out ones; pooled gap +5.8 points, bootstrap 95% [1.0, 11.1] -> better on the scenarios it trained on
+WARN  IPPO, underfitting: training success over the last fifth of its runs 90.9%, the fifth before 87.6% (pooled change +3.3 points, bootstrap 95% [0.7, 8.2]); stopped improving in 2 of 5 runs -> still learning when training stopped
+NOTE  IPPO: 4 of 5 runs reached the cap (1,000,000) still improving (events in 2, return in 3, success in 4); reported as underfitted at the cap
+PASS  MAPPO + shield, overfitting: success 99.8% on 500 of its training scenarios, 99.8% on 1000 held-out ones; pooled gap +0.0 points, bootstrap 95% [-0.8, 0.6]
+PASS  MAPPO + shield, underfitting: training success over the last fifth of its runs 99.9%, the fifth before 99.9% (pooled change -0.0 points, bootstrap 95% [-0.2, 0.1]); stopped improving in 5 of 5 runs
+PASS  MAPPO, overfitting: success 39.2% on 500 of its training scenarios, 37.3% on 1000 held-out ones; pooled gap +1.9 points, bootstrap 95% [-2.4, 7.0]
+WARN  MAPPO, underfitting: training success over the last fifth of its runs 68.2%, the fifth before 53.8% (pooled change +14.4 points, bootstrap 95% [5.3, 24.4]); stopped improving in 2 of 5 runs -> still learning when training stopped
+NOTE  MAPPO: 3 of 5 runs reached the cap (1,000,000) still improving (events in 2, return in 3, success in 3); reported as underfitted at the cap
+[fit] 3 warning(s), 5 note(s) over the pooled checks; details in .\results\fit_checks.json

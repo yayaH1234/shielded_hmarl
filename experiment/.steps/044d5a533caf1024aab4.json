@@ -1,0 +1,10 @@
+{
+ "fingerprint": {
+  "cmd": "<python> <lab>/experiment.py pool --arms 4 --seeds 45 46 47 48 49",
+  "code": {},
+  "inputs": {}
+ },
+ "outputs": [],
+ "seconds": 10.1,
+ "finished": "2026-11-12 07:45:22"
+}
