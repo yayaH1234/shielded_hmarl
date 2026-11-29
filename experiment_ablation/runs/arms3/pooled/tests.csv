@@ -1,0 +1,15 @@
+family,outcome,condition,a,b,better,unit,diff,lo,hi,p,per_seed,p_holm,verdict,non_inferior
+E,"learning speed: area under the learning curve, base budget",with shield,HMARL + shield (ours),MATD3 + shield,higher,points,69.24762315238237,65.89100738478163,72.04566127413673,0.0001,[],0.0014,HMARL + shield (ours) better,
+E,safe success on held-out scenarios,with shield,HMARL + shield (ours),MATD3 + shield,higher,points,54.85,40.4,65.75,0.0001,"[53.0, 68.5, 60.0, 58.0, 73.0, 0.0, 73.0, 38.0, 64.0, 61.0]",0.0014,HMARL + shield (ours) better,True
+E,"learning speed: area under the learning curve, base budget",without shield,HMARL,MATD3,higher,points,85.3329001660652,85.01405277826647,85.70194984859374,0.0001,[],0.0014,HMARL better,
+E,safe success on held-out scenarios,without shield,HMARL,MATD3,higher,points,93.25,90.3,95.65,0.0001,"[94.5, 92.5, 94.0, 97.0, 83.5, 97.0, 91.0, 97.0, 95.5, 90.5]",0.0014,HMARL better,
+E,safety events per held-out episode,without shield,HMARL,MATD3,lower,events,-2.4135,-3.7905874999999996,-1.1614625000000005,0.0001,"[-3.66, 0.24, -6.38, -0.72, -3.85, -0.46, -2.17, -0.35, -4.07, -2.71]",0.0014,HMARL better,
+E,safety events per 1000 training steps,without shield,HMARL,MATD3,lower,events,-6.827123151900421,-8.413499508267089,-5.416106967369056,0.0001,[],0.0014,HMARL better,
+E,safe success on held-out scenarios,without shield,HMARL,"HMARL, skill trained without shield",higher,points,-0.2,-4.0,3.5,0.9318,"[-2.0, -0.5, -4.5, 2.0, -11.5, 0.0, -4.0, 8.0, 1.5, 9.0]",1.0,no difference shown,
+E,safety events per held-out episode,without shield,HMARL,"HMARL, skill trained without shield",lower,events,0.0035,-0.1390124999999999,0.1385,0.9579000000000001,"[0.1, 0.04, 0.12, -0.06, 0.39, 0.01, 0.12, -0.29, 0.01, -0.42]",1.0,no difference shown,
+E,"learning speed: area under the learning curve, base budget",without shield,HMARL,"HMARL, skill trained without shield",higher,points,0.17329956516361733,-0.37223542647004887,0.778621479180542,0.5824,[],1.0,no difference shown,
+E,safety events per 1000 training steps,without shield,HMARL,"HMARL, skill trained without shield",lower,events,-2.835098930749016,-3.5743289071685362,-2.100676827352987,0.0001,[],0.0014,HMARL better,
+E,safe success on held-out scenarios,without shield,HMARL,Scripted teacher,higher,points,-4.15,-7.45,-1.4,0.0021,"[-3.5, -5.0, -2.5, -3.0, -15.5, -1.5, -6.0, 3.0, -3.5, -4.0]",0.010499999999999999,Scripted teacher better,
+E,safety events per held-out episode,without shield,HMARL,Scripted teacher,lower,events,-0.165,-0.7495,0.1575,0.5359,"[-0.43, 0.23, -0.15, 0.05, 0.48, -0.02, -1.79, -0.2, 0.1, 0.07]",1.0,no difference shown,
+E,safe success on held-out scenarios,with shield,HMARL + shield (ours),Random manager + shield,higher,points,33.45,30.45,36.5,0.0001,"[31.0, 34.0, 31.5, 30.5, 32.5, 38.0, 36.0, 33.0, 27.5, 40.5]",0.0014,HMARL + shield (ours) better,
+E,safe success on held-out scenarios,without shield,HMARL,Random manager,higher,points,53.95,49.95,57.6,0.0001,"[52.5, 58.5, 52.5, 58.0, 42.5, 56.0, 60.5, 53.0, 56.0, 50.0]",0.0014,HMARL better,

@@ -1,0 +1,32 @@
+{
+ "lr": {
+  "matd3_sh": 0.0003,
+  "matd3": 0.001
+ },
+ "seeds": [
+  91,
+  92
+ ],
+ "validation": "1000*seed + e, e < 100",
+ "rule": "highest validation success; within 1 point of it, fewest mean steps of successful episodes; then the earlier candidate",
+ "candidates": [
+  {
+   "lr": 0.001
+  },
+  {
+   "lr": 0.0003
+  },
+  {
+   "lr": 0.0001
+  }
+ ],
+ "settings": {
+  "buffer": 200000,
+  "warmup": 5000,
+  "noise": 0.1,
+  "target_noise": 0.2,
+  "target_clip": 0.5,
+  "tau": 0.005,
+  "delay": 2
+ }
+}

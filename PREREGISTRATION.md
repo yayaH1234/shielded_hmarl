@@ -229,3 +229,51 @@ its seed, only the 15 learners that the rule extends at 1,000,000 steps change; 
 repeat their first 1,000,000 steps exactly (checked on their training curves) and train on. They are evaluated on the
 same held-out scenarios, and the checks, the tests and the figures are recomputed with the same code. The
 pre-registered results in `experiment/` are not changed; both are reported.
+
+## Note of 2026-11-23: three exploratory additions (declared before they were run)
+
+A review of the manuscript raised three questions that the pre-registered design cannot answer. Three additions answer
+them; they are exploratory, not part of the pre-registered tests, and use the main experiment's scene (3 PSMs), its
+ten training seeds (45 to 54) and its 200 held-out scenarios per seed, with the MuJoCo check (`ablations.py`, outputs in
+`experiment_ablation/`). The pre-registered results in `experiment/` and `experiment_cap2m/` are only read.
+
+* **A. Off-policy flat baseline.** HMARL learns off-policy; PPO, IPPO and MAPPO learn on-policy, so part of HMARL's
+  sample efficiency may come from off-policy learning rather than from the hierarchy. MATD3 (Ackermann et al. 2019) is
+  added, with and without the shield: an actor shared by the arms on each arm's own observation (tip displacement in
+  the unit ball) and centralized twin critics on the joint observation and the joint action; clipped double
+  Q-learning, target smoothing (noise 0.2, clipped at 0.5), actor and target updates every second critic update
+  (tau 0.005), uniform replay of 200,000 joint transitions, random actions for the first 5,000 steps, then Gaussian
+  exploration noise 0.1, one critic update per environment step, batch 128, gamma 0.98, networks 128 x 128. It uses
+  the same reward, safety cost and Lagrange multiplier as every learner, the same budget rule (base 250,000 steps,
+  training to convergence up to 1,000,000) and the same tuning rule: learning rates 1e-3, 3e-4, 1e-4 (the off-policy
+  family's candidates, as for HMARL's manager), each trained for the base budget on tuning seeds 91 and 92 and run
+  greedily on their 100 validation scenarios each. Its training scenarios come from two new streams (100,000,000 and
+  110,000,000), which meet no other scenario.
+* **B. Reaching skill trained without the shield.** HMARL without the shield used a reaching skill trained under the
+  shield. The skill is trained again without the shield, with the same seed, the same scenarios (stream `ll`) and the
+  same updates; its safety events are counted. HMARL without the shield is then retrained on this skill with the same
+  scenarios (stream `hmarl_ns`) and the same learning rate (1e-3). Its training events include those of the skill.
+* **C. Controllers without training.** The scripted teacher without the shield, and a random manager that picks one of
+  the four maneuvers uniformly at random for each arm every K steps (its own generator per scenario), with and without
+  the shield. Both use the reaching skill of the seed's main run.
+
+**Exploratory family E (Holm over its 14 tests; the same bootstraps, 10,000 resamples, seed 12345).** MATD3 against
+HMARL: learning speed with and without the shield; safe success with the shield (also read as non-inferiority with a
+margin of 2 points); safe success, safety events per episode and safety events per 1,000 training steps without the
+shield. HMARL against HMARL on the skill trained without the shield: safe success, safety events per episode, learning
+speed and safety events per 1,000 training steps, all without the shield. HMARL against the scripted teacher without
+the shield: safe success and safety events per episode. HMARL against the random manager: safe success with and
+without the shield. The same verdict rule as for families P and S.
+
+A smoke test of `ablations.py` ran on 2026-11-23 with tiny budgets (8,000 steps, one seed) on scenarios 9,000,000 + e,
+outside every training, validation, evaluation and audit stream; its numbers are not results and were not used.
+Further smoke tests on 2026-11-24, on the same scenarios, checked the launcher (`run_ablations.cmd`) and the run log.
+Only the logging, the comments and the launcher changed; the method above did not.
+
+## Note of 2026-11-29: how this plan was recorded
+
+This file was written and dated in the project folder; it was not deposited in a public registry. The git repository
+was created on 2026-11-23, after the main runs and the sensitivity analysis, and its first commit holds this file up to
+the notes of 2026-11-12. The note of 2026-11-23 was first committed on 2026-11-29, after the exploratory additions had
+run, and the repository was made public on that day. The dates in this file therefore cannot be checked independently,
+and the paper calls the analysis pre-specified rather than pre-registered. Nothing above this note was changed.

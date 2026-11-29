@@ -1,0 +1,123 @@
+{
+ "seed": 45,
+ "low_level_ns": {
+  "steps": 15008,
+  "events": 568,
+  "reach": 0.99,
+  "reach_p": 0.99
+ },
+ "matd3_lr": {
+  "matd3_sh": 0.0003,
+  "matd3": 0.001
+ },
+ "hmarl_ns_settings": {
+  "lr": 0.001
+ },
+ "learners": {
+  "hmarl_llns": {
+   "steps": 250009,
+   "ll_steps": 15008,
+   "events": 3153,
+   "episodes": 8866,
+   "budget": {
+    "used": 250009,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "seconds": 1685.375659942627
+  },
+  "matd3_sh": {
+   "steps": 375061,
+   "events": 0,
+   "episodes": 2544,
+   "budget": {
+    "used": 375061,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [
+     {
+      "at": 250000,
+      "to": 375000,
+      "improving": [
+       "return"
+      ]
+     }
+    ],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "seconds": 3733.159982919693
+  },
+  "matd3": {
+   "steps": 1000000,
+   "events": 18648,
+   "episodes": 5000,
+   "budget": {
+    "used": 1000000,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [
+     {
+      "at": 250000,
+      "to": 375000,
+      "improving": [
+       "events",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 375000,
+      "to": 500000,
+      "improving": [
+       "no success yet"
+      ]
+     },
+     {
+      "at": 500000,
+      "to": 625000,
+      "improving": [
+       "events",
+       "return",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 625000,
+      "to": 750000,
+      "improving": [
+       "return",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 750000,
+      "to": 875000,
+      "improving": [
+       "return",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 875000,
+      "to": 1000000,
+      "improving": [
+       "no success yet"
+      ]
+     }
+    ],
+    "at_cap": true,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": true
+   },
+   "seconds": 10379.142135858536
+  }
+ }
+}

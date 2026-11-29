@@ -1,0 +1,145 @@
+[ablations] started 2026-11-25 00:16
+[ablations] full run; seeds [45, 46, 47, 48, 49, 50, 51, 52, 53, 54]; tuning seeds [91, 92]; 200 held-out scenarios per seed; 15 worker processes; output C:\pythontest\shielded_hmarl\experiment_ablation
+[tune] matd3 lr 0.0001 seed 92: validation success 0% (1 of 12, 32 min)
+[tune] matd3 lr 0.0003 seed 92: validation success 0% (2 of 12, 32 min)
+[tune] matd3 lr 0.0001 seed 91: validation success 0% (3 of 12, 33 min)
+[tune] matd3_sh lr 0.0003 seed 92: validation success 53% (4 of 12, 33 min)
+[tune] matd3_sh lr 0.0001 seed 92: validation success 36% (5 of 12, 33 min)
+[tune] matd3 lr 0.0003 seed 91: validation success 0% (6 of 12, 34 min)
+[tune] matd3_sh lr 0.0003 seed 91: validation success 42% (7 of 12, 34 min)
+[tune] matd3 lr 0.001 seed 91: validation success 0% (8 of 12, 34 min)
+[tune] matd3_sh lr 0.0001 seed 91: validation success 11% (9 of 12, 34 min)
+[tune] matd3 lr 0.001 seed 92: validation success 0% (10 of 12, 35 min)
+[tune] matd3_sh lr 0.001 seed 92: validation success 16% (11 of 12, 35 min)
+[tune] matd3_sh lr 0.001 seed 91: validation success 12% (12 of 12, 36 min)
+[tune] chosen learning rates: {"matd3_sh": 0.0003, "matd3": 0.001}
+[train] seed 45 skill without shield: 15008 steps, 568 safety events, reach 99% (1.1 min)
+[train] seed 46 skill without shield: 15008 steps, 532 safety events, reach 99% (1.1 min)
+[train] seed 47 skill without shield: 15008 steps, 651 safety events, reach 99% (1.1 min)
+[train] seed 48 skill without shield: 15008 steps, 658 safety events, reach 99% (1.1 min)
+[train] seed 49 skill without shield: 15008 steps, 744 safety events, reach 99% (1.1 min)
+[train] seed 50 skill without shield: 15008 steps, 644 safety events, reach 99% (1.1 min)
+[train] seed 51 skill without shield: 15008 steps, 522 safety events, reach 99% (1.1 min)
+[train] seed 52 skill without shield: 15008 steps, 536 safety events, reach 99% (1.1 min)
+[train] seed 53 skill without shield: 15008 steps, 891 safety events, reach 99% (1.1 min)
+[train] seed 54 skill without shield: 15008 steps, 642 safety events, reach 99% (1.1 min)
+[train] seed 49 matd3_sh   done in  40.3 min (250,045 steps, 0 training events); 1 of 30, 77 min
+[train] seed 48 matd3_sh   done in  40.7 min (250,050 steps, 0 training events); 2 of 30, 78 min
+[train] seed 46 matd3_sh   done in  41.1 min (250,050 steps, 0 training events); 3 of 30, 78 min
+[train] seed 47 matd3_sh   done in  41.3 min (250,117 steps, 0 training events); 4 of 30, 78 min
+[train] seed 45 matd3_sh   done in  62.2 min (375,061 steps, 0 training events); 5 of 30, 99 min
+[train] seed 51 matd3_sh   done in  40.4 min (250,036 steps, 0 training events); 6 of 30, 118 min
+[train] seed 53 matd3_sh   done in  40.8 min (250,007 steps, 0 training events); 7 of 30, 119 min
+[train] seed 52 matd3_sh   done in  62.5 min (375,125 steps, 0 training events); 8 of 30, 141 min
+[train] seed 45 hmarl_llns done in  28.1 min (250,009 steps, 3153 training events); 9 of 30, 146 min
+[train] seed 46 hmarl_llns done in  28.9 min (250,022 steps, 3382 training events); 10 of 30, 148 min
+[train] seed 50 matd3_sh   done in  85.3 min (500,020 steps, 0 training events); 11 of 30, 163 min
+[train] seed 47 hmarl_llns done in  29.1 min (250,021 steps, 3187 training events); 12 of 30, 170 min
+[train] seed 48 hmarl_llns done in  28.7 min (250,000 steps, 3542 training events); 13 of 30, 175 min
+[train] seed 49 hmarl_llns done in  28.9 min (250,016 steps, 3390 training events); 14 of 30, 177 min
+[train] seed 54 matd3_sh   done in  82.4 min (500,068 steps, 0 training events); 15 of 30, 182 min
+[train] seed 50 hmarl_llns done in  29.7 min (250,008 steps, 2982 training events); 16 of 30, 192 min
+[train] seed 51 hmarl_llns done in  29.0 min (250,015 steps, 3078 training events); 17 of 30, 199 min
+[train] seed 52 hmarl_llns done in  27.9 min (250,004 steps, 2820 training events); 18 of 30, 203 min
+[train] seed 53 hmarl_llns done in  28.1 min (250,020 steps, 3186 training events); 19 of 30, 205 min
+[train] seed 53 matd3      done in 170.5 min (1,000,000 steps, 21297 training events -- no success in its last training episodes at the cap); 20 of 30, 208 min
+[train] seed 54 hmarl_llns done in  26.8 min (250,001 steps, 2919 training events); 21 of 30, 209 min
+[train] seed 45 matd3      done in 173.0 min (1,000,000 steps, 18648 training events -- no success in its last training episodes at the cap); 22 of 30, 210 min
+[train] seed 54 matd3      done in 174.3 min (1,000,000 steps, 19282 training events -- still improving at the cap; no success in its last training episodes at the cap); 23 of 30, 211 min
+[train] seed 51 matd3      done in 174.4 min (1,000,000 steps, 16592 training events -- no success in its last training episodes at the cap); 24 of 30, 211 min
+[train] seed 50 matd3      done in 174.4 min (1,000,000 steps, 19076 training events -- still improving at the cap; no success in its last training episodes at the cap); 25 of 30, 211 min
+[train] seed 49 matd3      done in 175.1 min (1,000,000 steps, 20489 training events -- no success in its last training episodes at the cap); 26 of 30, 212 min
+[train] seed 52 matd3      done in 175.1 min (1,000,120 steps, 16029 training events -- no success in its last training episodes at the cap); 27 of 30, 212 min
+[train] seed 48 matd3      done in 175.3 min (1,000,000 steps, 24657 training events -- no success in its last training episodes at the cap); 28 of 30, 212 min
+[train] seed 47 matd3      done in 175.4 min (1,000,000 steps, 18310 training events -- no success in its last training episodes at the cap); 29 of 30, 212 min
+[train] seed 46 matd3      done in 177.4 min (1,000,000 steps, 17643 training events -- no success in its last training episodes at the cap); 30 of 30, 214 min
+[train] MATD3 + shield: 0 safety events in training (Theorem 1 predicts 0)
+[eval] seed 45 hmarl_llns   safe success 96.5% (1 of 60, 215 min)
+[eval] seed 46 hmarl_llns   safe success 93.0% (2 of 60, 215 min)
+[eval] seed 47 hmarl_llns   safe success 98.5% (3 of 60, 215 min)
+[eval] seed 45 scripted_ns  safe success 98.0% (4 of 60, 215 min)
+[eval] seed 46 scripted_ns  safe success 97.5% (5 of 60, 215 min)
+[eval] seed 47 scripted_ns  safe success 96.5% (6 of 60, 215 min)
+[eval] seed 48 hmarl_llns   safe success 95.0% (7 of 60, 215 min)
+[eval] seed 48 scripted_ns  safe success 100.0% (8 of 60, 215 min)
+[eval] seed 45 random_ns    safe success 42.0% (9 of 60, 215 min)
+[eval] seed 46 random_ns    safe success 34.0% (10 of 60, 215 min)
+[eval] seed 45 matd3_sh     safe success 47.0% (11 of 60, 215 min)
+[eval] seed 47 random_ns    safe success 41.5% (12 of 60, 215 min)
+[eval] seed 47 matd3_sh     safe success 40.0% (13 of 60, 215 min)
+[eval] seed 47 matd3        safe success 0.0% (14 of 60, 215 min)
+[eval] seed 45 matd3        safe success 0.0% (15 of 60, 215 min)
+[eval] seed 49 hmarl_llns   safe success 95.0% (16 of 60, 215 min)
+[eval] seed 45 random_sh    safe success 69.0% (17 of 60, 215 min)
+[eval] seed 46 random_sh    safe success 66.0% (18 of 60, 215 min)
+[eval] seed 49 scripted_ns  safe success 99.0% (19 of 60, 215 min)
+[eval] seed 46 matd3_sh     safe success 31.5% (20 of 60, 215 min)
+[eval] seed 48 matd3        safe success 0.0% (21 of 60, 216 min)
+[eval] seed 50 hmarl_llns   safe success 97.0% (22 of 60, 216 min)
+[eval] seed 48 matd3_sh     safe success 41.5% (23 of 60, 216 min)
+[eval] seed 47 random_sh    safe success 68.5% (24 of 60, 216 min)
+[eval] seed 46 matd3        safe success 0.0% (25 of 60, 216 min)
+[eval] seed 50 matd3_sh     safe success 100.0% (26 of 60, 216 min)
+[eval] seed 50 scripted_ns  safe success 98.5% (27 of 60, 216 min)
+[eval] seed 51 hmarl_llns   safe success 95.0% (28 of 60, 216 min)
+[eval] seed 51 scripted_ns  safe success 97.0% (29 of 60, 216 min)
+[eval] seed 48 random_ns    safe success 39.0% (30 of 60, 216 min)
+[eval] seed 52 hmarl_llns   safe success 89.0% (31 of 60, 216 min)
+[eval] seed 48 random_sh    safe success 69.0% (32 of 60, 216 min)
+[eval] seed 49 random_ns    safe success 41.0% (33 of 60, 216 min)
+[eval] seed 52 scripted_ns  safe success 94.0% (34 of 60, 216 min)
+[eval] seed 49 matd3_sh     safe success 27.0% (35 of 60, 216 min)
+[eval] seed 50 random_ns    safe success 41.0% (36 of 60, 216 min)
+[eval] seed 49 matd3        safe success 0.0% (37 of 60, 216 min)
+[eval] seed 49 random_sh    safe success 67.5% (38 of 60, 216 min)
+[eval] seed 51 random_ns    safe success 30.5% (39 of 60, 216 min)
+[eval] seed 50 matd3        safe success 0.0% (40 of 60, 216 min)
+[eval] seed 52 matd3_sh     safe success 61.5% (41 of 60, 216 min)
+[eval] seed 53 hmarl_llns   safe success 94.0% (42 of 60, 216 min)
+[eval] seed 53 scripted_ns  safe success 99.0% (43 of 60, 216 min)
+[eval] seed 54 hmarl_llns   safe success 81.5% (44 of 60, 216 min)
+[eval] seed 51 matd3        safe success 0.0% (45 of 60, 216 min)
+[eval] seed 50 random_sh    safe success 62.0% (46 of 60, 216 min)
+[eval] seed 51 random_sh    safe success 64.0% (47 of 60, 216 min)
+[eval] seed 54 scripted_ns  safe success 94.5% (48 of 60, 216 min)
+[eval] seed 51 matd3_sh     safe success 27.0% (49 of 60, 216 min)
+[eval] seed 52 matd3        safe success 0.0% (50 of 60, 216 min)
+[eval] seed 52 random_ns    safe success 44.0% (51 of 60, 217 min)
+[eval] seed 52 random_sh    safe success 66.5% (52 of 60, 217 min)
+[eval] seed 53 random_ns    safe success 39.5% (53 of 60, 217 min)
+[eval] seed 53 matd3_sh     safe success 36.0% (54 of 60, 217 min)
+[eval] seed 53 matd3        safe success 0.0% (55 of 60, 217 min)
+[eval] seed 54 random_ns    safe success 40.5% (56 of 60, 217 min)
+[eval] seed 54 matd3_sh     safe success 39.0% (57 of 60, 217 min)
+[eval] seed 53 random_sh    safe success 72.5% (58 of 60, 217 min)
+[eval] seed 54 matd3        safe success 0.0% (59 of 60, 217 min)
+[eval] seed 54 random_sh    safe success 59.5% (60 of 60, 217 min)
+[ablations] exploratory family E (Holm over 14 tests):
+  learning speed: area under the learning curve, base budget, with shield: HMARL + shield (ours) - MATD3 + shield = +69.25 points [65.89, 72.05], Holm p 0.0014 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - MATD3 + shield = +54.85 points [40.40, 65.75], Holm p 0.0014 -> HMARL + shield (ours) better; non-inferior
+  learning speed: area under the learning curve, base budget, without shield: HMARL - MATD3 = +85.33 points [85.01, 85.70], Holm p 0.0014 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - MATD3 = +93.25 points [90.30, 95.65], Holm p 0.0014 -> HMARL better
+  safety events per held-out episode, without shield: HMARL - MATD3 = -2.41 events [-3.79, -1.16], Holm p 0.0014 -> HMARL better
+  safety events per 1000 training steps, without shield: HMARL - MATD3 = -6.83 events [-8.41, -5.42], Holm p 0.0014 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - HMARL, skill trained without shield = -0.20 points [-4.00, 3.50], Holm p 1.0000 -> no difference shown
+  safety events per held-out episode, without shield: HMARL - HMARL, skill trained without shield = +0.00 events [-0.14, 0.14], Holm p 1.0000 -> no difference shown
+  learning speed: area under the learning curve, base budget, without shield: HMARL - HMARL, skill trained without shield = +0.17 points [-0.37, 0.78], Holm p 1.0000 -> no difference shown
+  safety events per 1000 training steps, without shield: HMARL - HMARL, skill trained without shield = -2.84 events [-3.57, -2.10], Holm p 0.0014 -> HMARL better
+  safe success on held-out scenarios, without shield: HMARL - Scripted teacher = -4.15 points [-7.45, -1.40], Holm p 0.0105 -> Scripted teacher better
+  safety events per held-out episode, without shield: HMARL - Scripted teacher = -0.17 events [-0.75, 0.16], Holm p 1.0000 -> no difference shown
+  safe success on held-out scenarios, with shield: HMARL + shield (ours) - Random manager + shield = +33.45 points [30.45, 36.50], Holm p 0.0014 -> HMARL + shield (ours) better
+  safe success on held-out scenarios, without shield: HMARL - Random manager = +53.95 points [49.95, 57.60], Holm p 0.0014 -> HMARL better
+  HMARL + shield (ours)                  safe success  99.9% [99.6, 100.0]  events/ep  0.00  MuJoCo contact 0.5% of episodes
+  MATD3 + shield                         safe success  45.0% [42.9,  47.2]  events/ep  0.00  MuJoCo contact 1.1% of episodes
+  Random manager + shield                safe success  66.5% [64.4,  68.5]  events/ep  0.00  MuJoCo contact 25.1% of episodes
+  HMARL                                  safe success  93.2% [92.1,  94.3]  events/ep  0.20  MuJoCo contact 14.5% of episodes
+  MATD3                                  safe success   0.0% [ 0.0,   0.2]  events/ep  2.61  MuJoCo contact 62.5% of episodes
+  HMARL, skill trained without shield    safe success  93.5% [92.3,  94.5]  events/ep  0.19  MuJoCo contact 12.2% of episodes
+  Scripted teacher                       safe success  97.4% [96.6,  98.0]  events/ep  0.36  MuJoCo contact 2.0% of episodes
+  Random manager                         safe success  39.3% [37.2,  41.5]  events/ep  5.42  MuJoCo contact 54.6% of episodes
+  HMARL + shield (ours)                  AUC  92.8  80% in 10 seeds (median 19,497)  events/1000 0.00  final 99.9%  at cap 0
+  MATD3 + shield                         AUC  23.5  80% in 2 seeds (median 256,668)  events/1000 0.00  final 52.4%  at cap 0
+  HMARL                                  AUC  85.3  80% in 10 seeds (median 29,392)  events/1000 12.37  final 93.7%  at cap 0
+  MATD3                                  AUC   0.0  80% in 0 seeds (median -)  events/1000 19.20  final 0.0%  at cap 10
+  HMARL, skill trained without shield    AUC  85.2  80% in 10 seeds (median 27,495)  events/1000 15.21  final 92.7%  at cap 0
+[ablations] finished in 217 min; results in C:\pythontest\shielded_hmarl\experiment_ablation

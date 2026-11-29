@@ -71,11 +71,13 @@ GPU with 8 GB (this laptop's RTX 3060 has 6 GB). MuJoCo installs as a package an
 | [fitcheck.py](fitcheck.py) | the under- and overfitting checks pooled over the seeds |
 | [selftest.py](selftest.py) | checks that need no trained model (kinematics against the URDFs, the shield's guarantee, scenario streams, statistics, pipeline, learners) |
 | [extend.py](extend.py) | sensitivity analysis: every learner held to a cap of 2,000,000 steps (exploratory), in `experiment_cap2m/` |
+| [ablations.py](ablations.py) | exploratory additions of 2026-11-23: a flat off-policy baseline (MATD3), the reaching skill trained without the shield, the scripted teacher without the shield and a random manager; outputs in `experiment_ablation/` |
 | [make_notebook.py](make_notebook.py) | writes the notebook |
 | [PREREGISTRATION.md](PREREGISTRATION.md) | the design, hypotheses, analysis, audit and pilots, fixed before learning |
 
 The manuscript has its own folder beside this project, `C:\pythontest\shielded_hmarl_paper`. Its `paper_numbers.py`
-reads `experiment/` and `experiment_cap2m/` from here, so every number in the paper comes from these runs.
+reads `experiment/` and `experiment_cap2m/` from here (and `experiment_ablation/` once `ablations.py` has run), so
+every number in the paper comes from these runs.
 
 ## Outputs (in `experiment/`)
 
@@ -89,5 +91,8 @@ tests (`tests.csv`, `results.json`) and the learning measures (`learning.csv`); 
 
 The earlier kinematic studies of this project (Studies 1 and 2, the eye-hand and SonoGym tiers, the Isaac Lab code and
 the paper drafts) were moved out of this folder to `C:\pythontest\shielded_hmarl_archive_2026-11-11`.
-"# shielded_hmarl" 
-"# shielded_hmarl" 
+
+## License
+
+The code is released under the MIT license ([LICENSE](LICENSE)). The SurRoL arm models in `dvrk_models/` keep their
+own MIT license ([LICENSE_SurRoL.txt](dvrk_models/LICENSE_SurRoL.txt)).

@@ -1,0 +1,47 @@
+{
+ "time_utc": "2026-11-25T03:53:55Z",
+ "argv": [
+  "ablations.py",
+  "--jobs",
+  "15"
+ ],
+ "python": "3.12.0",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "machine": "AMD64",
+ "cpus": 20,
+ "numpy": "2.5.4",
+ "torch": "2.15.0+cpu",
+ "scipy": "1.18.1",
+ "matplotlib": "3.11.2",
+ "gym": null,
+ "pybullet": null,
+ "code_sha256": {
+  "ablations.py": "28366a109b2a5561",
+  "core.py": "36f84a586948fdd7",
+  "dvrk.py": "769e987d243fa6dc",
+  "dvrk_env.py": "b818ebfccb727336",
+  "experiment.py": "694a458d7081c80c",
+  "extend.py": "693aed516bc5669f",
+  "fitcheck.py": "060d7ca11fc2d72f",
+  "lab.py": "8fbb3e7036d50242",
+  "learners.py": "305dd1d7221bc3be",
+  "make_notebook.py": "e8952a6cb424f243",
+  "run_all.py": "e3d2222e88e1cdcf",
+  "selftest.py": "6e60de5161f71831",
+  "study.py": "0990b8bc68d901e3"
+ },
+ "seeds": [
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54
+ ],
+ "quick": false,
+ "key": "{'code': {'core.py': '36f84a586948fdd7', 'dvrk.py': '769e987d243fa6dc', 'dvrk_env.py': 'b818ebfccb727336', 'experiment.py': '694a458d7081c80c', 'learners.py': '305dd1d7221bc3be'}, 'ablations': '28366a109b2a5561e48b12182e7bd5974949bb88825a0ddc12d012ef1afc07a3', 'cfg': {'N': 3, 'ecm': True, 'box': (7.0, 7.0, 10.0), 'ring_r': 6.0, 'port_z': 12.0, 'ecm_az': 90.0, 'ins_min': 3.0, 'start_r': (1.5, 4.5), 'start_z': (6.0, 8.5), 'start_spread': 30.0, 'target_mode': 'uniform', 'target_xy': 4.0, 'target_z': (1.5, 4.5), 'site_xy': 2.0, 'site_r': (1.5, 3.0), 'target_r': (0.5, 4.0), 'cross_spread': 50.0, 'ecm_tip': (0.0, 2.75, 7.25), 'ecm_jitter': 0.75, 'step': 0.4, 'T': 200, 'd_coll': 1.2, 'd_hard': 1.45, 'd_margin': 1.8, 'alpha': 0.35, 'd_feas': 2.2, 'd_reach': 0.5, 'certify': True, 'K': 8, 'man_step': 3.0, 'yield_step': 1.5, 'w_p': 2.0, 'R_g': 10.0, 'w_t': 0.02, 'w_prox': 0.1, 'gamma': 0.98, 'lam0': 2.0, 'eta': 0.05, 'lam_max': 20.0, 'B': 0.25, 'hidden': (128, 128), 'batch': 128, 'lr': 0.001, 'll': 'td3', 'll_steps': 15000, 'upd_per_option': 4, 'eps0': 0.3, 'eps_min': 0.05, 'tau_g': 1.0, 'ent': 0.01, 'ppo_lr': 0.0003, 'ppo_rollout': 2000, 'ppo_epochs': 10, 'ppo_mb': 500, 'ppo_clip': 0.2, 'ppo_gae': 0.95, 'steps': 250000, 'budget_step': 0.5, 'budget_max': 4.0, 'budget_stuck': True, 'n_eval': 200, 'act_noise': 0.0, 'obs_noise': 0.0, 'zones': 3, 'zones_min': 1, 'zone_R': 1.0, 'zone_margin': 0.5, 'zone_hard': 0.25, 'zone_gap': (0.15, 0.5), 'zone_move_p': 0.5, 'zone_amp': 0.4, 'zone_period': 40, 'zone_axis': (0.0, 1.0, 0.0)}, 'matd3': {'buffer': 200000, 'warmup': 5000, 'noise': 0.1, 'target_noise': 0.2, 'target_clip': 0.5, 'tau': 0.005, 'delay': 2}, 'quick': False, 'seeds': [45, 46, 47, 48, 49, 50, 51, 52, 53, 54], 'tune_seeds': [91, 92], 'n_eval': 200, 'n_val': 100}"
+}

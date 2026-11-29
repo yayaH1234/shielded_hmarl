@@ -7,8 +7,9 @@ __pycache__/
 # local editor settings
 .vscode/
 
-# intermediate checkpoints of the sensitivity run (the final models are in experiment_cap2m/runs)
+# intermediate checkpoints (the final models are in the runs folders)
 experiment_cap2m/partial/
+experiment_ablation/partial/
 
 # smoke-test outputs (MODE = 'quick'); their numbers are not results
 quick/

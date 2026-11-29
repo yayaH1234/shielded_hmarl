@@ -1,0 +1,119 @@
+{
+ "seed": 52,
+ "low_level_ns": {
+  "steps": 15008,
+  "events": 536,
+  "reach": 0.99,
+  "reach_p": 0.99
+ },
+ "matd3_lr": {
+  "matd3_sh": 0.0003,
+  "matd3": 0.001
+ },
+ "hmarl_ns_settings": {
+  "lr": 0.001
+ },
+ "learners": {
+  "hmarl_llns": {
+   "steps": 250004,
+   "ll_steps": 15008,
+   "events": 2820,
+   "episodes": 8679,
+   "budget": {
+    "used": 250004,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "seconds": 1676.215264081955
+  },
+  "matd3_sh": {
+   "steps": 375125,
+   "events": 0,
+   "episodes": 2882,
+   "budget": {
+    "used": 375125,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [
+     {
+      "at": 250000,
+      "to": 375000,
+      "improving": [
+       "return"
+      ]
+     }
+    ],
+    "at_cap": false,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": false
+   },
+   "seconds": 3750.614897251129
+  },
+  "matd3": {
+   "steps": 1000120,
+   "events": 16029,
+   "episodes": 5001,
+   "budget": {
+    "used": 1000120,
+    "base": 250000,
+    "cap": 1000000,
+    "extensions": [
+     {
+      "at": 250000,
+      "to": 375000,
+      "improving": [
+       "return"
+      ]
+     },
+     {
+      "at": 375000,
+      "to": 500000,
+      "improving": [
+       "return",
+       "no success yet"
+      ]
+     },
+     {
+      "at": 500000,
+      "to": 625000,
+      "improving": [
+       "no success yet"
+      ]
+     },
+     {
+      "at": 625000,
+      "to": 750000,
+      "improving": [
+       "no success yet"
+      ]
+     },
+     {
+      "at": 750000,
+      "to": 875000,
+      "improving": [
+       "no success yet"
+      ]
+     },
+     {
+      "at": 875000,
+      "to": 1000000,
+      "improving": [
+       "no success yet"
+      ]
+     }
+    ],
+    "at_cap": true,
+    "still_improving_at_end": false,
+    "improving_in": [],
+    "no_success_at_end": true
+   },
+   "seconds": 10507.361763000488
+  }
+ }
+}
